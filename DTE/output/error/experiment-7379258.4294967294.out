@@ -1,0 +1,102 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-01 16:38:21.276264: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1754080701.288425 2278193 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1754080701.291954 2278193 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1754080701.303079 2278193 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754080701.303096 2278193 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754080701.303098 2278193 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754080701.303099 2278193 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-01 16:38:21.306307: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/DTE/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250801_163826-d03t2rr4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:10_cover 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_visualize
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_visualize/runs/d03t2rr4
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▅▄▄▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                             auc_roc ▆▇██████████▇█▇▇▆▅▆▅▅▅▅▅▄▂▄▄▅▁▁▂▁▃▂▃▂▃▃▃
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▆▆▇▇▇████
+wandb:              direction_change/max_cosine_similarity ██▆█▇▇█▇▇▆▇▇▆▇▇▇██▆▇▇██▇▆▇▇▇█▇█▆▆▇▁▄▁▆▅▁
+wandb:      direction_change/mean_angle_difference_degrees █▃▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▂▂▁▂▃▂▂▂▂▃▃▄▅▆▆█
+wandb: direction_change/mean_angular_velocity_rad_per_step █▃▃▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▁▁▁▂▂▂▁▁▂▂▂▂▂▂▃▃▃▅▅▆▇
+wandb:             direction_change/mean_cosine_similarity ▂█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███▇█████████▇▇▇▇▆▅▄▁
+wandb:            direction_change/mean_euclidean_distance ▄▇█▆▆▅▅▄▄▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ████▇▅▅▄▄▄▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▃▃▃▃▂▁▁▁▂▂▂▂▂▂
+wandb:              direction_change/min_cosine_similarity ▄▅▆▇▇▇▇▆▅▇▆▇▇███▇█▇▆▇█▇▇▇█▇█▅▇▇▆▅▆▄▆▅▁▅▂
+wandb:           direction_change/second_derivative_cosine ▁▅▅▅▅▅▅▅▅▄▅▅▆▅▅▅▅▅▅▅▅▄▅▅▅▅▅▆▅▅▆▆▇▃▆▇█▇▇█
+wandb:        direction_change/second_derivative_euclidean █▇▇▆▄▄▅▁▃▄▂▂▃▃▃▂▃▄▃▃▃▄▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees █▅▃▂▂▂▂▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▃▃▄▅
+wandb:  direction_change/std_angular_velocity_rad_per_step █▄▄▃▄▃▂▂▂▃▄▃▃▃▂▂▃▂▂▂▂▁▂▂▃▂▂▂▃▂▃▃▃▅▂▅▆▆▆▄
+wandb:              direction_change/std_cosine_similarity ▇▆▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▂▂▁▁▁▂▁▁▁▁▁▁▂▂▂▂▃▄▅█▇█
+wandb:             direction_change/std_euclidean_distance ▅▆▇█████▆▄▄▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ███▇▅▆▅▅▆▆▃▄▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▂▁▂▂▁▂▁▁▁▃▂▂▁▁▁▂▁▁▁▁▂▁▂▃▂▁▁▁▂▂▁█▁▂▅▂▃▂▃▃
+wandb:                       dispersion/angular_dispersion ▆▇▆▆▆▆▆▇▇▆▆▆▅▄▄▄▄▄▄▄▄▄▄▄▄▃▃▄▄▅▆▆▆▇▅█▇▇█▁
+wandb:                        dispersion/dispersion_single ▅▅▄▃▅▅▄▄▄▄▅▄▄▂▄▃▄▄▂▃▃▂▄▄▄▃▆▆▂▆▄██▅▁▆▂▄▁▂
+wandb:                           dispersion/mean from mean ▇▄▆▄▂▄▁▄▄▁▅▅▃▅▅▃▃▄▄▃▅▃▄▄▅▄▄▄▅▅▄█▅▇▃▃▄▄▄▂
+wandb:                   dispersion/std_angular_dispersion ▆▇▆▅▆▆▆▆▆▆▅▆▅▅▄▄▄▄▄▄▄▃▄▃▄▆▆▆▆▆▇▅▇██▅▃▃▃▁
+wandb:                                               epoch ▁▁▁▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▇▇▇▇▇▇▇▇██
+wandb:                                            f1_score ▆▆▆▇▇███▇█▇▇▇▇▇▆▅▅▆▅▄▄▄▄▃▂▃▃▃▂▂▃▁▂▂▂▂▂▁▂
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 0.94538
+wandb:                                            Val Loss 0.33054
+wandb:                                             auc_roc 0.94155
+wandb:                                       current_sigma 0.99541
+wandb:              direction_change/max_cosine_similarity 0.99964
+wandb:      direction_change/mean_angle_difference_degrees 15.13469
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.26415
+wandb:             direction_change/mean_cosine_similarity 0.9597
+wandb:            direction_change/mean_euclidean_distance 0.14381
+wandb:               direction_change/mean_norm_difference 0.03682
+wandb:             direction_change/mean_percentage_change 281.61383
+wandb:              direction_change/min_cosine_similarity 0.87883
+wandb:           direction_change/second_derivative_cosine -1e-05
+wandb:        direction_change/second_derivative_euclidean -8e-05
+wandb:       direction_change/std_angle_difference_degrees 4.67149
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.06074
+wandb:              direction_change/std_cosine_similarity 0.02693
+wandb:             direction_change/std_euclidean_distance 0.00606
+wandb:                direction_change/std_norm_difference 0.02036
+wandb:              direction_change/std_percentage_change 2908.61911
+wandb:                       dispersion/angular_dispersion 15.40394
+wandb:                        dispersion/dispersion_single 18.07598
+wandb:                           dispersion/mean from mean 80.08202
+wandb:                   dispersion/std_angular_dispersion 15.40394
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.27371
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:10_cover  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_visualize/runs/d03t2rr4
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_visualize
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250801_163826-d03t2rr4/logs
+Traceback (most recent call last):
+  File "/home/mila/z/zanj/today/DTE/run_anneal.py", line 259, in <module>
+    main(args)
+  File "/home/mila/z/zanj/today/DTE/run_anneal.py", line 163, in main
+    clf2, result_dict = clf2.fit(data['X_train'],X_test=data['X_test'],Y_test=data['y_test'])#, np.zeros_like(data['y_train']))
+TypeError: cannot unpack non-iterable ScoreMatching_ascending object
+Traceback (most recent call last):
+  File "/home/mila/z/zanj/today/DTE/run_anneal.py", line 259, in <module>
+    main(args)
+  File "/home/mila/z/zanj/today/DTE/run_anneal.py", line 163, in main
+    clf2, result_dict = clf2.fit(data['X_train'],X_test=data['X_test'],Y_test=data['y_test'])#, np.zeros_like(data['y_train']))
+TypeError: cannot unpack non-iterable ScoreMatching_ascending object
+srun: error: cn-g020: task 0: Exited with exit code 1
+srun: Terminating StepId=7379258.0

@@ -1,0 +1,92 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/10_cover.npz' with keys: X, y
+subsampling for dataset 10_cover...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(464), 'Anomalies Ratio(%)': np.float64(0.93)}
+ScoreMatching_norm
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mDSM_annealing--dataset:10_cover [0m at: [34mhttps://wandb.ai/zanjieid-mcgill-university/norm%20only/runs/d6yfcnw6[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20250827_182628-d6yfcnw6/logs[0m
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Wed Aug 27 18:26:36 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:E1:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 552051
+            GPU Utilization               : 0 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 428 MiB
+            Time                          : 7364 ms
+            Is Running                    : 0
+
+Wed Aug 27 18:26:36 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   33C    P0            102W /  325W |       0MiB /  46068MiB |     13%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Wed Aug 27 18:26:36 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:E1:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 552051
+            GPU Utilization               : 0 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 428 MiB
+            Time                          : 7364 ms
+            Is Running                    : 0
+
+Wed Aug 27 18:26:36 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:E1:00.0 Off |                    0 |
+| N/A   33C    P0            102W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

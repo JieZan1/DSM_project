@@ -1,0 +1,136 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+subsampling for dataset 10_cover...
+{'Samples': 200000, 'Features': 10, 'Anomalies': np.int64(1930), 'Anomalies Ratio(%)': np.float64(0.97)}
+SM_ssm
+Epoch 0, Fold 0, Train Loss: -2.839099661359702, Val Loss: -6.490690160566761, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.0
+AUCROC: 0.347928570288779
+Epoch 5, Fold 0, Train Loss: -151.7851342630232, Val Loss: -171.12454144877773, learning_rate: 1e-06
+Epoch 10, Fold 0, Train Loss: -202.56597181894247, Val Loss: -233.00614692934099, learning_rate: 1e-06
+Epoch 15, Fold 0, Train Loss: -262.56393620265726, Val Loss: -300.6977357925907, learning_rate: 1e-06
+Epoch 20, Fold 0, Train Loss: -319.19393612265975, Val Loss: -366.98060499621977, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.032642487046632127
+AUCROC: 0.49559401070067083
+Epoch 25, Fold 0, Train Loss: -378.82910827834246, Val Loss: -424.68060046780494, learning_rate: 1e-06
+Epoch 30, Fold 0, Train Loss: -423.83085049626123, Val Loss: -487.3911654564642, learning_rate: 1e-06
+Epoch 35, Fold 0, Train Loss: -473.0491493002882, Val Loss: -545.7998926962575, learning_rate: 1e-06
+Epoch 40, Fold 0, Train Loss: -524.2632783068808, Val Loss: -599.3505428191154, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.039378238341968914
+AUCROC: 0.5130642801479877
+Epoch 45, Fold 0, Train Loss: -572.695453236404, Val Loss: -659.1891865391885, learning_rate: 1e-06
+Epoch 50, Fold 0, Train Loss: -615.2633091701273, Val Loss: -708.6104996219758, learning_rate: 1e-06
+Epoch 55, Fold 0, Train Loss: -653.6743861818777, Val Loss: -767.3098833637853, learning_rate: 1e-06
+Epoch 60, Fold 0, Train Loss: -703.0619646090905, Val Loss: -803.3704345703125, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.050259067357512954
+AUCROC: 0.5171018253608461
+Epoch 65, Fold 0, Train Loss: -731.4962629793531, Val Loss: -868.4391117219002, learning_rate: 1e-06
+Epoch 70, Fold 0, Train Loss: -773.148565051625, Val Loss: -885.0769692697833, learning_rate: 1e-06
+Epoch 75, Fold 0, Train Loss: -807.6081727654417, Val Loss: -931.7189390120968, learning_rate: 1e-06
+Epoch 80, Fold 0, Train Loss: -840.1422250494602, Val Loss: -1004.9300513482863, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.05129533678756477
+AUCROC: 0.5175528774958139
+Epoch 85, Fold 0, Train Loss: -867.1170316529506, Val Loss: -981.8124129756804, learning_rate: 1e-06
+Epoch 90, Fold 0, Train Loss: -914.9616444411787, Val Loss: -1062.177179545741, learning_rate: 1e-06
+Epoch 95, Fold 0, Train Loss: -919.6256879788001, Val Loss: -1113.9914684664818, learning_rate: 1e-06
+Epoch 100, Fold 0, Train Loss: -961.4239657997699, Val Loss: -1135.0822462512601, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.06010362694300518
+AUCROC: 0.5437504849256465
+Epoch 105, Fold 0, Train Loss: -999.7127296423064, Val Loss: -1202.067042984501, learning_rate: 1e-06
+Epoch 110, Fold 0, Train Loss: -1021.9617339199029, Val Loss: -1213.2576998802924, learning_rate: 1e-06
+Epoch 115, Fold 0, Train Loss: -1053.0778903405644, Val Loss: -1220.4313153666835, learning_rate: 1e-06
+Epoch 120, Fold 0, Train Loss: -1067.1163052555812, Val Loss: -1241.9804738690775, learning_rate: 1e-06
+Sigma: 0.0
+F1 score: 0.07357512953367876
+AUCROC: 0.5529221599837394
+Epoch 125, Fold 0, Train Loss: -1095.2964043972177, Val Loss: -1269.4862533077116, learning_rate: 1e-06
+Epoch 130, Fold 0, Train Loss: -1134.7128894398513, Val Loss: -1330.5008619739162, learning_rate: 1e-06
+Epoch 135, Fold 0, Train Loss: -1141.2970088230368, Val Loss: -1357.3239525579638, learning_rate: 1e-06
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Jul 24 11:21:33 2025
+Driver Version                            : 535.247.01
+CUDA Version                              : 12.2
+
+Attached GPUs                             : 1
+GPU 00000000:A3:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 3877300
+            GPU Utilization               : 48 %
+            Memory Utilization            : 2 %
+            Max memory usage              : 676 MiB
+            Time                          : 0 ms
+            Is Running                    : 1
+
+Thu Jul 24 11:21:33 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.247.01             Driver Version: 535.247.01   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  | 00000000:A3:00.0 Off |                    0 |
+| N/A   45C    P0             100W / 300W |    682MiB / 81920MiB |     35%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
++---------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Jul 24 11:21:33 2025
+Driver Version                            : 535.247.01
+CUDA Version                              : 12.2
+
+Attached GPUs                             : 1
+GPU 00000000:A3:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 3877300
+            GPU Utilization               : 48 %
+            Memory Utilization            : 2 %
+            Max memory usage              : 676 MiB
+            Time                          : 1177100 ms
+            Is Running                    : 0
+
+Thu Jul 24 11:21:33 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.247.01             Driver Version: 535.247.01   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  | 00000000:A3:00.0 Off |                    0 |
+| N/A   45C    P0              99W / 300W |      0MiB / 81920MiB |      4%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+

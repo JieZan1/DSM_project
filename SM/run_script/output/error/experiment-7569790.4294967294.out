@@ -1,0 +1,54 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-27 21:10:31.247903: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-08-27 21:10:31.262225: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1756343431.278752  638333 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1756343431.283602  638333 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1756343431.296919  638333 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756343431.296943  638333 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756343431.296945  638333 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756343431.296947  638333 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-27 21:10:31.301251: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/SM/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250827_211038-d4bugw8c
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:10_cover 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/d4bugw8c
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2025-08-27T21:23:52.783] error: *** JOB 7569790 ON cn-l046 CANCELLED AT 2025-08-27T21:23:52 DUE to SIGNAL Terminated ***
+[2025-08-27T21:23:52.788] error: *** STEP 7569790.0 ON cn-l046 CANCELLED AT 2025-08-27T21:23:52 DUE to SIGNAL Terminated ***

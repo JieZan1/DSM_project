@@ -1,0 +1,236 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/10_cover.npz' with keys: X, y
+subsampling for dataset 10_cover...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(464), 'Anomalies Ratio(%)': np.float64(0.93)}
+11_donors
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/11_donors.npz' with keys: X, y
+subsampling for dataset 11_donors...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(2908), 'Anomalies Ratio(%)': np.float64(5.82)}
+12_fault
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/12_fault.npz' with keys: X, y
+{'Samples': 1941, 'Features': 27, 'Anomalies': np.int32(673), 'Anomalies Ratio(%)': np.float64(34.67)}
+13_fraud
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/13_fraud.npz' with keys: X, y
+subsampling for dataset 13_fraud...
+{'Samples': 50000, 'Features': 29, 'Anomalies': np.int64(92), 'Anomalies Ratio(%)': np.float64(0.18)}
+14_glass
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/14_glass.npz' with keys: X, y
+generating duplicate samples for dataset 14_glass...
+{'Samples': 1000, 'Features': 7, 'Anomalies': np.int32(50), 'Anomalies Ratio(%)': np.float64(5.0)}
+15_Hepatitis
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/15_Hepatitis.npz' with keys: X, y
+generating duplicate samples for dataset 15_Hepatitis...
+{'Samples': 1000, 'Features': 19, 'Anomalies': np.int32(162), 'Anomalies Ratio(%)': np.float64(16.2)}
+16_http
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/16_http.npz' with keys: X, y
+subsampling for dataset 16_http...
+{'Samples': 50000, 'Features': 3, 'Anomalies': np.int64(196), 'Anomalies Ratio(%)': np.float64(0.39)}
+17_InternetAds
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/17_InternetAds.npz' with keys: X, y
+{'Samples': 1966, 'Features': 1555, 'Anomalies': np.int32(368), 'Anomalies Ratio(%)': np.float64(18.72)}
+18_Ionosphere
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/18_Ionosphere.npz' with keys: X, y
+generating duplicate samples for dataset 18_Ionosphere...
+{'Samples': 1000, 'Features': 32, 'Anomalies': np.int32(339), 'Anomalies Ratio(%)': np.float64(33.9)}
+19_landsat
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/19_landsat.npz' with keys: X, y
+{'Samples': 6435, 'Features': 36, 'Anomalies': np.int32(1333), 'Anomalies Ratio(%)': np.float64(20.71)}
+1_ALOI
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/1_ALOI.npz' with keys: X, y
+{'Samples': 49534, 'Features': 27, 'Anomalies': np.int32(1508), 'Anomalies Ratio(%)': np.float64(3.04)}
+20_letter
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/20_letter.npz' with keys: X, y
+{'Samples': 1600, 'Features': 32, 'Anomalies': np.int64(100), 'Anomalies Ratio(%)': np.float64(6.25)}
+21_Lymphography
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/21_Lymphography.npz' with keys: X, y
+generating duplicate samples for dataset 21_Lymphography...
+{'Samples': 1000, 'Features': 18, 'Anomalies': np.int32(37), 'Anomalies Ratio(%)': np.float64(3.7)}
+22_magic.gamma
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/22_magic.gamma.npz' with keys: X, y
+{'Samples': 19020, 'Features': 10, 'Anomalies': np.int32(6688), 'Anomalies Ratio(%)': np.float64(35.16)}
+23_mammography
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/23_mammography.npz' with keys: X, y
+{'Samples': 11183, 'Features': 6, 'Anomalies': np.int64(260), 'Anomalies Ratio(%)': np.float64(2.32)}
+24_mnist
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/24_mnist.npz' with keys: X, y
+{'Samples': 7603, 'Features': 100, 'Anomalies': np.int64(700), 'Anomalies Ratio(%)': np.float64(9.21)}
+25_musk
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/25_musk.npz' with keys: X, y
+{'Samples': 3062, 'Features': 166, 'Anomalies': np.int64(97), 'Anomalies Ratio(%)': np.float64(3.17)}
+26_optdigits
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/26_optdigits.npz' with keys: X, y
+{'Samples': 5216, 'Features': 64, 'Anomalies': np.int64(150), 'Anomalies Ratio(%)': np.float64(2.88)}
+27_PageBlocks
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/27_PageBlocks.npz' with keys: X, y
+{'Samples': 5393, 'Features': 10, 'Anomalies': np.int32(510), 'Anomalies Ratio(%)': np.float64(9.46)}
+28_pendigits
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/28_pendigits.npz' with keys: X, y
+{'Samples': 6870, 'Features': 16, 'Anomalies': np.int64(156), 'Anomalies Ratio(%)': np.float64(2.27)}
+29_Pima
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/29_Pima.npz' with keys: X, y
+generating duplicate samples for dataset 29_Pima...
+{'Samples': 1000, 'Features': 8, 'Anomalies': np.int32(372), 'Anomalies Ratio(%)': np.float64(37.2)}
+2_annthyroid
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/2_annthyroid.npz' with keys: X, y
+{'Samples': 7200, 'Features': 6, 'Anomalies': np.int64(534), 'Anomalies Ratio(%)': np.float64(7.42)}
+30_satellite
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/30_satellite.npz' with keys: X, y
+{'Samples': 6435, 'Features': 36, 'Anomalies': np.int64(2036), 'Anomalies Ratio(%)': np.float64(31.64)}
+31_satimage-2
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/31_satimage-2.npz' with keys: X, y
+{'Samples': 5803, 'Features': 36, 'Anomalies': np.int64(71), 'Anomalies Ratio(%)': np.float64(1.22)}
+32_shuttle
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/32_shuttle.npz' with keys: X, y
+{'Samples': 49097, 'Features': 9, 'Anomalies': np.int64(3511), 'Anomalies Ratio(%)': np.float64(7.15)}
+33_skin
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/33_skin.npz' with keys: X, y
+subsampling for dataset 33_skin...
+{'Samples': 50000, 'Features': 3, 'Anomalies': np.int32(10359), 'Anomalies Ratio(%)': np.float64(20.72)}
+34_smtp
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/34_smtp.npz' with keys: X, y
+subsampling for dataset 34_smtp...
+{'Samples': 50000, 'Features': 3, 'Anomalies': np.int64(21), 'Anomalies Ratio(%)': np.float64(0.04)}
+35_SpamBase
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/35_SpamBase.npz' with keys: X, y
+{'Samples': 4207, 'Features': 57, 'Anomalies': np.int32(1679), 'Anomalies Ratio(%)': np.float64(39.91)}
+36_speech
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/36_speech.npz' with keys: X, y
+{'Samples': 3686, 'Features': 400, 'Anomalies': np.int64(61), 'Anomalies Ratio(%)': np.float64(1.65)}
+37_Stamps
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/37_Stamps.npz' with keys: X, y
+generating duplicate samples for dataset 37_Stamps...
+{'Samples': 1000, 'Features': 9, 'Anomalies': np.int32(79), 'Anomalies Ratio(%)': np.float64(7.9)}
+38_thyroid
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/38_thyroid.npz' with keys: X, y
+{'Samples': 3772, 'Features': 6, 'Anomalies': np.int64(93), 'Anomalies Ratio(%)': np.float64(2.47)}
+39_vertebral
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/39_vertebral.npz' with keys: X, y
+generating duplicate samples for dataset 39_vertebral...
+{'Samples': 1000, 'Features': 6, 'Anomalies': np.int64(101), 'Anomalies Ratio(%)': np.float64(10.1)}
+3_backdoor
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/3_backdoor.npz' with keys: X, y
+subsampling for dataset 3_backdoor...
+{'Samples': 50000, 'Features': 196, 'Anomalies': np.int64(1228), 'Anomalies Ratio(%)': np.float64(2.46)}
+40_vowels
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/40_vowels.npz' with keys: X, y
+{'Samples': 1456, 'Features': 12, 'Anomalies': np.int64(50), 'Anomalies Ratio(%)': np.float64(3.43)}
+41_Waveform
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/41_Waveform.npz' with keys: X, y
+{'Samples': 3443, 'Features': 21, 'Anomalies': np.int32(100), 'Anomalies Ratio(%)': np.float64(2.9)}
+42_WBC
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/42_WBC.npz' with keys: X, y
+generating duplicate samples for dataset 42_WBC...
+{'Samples': 1000, 'Features': 9, 'Anomalies': np.int32(46), 'Anomalies Ratio(%)': np.float64(4.6)}
+43_WDBC
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/43_WDBC.npz' with keys: X, y
+generating duplicate samples for dataset 43_WDBC...
+{'Samples': 1000, 'Features': 30, 'Anomalies': np.int32(23), 'Anomalies Ratio(%)': np.float64(2.3)}
+44_Wilt
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/44_Wilt.npz' with keys: X, y
+{'Samples': 4819, 'Features': 5, 'Anomalies': np.int32(257), 'Anomalies Ratio(%)': np.float64(5.33)}
+45_wine
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/45_wine.npz' with keys: X, y
+generating duplicate samples for dataset 45_wine...
+{'Samples': 1000, 'Features': 13, 'Anomalies': np.int64(73), 'Anomalies Ratio(%)': np.float64(7.3)}
+46_WPBC
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/46_WPBC.npz' with keys: X, y
+generating duplicate samples for dataset 46_WPBC...
+{'Samples': 1000, 'Features': 33, 'Anomalies': np.int32(236), 'Anomalies Ratio(%)': np.float64(23.6)}
+47_yeast
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/47_yeast.npz' with keys: X, y
+{'Samples': 1484, 'Features': 8, 'Anomalies': np.int32(507), 'Anomalies Ratio(%)': np.float64(34.16)}
+4_breastw
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/4_breastw.npz' with keys: X, y
+generating duplicate samples for dataset 4_breastw...
+{'Samples': 1000, 'Features': 9, 'Anomalies': np.int64(332), 'Anomalies Ratio(%)': np.float64(33.2)}
+5_campaign
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/5_campaign.npz' with keys: X, y
+{'Samples': 41188, 'Features': 62, 'Anomalies': np.int64(4640), 'Anomalies Ratio(%)': np.float64(11.27)}
+6_cardio
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/6_cardio.npz' with keys: X, y
+{'Samples': 1831, 'Features': 21, 'Anomalies': np.int64(176), 'Anomalies Ratio(%)': np.float64(9.61)}
+7_Cardiotocography
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/7_Cardiotocography.npz' with keys: X, y
+{'Samples': 2114, 'Features': 21, 'Anomalies': np.int32(466), 'Anomalies Ratio(%)': np.float64(22.04)}
+8_celeba
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/8_celeba.npz' with keys: X, y
+subsampling for dataset 8_celeba...
+{'Samples': 50000, 'Features': 39, 'Anomalies': np.int64(1061), 'Anomalies Ratio(%)': np.float64(2.12)}
+9_census
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/9_census.npz' with keys: X, y
+subsampling for dataset 9_census...
+{'Samples': 50000, 'Features': 500, 'Anomalies': np.int64(3101), 'Anomalies Ratio(%)': np.float64(6.2)}
+bank
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/bank.npz' with keys: data, columns
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Wed Aug 27 20:17:07 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes                   : None
+
+Wed Aug 27 20:17:07 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   27C    P8             34W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Wed Aug 27 20:17:07 2025
+Driver Version                            : 580.65.06
+CUDA Version                              : 13.0
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes                   : None
+
+Wed Aug 27 20:17:07 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   27C    P8             35W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

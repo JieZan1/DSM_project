@@ -1,0 +1,7 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** JOB 7424275 ON cn-l034 CANCELLED AT 2025-08-06T14:54:08 ***
+slurmstepd: error: *** STEP 7424275.0 ON cn-l034 CANCELLED AT 2025-08-06T14:54:08 ***
+slurmstepd: error: container_p_join: open failed for /var/opt/slurm/localstorage/7424275/.ns: No such file or directory
+slurmstepd: error: container_g_join(7424275): No such file or directory

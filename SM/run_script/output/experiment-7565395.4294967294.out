@@ -1,0 +1,93 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+33_skin
+NpzFile '/network/scratch/z/zanj/ADBench/adbench/datasets/Classical/33_skin.npz' with keys: X, y
+subsampling for dataset 33_skin...
+{'Samples': 50000, 'Features': 3, 'Anomalies': np.int32(10359), 'Anomalies Ratio(%)': np.float64(20.72)}
+ScoreMatching_norm
+Epoch 5, Fold 0, Train Loss: 0.038748209554005444, Val Loss: 0.03173353072376021, current_sigma: 4.000000
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mDSM_annealing--dataset:33_skin [0m at: [34mhttps://wandb.ai/zanjieid-mcgill-university/norm%20only/runs/px00nc2c[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20250825_224012-px00nc2c/logs[0m
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Mon Aug 25 22:40:21 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:CA:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1751914
+            GPU Utilization               : 1 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 532 MiB
+            Time                          : 8951 ms
+            Is Running                    : 0
+
+Mon Aug 25 22:40:21 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:CA:00.0 Off |                    0 |
+| N/A   31C    P0             89W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Mon Aug 25 22:40:21 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:CA:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1751914
+            GPU Utilization               : 1 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 532 MiB
+            Time                          : 8951 ms
+            Is Running                    : 0
+
+Mon Aug 25 22:40:21 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:CA:00.0 Off |                    0 |
+| N/A   31C    P0             89W /  325W |       0MiB /  46068MiB |     11%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

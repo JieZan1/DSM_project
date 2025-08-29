@@ -1,0 +1,8 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+  File "/home/mila/z/zanj/today/DTE/run_cos.py", line 189
+    with open(f"/home/mila/z/zanj/today/DTE/results/SM_COS.out", "a") as FILE:
+                                                                              ^
+IndentationError: unindent does not match any outer indentation level
+srun: error: cn-l069: task 0: Exited with exit code 1
+srun: Terminating StepId=7396802.0

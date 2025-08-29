@@ -1,0 +1,1044 @@
+Dataset: 10_cover
+Best f1: 0.8620689655172413
+Best auc: 0.9959366020114943
+Sigma   : [0.5]
+f1_list : [0.8620689655172413]
+auc_list: [0.9959366020114943]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 11_donors
+Best f1: 0.3658872077028886
+Best auc: 0.8797774799680943
+Sigma   : [0.5]
+f1_list : [0.3658872077028886]
+auc_list: [0.8797774799680943]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 12_fault
+Best f1: 0.5423476968796433
+Best auc: 0.548199830318598
+Sigma   : [0.5]
+f1_list : [0.5423476968796433]
+auc_list: [0.548199830318598]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 13_fraud
+Best f1: 0.8043478260869565
+Best auc: 0.9571380906084588
+Sigma   : [0.5]
+f1_list : [0.8043478260869565]
+auc_list: [0.9571380906084588]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 14_glass
+Best f1: 0.3
+Best auc: 0.7641263157894735
+Sigma   : [0.5]
+f1_list : [0.3]
+auc_list: [0.7641263157894735]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 15_Hepatitis
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 16_http
+Best f1: 0.9285714285714286
+Best auc: 0.9994578748694884
+Sigma   : [0.5]
+f1_list : [0.9285714285714286]
+auc_list: [0.9994578748694884]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 17_InternetAds
+Best f1: 0.6630434782608695
+Best auc: 0.780347037057191
+Sigma   : [0.5]
+f1_list : [0.6630434782608695]
+auc_list: [0.780347037057191]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 18_Ionosphere
+Best f1: 0.9085545722713865
+Best auc: 0.9685230239998575
+Sigma   : [0.5]
+f1_list : [0.9085545722713865]
+auc_list: [0.9685230239998575]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 19_landsat
+Best f1: 0.35258814703675917
+Best auc: 0.524917195586627
+Sigma   : [0.5]
+f1_list : [0.35258814703675917]
+auc_list: [0.524917195586627]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 1_ALOI
+Best f1: 0.047082228116710874
+Best auc: 0.48672647861718576
+Sigma   : [0.5]
+f1_list : [0.047082228116710874]
+auc_list: [0.48672647861718576]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 20_letter
+Best f1: 0.04
+Best auc: 0.3868533333333334
+Sigma   : [0.5]
+f1_list : [0.04]
+auc_list: [0.3868533333333334]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 21_Lymphography
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 22_magic.gamma
+Best f1: 0.7864832535885168
+Best auc: 0.8550128439140712
+Sigma   : [0.5]
+f1_list : [0.7864832535885168]
+auc_list: [0.8550128439140712]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 23_mammography
+Best f1: 0.3076923076923077
+Best auc: 0.8199325989886326
+Sigma   : [0.5]
+f1_list : [0.3076923076923077]
+auc_list: [0.8199325989886326]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 24_mnist
+Best f1: 0.5571428571428572
+Best auc: 0.8150078652150515
+Sigma   : [0.5]
+f1_list : [0.5571428571428572]
+auc_list: [0.8150078652150515]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 25_musk
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 26_optdigits
+Best f1: 0.4266666666666667
+Best auc: 0.9232820107908934
+Sigma   : [0.5]
+f1_list : [0.4266666666666667]
+auc_list: [0.9232820107908934]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 27_PageBlocks
+Best f1: 0.5254901960784314
+Best auc: 0.8584283201195267
+Sigma   : [0.5]
+f1_list : [0.5254901960784314]
+auc_list: [0.8584283201195267]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 28_pendigits
+Best f1: 0.7756410256410257
+Best auc: 0.9944070178654629
+Sigma   : [0.5]
+f1_list : [0.7756410256410257]
+auc_list: [0.9944070178654629]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 29_Pima
+Best f1: 0.6290322580645161
+Best auc: 0.6448616533114171
+Sigma   : [0.5]
+f1_list : [0.6290322580645161]
+auc_list: [0.6448616533114171]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 2_annthyroid
+Best f1: 0.45131086142322097
+Best auc: 0.7719710173264517
+Sigma   : [0.5]
+f1_list : [0.45131086142322097]
+auc_list: [0.7719710173264517]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 30_satellite
+Best f1: 0.7013752455795678
+Best auc: 0.778209822110604
+Sigma   : [0.5]
+f1_list : [0.7013752455795678]
+auc_list: [0.778209822110604]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 31_satimage-2
+Best f1: 0.2535211267605634
+Best auc: 0.654374256705621
+Sigma   : [0.5]
+f1_list : [0.2535211267605634]
+auc_list: [0.654374256705621]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 32_shuttle
+Best f1: 0.9854742238678439
+Best auc: 0.9992873710908485
+Sigma   : [0.5]
+f1_list : [0.9854742238678439]
+auc_list: [0.9992873710908485]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 33_skin
+Best f1: 0.669948836760305
+Best auc: 0.8301989187044885
+Sigma   : [0.5]
+f1_list : [0.669948836760305]
+auc_list: [0.8301989187044885]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 34_smtp
+Best f1: 0.42857142857142855
+Best auc: 0.9198561652841536
+Sigma   : [0.5]
+f1_list : [0.42857142857142855]
+auc_list: [0.9198561652841536]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 35_SpamBase
+Best f1: 0.7701012507444908
+Best auc: 0.7987584909643324
+Sigma   : [0.5]
+f1_list : [0.7701012507444908]
+auc_list: [0.7987584909643324]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 36_speech
+Best f1: 0.0
+Best auc: 0.3726998996319839
+Sigma   : [0.5]
+f1_list : [0.0]
+auc_list: [0.3726998996319839]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 37_Stamps
+Best f1: 0.4810126582278481
+Best auc: 0.830555479282792
+Sigma   : [0.5]
+f1_list : [0.4810126582278481]
+auc_list: [0.830555479282792]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 38_thyroid
+Best f1: 0.3548387096774194
+Best auc: 0.8011892859022259
+Sigma   : [0.5]
+f1_list : [0.3548387096774194]
+auc_list: [0.8011892859022259]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 39_vertebral
+Best f1: 0.38613861386138615
+Best auc: 0.726388674502194
+Sigma   : [0.5]
+f1_list : [0.38613861386138615]
+auc_list: [0.726388674502194]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 3_backdoor
+Best f1: 0.8811074918566775
+Best auc: 0.9721797977212856
+Sigma   : [0.5]
+f1_list : [0.8811074918566775]
+auc_list: [0.9721797977212856]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 40_vowels
+Best f1: 0.46
+Best auc: 0.8966998577524893
+Sigma   : [0.5]
+f1_list : [0.46]
+auc_list: [0.8966998577524893]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 41_Waveform
+Best f1: 0.13
+Best auc: 0.6531358467983244
+Sigma   : [0.5]
+f1_list : [0.13]
+auc_list: [0.6531358467983244]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 42_WBC
+Best f1: 0.5217391304347826
+Best auc: 0.8183848327408623
+Sigma   : [0.5]
+f1_list : [0.5217391304347826]
+auc_list: [0.8183848327408623]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 43_WDBC
+Best f1: 0.782608695652174
+Best auc: 0.9943985062683383
+Sigma   : [0.5]
+f1_list : [0.782608695652174]
+auc_list: [0.9943985062683383]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 44_Wilt
+Best f1: 0.1556420233463035
+Best auc: 0.6441420156699653
+Sigma   : [0.5]
+f1_list : [0.1556420233463035]
+auc_list: [0.6441420156699653]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 45_wine
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 46_WPBC
+Best f1: 0.614406779661017
+Best auc: 0.7929385925991659
+Sigma   : [0.5]
+f1_list : [0.614406779661017]
+auc_list: [0.7929385925991659]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 47_yeast
+Best f1: 0.504930966469428
+Best auc: 0.4984007131246395
+Sigma   : [0.5]
+f1_list : [0.504930966469428]
+auc_list: [0.4984007131246395]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 4_breastw
+Best f1: 0.8674698795180723
+Best auc: 0.9504725488781474
+Sigma   : [0.5]
+f1_list : [0.8674698795180723]
+auc_list: [0.9504725488781474]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 5_campaign
+Best f1: 0.4674568965517241
+Best auc: 0.761031418767195
+Sigma   : [0.5]
+f1_list : [0.4674568965517241]
+auc_list: [0.761031418767195]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 6_cardio
+Best f1: 0.5681818181818182
+Best auc: 0.7760525447949874
+Sigma   : [0.5]
+f1_list : [0.5681818181818182]
+auc_list: [0.7760525447949874]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 7_Cardiotocography
+Best f1: 0.3133047210300429
+Best auc: 0.4978280345014376
+Sigma   : [0.5]
+f1_list : [0.3133047210300429]
+auc_list: [0.4978280345014376]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 8_celeba
+Best f1: 0.024505183788878417
+Best auc: 0.6484497936934495
+Sigma   : [0.5]
+f1_list : [0.024505183788878417]
+auc_list: [0.6484497936934495]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 9_census
+Best f1: 0.16220574008384392
+Best auc: 0.6373545081933114
+Sigma   : [0.5]
+f1_list : [0.16220574008384392]
+auc_list: [0.6373545081933114]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 10_cover
+Best f1: 0.5064655172413793
+Best auc: 0.9727696732574845
+Sigma   : [0.5]
+f1_list : [0.5064655172413793]
+auc_list: [0.9727696732574845]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 11_donors
+Best f1: 0.6681568088033012
+Best auc: 0.9656808482000931
+Sigma   : [0.5]
+f1_list : [0.6681568088033012]
+auc_list: [0.9656808482000931]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 12_fault
+Best f1: 0.549777117384844
+Best auc: 0.5252459677230349
+Sigma   : [0.5]
+f1_list : [0.549777117384844]
+auc_list: [0.5252459677230349]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 13_fraud
+Best f1: 0.532608695652174
+Best auc: 0.9346676144976322
+Sigma   : [0.5]
+f1_list : [0.532608695652174]
+auc_list: [0.9346676144976322]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 14_glass
+Best f1: 0.64
+Best auc: 0.9023999999999999
+Sigma   : [0.5]
+f1_list : [0.64]
+auc_list: [0.9023999999999999]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 15_Hepatitis
+Best f1: 0.9506172839506173
+Best auc: 0.9966999616959841
+Sigma   : [0.5]
+f1_list : [0.9506172839506173]
+auc_list: [0.9966999616959841]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 16_http
+Best f1: 0.9285714285714286
+Best auc: 0.999437796160951
+Sigma   : [0.5]
+f1_list : [0.9285714285714286]
+auc_list: [0.999437796160951]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 17_InternetAds
+Best f1: 0.6929347826086957
+Best auc: 0.8000115633672524
+Sigma   : [0.5]
+f1_list : [0.6929347826086957]
+auc_list: [0.8000115633672524]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 18_Ionosphere
+Best f1: 0.8849557522123894
+Best auc: 0.9672842641855821
+Sigma   : [0.5]
+f1_list : [0.8849557522123894]
+auc_list: [0.9672842641855821]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 19_landsat
+Best f1: 0.3953488372093023
+Best auc: 0.5496936758689868
+Sigma   : [0.5]
+f1_list : [0.3953488372093023]
+auc_list: [0.5496936758689868]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 10_cover
+Best f1: 0.07112068965517242
+Best auc: 0.5
+Sigma   : [0.5]
+f1_list : [0.07112068965517242]
+auc_list: [0.5]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 11_donors
+Best f1: 0.011348005502063274
+Best auc: 0.5
+Sigma   : [0.5]
+f1_list : [0.011348005502063274]
+auc_list: [0.5]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 12_fault
+Best f1: 0.5215453194650818
+Best auc: 0.53505186532359
+Sigma   : [0.5]
+f1_list : [0.5215453194650818]
+auc_list: [0.53505186532359]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 13_fraud
+Best f1: 0.358695652173913
+Best auc: 0.5
+Sigma   : [0.5]
+f1_list : [0.358695652173913]
+auc_list: [0.5]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 14_glass
+Best f1: 0.16
+Best auc: 0.7192421052631579
+Sigma   : [0.5]
+f1_list : [0.16]
+auc_list: [0.7192421052631579]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 15_Hepatitis
+Best f1: 0.5370370370370371
+Best auc: 0.7555172515395268
+Sigma   : [0.5]
+f1_list : [0.5370370370370371]
+auc_list: [0.7555172515395268]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 16_http
+Best f1: 0.1683673469387755
+Best auc: 0.5
+Sigma   : [0.5]
+f1_list : [0.1683673469387755]
+auc_list: [0.5]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 17_InternetAds
+Best f1: 0.4266304347826087
+Best auc: 0.49968710888610757
+Sigma   : [0.5]
+f1_list : [0.4266304347826087]
+auc_list: [0.49968710888610757]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 18_Ionosphere
+Best f1: 0.7935103244837758
+Best auc: 0.9126184174174978
+Sigma   : [0.5]
+f1_list : [0.7935103244837758]
+auc_list: [0.9126184174174978]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 19_landsat
+Best f1: 0.024756189047261814
+Best auc: 0.5
+Sigma   : [0.5]
+f1_list : [0.024756189047261814]
+auc_list: [0.5]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 10_cover
+Best f1: 0.5948275862068966
+Best auc: 0.9841662524781698
+Sigma   : [0.5]
+f1_list : [0.5948275862068966]
+auc_list: [0.9841662524781698]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 11_donors
+Best f1: 0.2568775790921596
+Best auc: 0.8457542676567078
+Sigma   : [0.5]
+f1_list : [0.2568775790921596]
+auc_list: [0.8457542676567078]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 12_fault
+Best f1: 0.5274888558692422
+Best auc: 0.517063058671329
+Sigma   : [0.5]
+f1_list : [0.5274888558692422]
+auc_list: [0.517063058671329]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 13_fraud
+Best f1: 0.8043478260869565
+Best auc: 0.9662104358977041
+Sigma   : [0.5]
+f1_list : [0.8043478260869565]
+auc_list: [0.9662104358977041]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 14_glass
+Best f1: 0.3
+Best auc: 0.8459789473684209
+Sigma   : [0.5]
+f1_list : [0.3]
+auc_list: [0.8459789473684209]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 15_Hepatitis
+Best f1: 0.9382716049382716
+Best auc: 0.991897227378532
+Sigma   : [0.5]
+f1_list : [0.9382716049382716]
+auc_list: [0.991897227378532]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 16_http
+Best f1: 0.9285714285714286
+Best auc: 0.999437796160951
+Sigma   : [0.5]
+f1_list : [0.9285714285714286]
+auc_list: [0.999437796160951]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 17_InternetAds
+Best f1: 0.4320652173913043
+Best auc: 0.6232127795614082
+Sigma   : [0.5]
+f1_list : [0.4320652173913043]
+auc_list: [0.6232127795614082]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 18_Ionosphere
+Best f1: 0.9085545722713865
+Best auc: 0.9634788653316579
+Sigma   : [0.5]
+f1_list : [0.9085545722713865]
+auc_list: [0.9634788653316579]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 19_landsat
+Best f1: 0.42685671417854465
+Best auc: 0.5740172793100274
+Sigma   : [0.5]
+f1_list : [0.42685671417854465]
+auc_list: [0.5740172793100274]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 1_ALOI
+Best f1: 0.054376657824933686
+Best auc: 0.5326638389174917
+Sigma   : [0.5]
+f1_list : [0.054376657824933686]
+auc_list: [0.5326638389174917]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 20_letter
+Best f1: 0.05
+Best auc: 0.4064
+Sigma   : [0.5]
+f1_list : [0.05]
+auc_list: [0.4064]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 21_Lymphography
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 22_magic.gamma
+Best f1: 0.7123205741626795
+Best auc: 0.7805333587725247
+Sigma   : [0.5]
+f1_list : [0.7123205741626795]
+auc_list: [0.7805333587725247]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 23_mammography
+Best f1: 0.4576923076923077
+Best auc: 0.8784256898567464
+Sigma   : [0.5]
+f1_list : [0.4576923076923077]
+auc_list: [0.8784256898567464]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 24_mnist
+Best f1: 0.6457142857142857
+Best auc: 0.8983389907687213
+Sigma   : [0.5]
+f1_list : [0.6457142857142857]
+auc_list: [0.8983389907687213]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 25_musk
+Best f1: 1.0
+Best auc: 1.0
+Sigma   : [0.5]
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 26_optdigits
+Best f1: 0.5866666666666667
+Best auc: 0.971969996052112
+Sigma   : [0.5]
+f1_list : [0.5866666666666667]
+auc_list: [0.971969996052112]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 27_PageBlocks
+Best f1: 0.46862745098039216
+Best auc: 0.8292928806098432
+Sigma   : [0.5]
+f1_list : [0.46862745098039216]
+auc_list: [0.8292928806098432]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 28_pendigits
+Best f1: 0.8269230769230769
+Best auc: 0.9953140395499644
+Sigma   : [0.5]
+f1_list : [0.8269230769230769]
+auc_list: [0.9953140395499644]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 29_Pima
+Best f1: 0.6451612903225806
+Best auc: 0.6647917950825286
+Sigma   : [0.5]
+f1_list : [0.6451612903225806]
+auc_list: [0.6647917950825286]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 2_annthyroid
+Best f1: 0.44756554307116103
+Best auc: 0.7788346250355374
+Sigma   : [0.5]
+f1_list : [0.44756554307116103]
+auc_list: [0.7788346250355374]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 30_satellite
+Best f1: 0.7210216110019646
+Best auc: 0.8066054761451669
+Sigma   : [0.5]
+f1_list : [0.7210216110019646]
+auc_list: [0.8066054761451669]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 31_satimage-2
+Best f1: 0.7183098591549296
+Best auc: 0.9836548951770637
+Sigma   : [0.5]
+f1_list : [0.7183098591549296]
+auc_list: [0.9836548951770637]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 32_shuttle
+Best f1: 0.9806322984904585
+Best auc: 0.9985267704062455
+Sigma   : [0.5]
+f1_list : [0.9806322984904585]
+auc_list: [0.9985267704062455]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 33_skin
+Best f1: 0.8085722560092673
+Best auc: 0.9030811134691692
+Sigma   : [0.5]
+f1_list : [0.8085722560092673]
+auc_list: [0.9030811134691692]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 34_smtp
+Best f1: 0.6666666666666666
+Best auc: 0.8315963785970589
+Sigma   : [0.5]
+f1_list : [0.6666666666666666]
+auc_list: [0.8315963785970589]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 35_SpamBase
+Best f1: 0.7474687313877308
+Best auc: 0.7781125368475811
+Sigma   : [0.5]
+f1_list : [0.7474687313877308]
+auc_list: [0.7781125368475811]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 36_speech
+Best f1: 0.01639344262295082
+Best auc: 0.38805349343991025
+Sigma   : [0.5]
+f1_list : [0.01639344262295082]
+auc_list: [0.38805349343991025]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 37_Stamps
+Best f1: 0.4936708860759494
+Best auc: 0.7928279194925727
+Sigma   : [0.5]
+f1_list : [0.4936708860759494]
+auc_list: [0.7928279194925727]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 38_thyroid
+Best f1: 0.3333333333333333
+Best auc: 0.7627275225549183
+Sigma   : [0.5]
+f1_list : [0.3333333333333333]
+auc_list: [0.7627275225549183]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 39_vertebral
+Best f1: 0.5643564356435643
+Best auc: 0.8708020022492228
+Sigma   : [0.5]
+f1_list : [0.5643564356435643]
+auc_list: [0.8708020022492228]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 3_backdoor
+Best f1: 0.44788273615635177
+Best auc: 0.9224748921458914
+Sigma   : [0.5]
+f1_list : [0.44788273615635177]
+auc_list: [0.9224748921458914]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 40_vowels
+Best f1: 0.26
+Best auc: 0.8574110953058321
+Sigma   : [0.5]
+f1_list : [0.26]
+auc_list: [0.8574110953058321]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 41_Waveform
+Best f1: 0.12
+Best auc: 0.650592459605027
+Sigma   : [0.5]
+f1_list : [0.12]
+auc_list: [0.650592459605027]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 42_WBC
+Best f1: 0.2826086956521739
+Best auc: 0.5159055692279646
+Sigma   : [0.5]
+f1_list : [0.2826086956521739]
+auc_list: [0.5159055692279646]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 43_WDBC
+Best f1: 0.782608695652174
+Best auc: 0.9927091668889482
+Sigma   : [0.5]
+f1_list : [0.782608695652174]
+auc_list: [0.9927091668889482]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 44_Wilt
+Best f1: 0.3346303501945525
+Best auc: 0.8005192616386083
+Sigma   : [0.5]
+f1_list : [0.3346303501945525]
+auc_list: [0.8005192616386083]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 45_wine
+Best f1: 0.8356164383561644
+Best auc: 0.9886978904701322
+Sigma   : [0.5]
+f1_list : [0.8356164383561644]
+auc_list: [0.9886978904701322]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 46_WPBC
+Best f1: 0.5127118644067796
+Best auc: 0.6580220072765995
+Sigma   : [0.5]
+f1_list : [0.5127118644067796]
+auc_list: [0.6580220072765995]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 47_yeast
+Best f1: 0.5108481262327417
+Best auc: 0.5128366468621306
+Sigma   : [0.5]
+f1_list : [0.5108481262327417]
+auc_list: [0.5128366468621306]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 4_breastw
+Best f1: 0.7891566265060241
+Best auc: 0.8766052232883631
+Sigma   : [0.5]
+f1_list : [0.7891566265060241]
+auc_list: [0.8766052232883631]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 5_campaign
+Best f1: 0.4963362068965517
+Best auc: 0.7872994842870783
+Sigma   : [0.5]
+f1_list : [0.4963362068965517]
+auc_list: [0.7872994842870783]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 6_cardio
+Best f1: 0.5170454545454546
+Best auc: 0.7809373969440474
+Sigma   : [0.5]
+f1_list : [0.5170454545454546]
+auc_list: [0.7809373969440474]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 7_Cardiotocography
+Best f1: 0.34120171673819744
+Best auc: 0.4983697237384891
+Sigma   : [0.5]
+f1_list : [0.34120171673819744]
+auc_list: [0.4983697237384891]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 8_celeba
+Best f1: 0.04147031102733271
+Best auc: 0.4752111666114377
+Sigma   : [0.5]
+f1_list : [0.04147031102733271]
+auc_list: [0.4752111666114377]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 9_census
+Best f1: 0.21541438245727185
+Best auc: 0.6390449284648281
+Sigma   : [0.5]
+f1_list : [0.21541438245727185]
+auc_list: [0.6390449284648281]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 10_cover
+Best f1: 0.5948275862068966
+Best auc: 0.9841662524781698
+Sigma   : [0.5]
+f1_list : [0.5948275862068966]
+auc_list: [0.9841662524781698]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+
+Dataset: 10_cover
+Best f1: 0.5926724137931034
+Best auc: 0.9721747993796221
+Sigma   : [0.5]
+f1_list : [0.5926724137931034]
+auc_list: [0.9721747993796221]
+best_sigma_f1 : 0.5
+best_sigma_auc: 0.5
+

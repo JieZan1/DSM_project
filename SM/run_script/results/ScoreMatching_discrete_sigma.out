@@ -1,0 +1,117 @@
+Dataset: 11_donors
+Best f1: 0.7936726272352133
+Best auc: 0.9669181610733348
+Annealing type  : ['exponential']
+f1_list : [0.7936726272352133]
+auc_list: [0.9669181610733348]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 12_fault
+Best f1: 0.4962852897473997
+Best auc: 0.48010696490594873
+Annealing type  : ['exponential']
+f1_list : [0.4962852897473997]
+auc_list: [0.48010696490594873]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 13_fraud
+Best f1: 0.6847826086956522
+Best auc: 0.8895236800931103
+Annealing type  : ['exponential']
+f1_list : [0.6847826086956522]
+auc_list: [0.8895236800931103]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 14_glass
+Best f1: 0.6
+Best auc: 0.8670315789473685
+Annealing type  : ['exponential']
+f1_list : [0.6]
+auc_list: [0.8670315789473685]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 15_Hepatitis
+Best f1: 0.8888888888888888
+Best auc: 0.9562450278440732
+Annealing type  : ['exponential']
+f1_list : [0.8888888888888888]
+auc_list: [0.9562450278440732]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 16_http
+Best f1: 0.6836734693877551
+Best auc: 0.9975938331319999
+Annealing type  : ['exponential']
+f1_list : [0.6836734693877551]
+auc_list: [0.9975938331319999]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 17_InternetAds
+Best f1: 0.6847826086956522
+Best auc: 0.8036268161288567
+Annealing type  : ['exponential']
+f1_list : [0.6847826086956522]
+auc_list: [0.8036268161288567]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 18_Ionosphere
+Best f1: 0.911504424778761
+Best auc: 0.970635154042902
+Annealing type  : ['exponential']
+f1_list : [0.911504424778761]
+auc_list: [0.970635154042902]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 19_landsat
+Best f1: 0.3758439609902476
+Best auc: 0.5344023187294276
+Annealing type  : ['exponential']
+f1_list : [0.3758439609902476]
+auc_list: [0.5344023187294276]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 1_ALOI
+Best f1: 0.06697612732095491
+Best auc: 0.5475729685986845
+Annealing type  : ['exponential']
+f1_list : [0.06697612732095491]
+auc_list: [0.5475729685986845]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 20_letter
+Best f1: 0.08
+Best auc: 0.5002
+Annealing type  : ['exponential']
+f1_list : [0.08]
+auc_list: [0.5002]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 21_Lymphography
+Best f1: 1.0
+Best auc: 1.0
+Annealing type  : ['exponential']
+f1_list : [1.0]
+auc_list: [1.0]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 22_magic.gamma
+Best f1: 0.6439892344497608
+Best auc: 0.6936420224661557
+Annealing type  : ['exponential']
+f1_list : [0.6439892344497608]
+auc_list: [0.6936420224661557]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+

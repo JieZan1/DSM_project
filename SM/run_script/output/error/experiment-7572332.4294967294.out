@@ -1,0 +1,1876 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-28 10:07:49.580973: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-08-28 10:07:50.169139: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1756390070.380960  832313 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1756390070.448258  832313 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1756390070.896968  832313 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756390070.897006  832313 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756390070.897009  832313 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1756390070.897012  832313 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-28 10:07:50.972764: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/SM/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_100804-y7xgurdq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:10_cover 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/y7xgurdq
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▄▄▅▆▇█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▄▄▅██
+wandb:                                                  auc_pr ▅▆▆▅▆▆▇▇▇▇█▇█████████████████▇▇▇▇█▇▄▃▃▂▁
+wandb:                                                 auc_roc ███████████████████████████████▇█▇▇▆▅▃▂▁
+wandb:                                           current_sigma █▇▆▆▆▆▅▅▅▄▄▄▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇█▇▇▇▆▆▅▂▄▃▆▅▁
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▇▇▇██▇▆▆▅▄▄▄▄▅▅▅▅▅▅▅▄▄▄▄▄▄▄▃▃▃▂▂▁▁▁▁▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▅▆████▇▆▆▆██▇▇▇▇▇▇▇▆▆▅▅▅▅▄▄▃▃▃▃▂▁▁▁▂▂▁▃▃
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▄▅▆▆▆▆▆▆█
+wandb:       differences/temporal_euclidean_low_vs_high_scaled █▄▃▄▄▃▃▂▂▃▄▄▄▄▄▅▅▅▅▆▆▆▇▇▅▆▆▆▆▅▅▃▂▁▂▁▁▁▁▁
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▆▅▅▆▆▆▆▆█
+wandb:                             euclidean/inter_scaled_mean ▇██▇▇▅▄▄▄▄▄▅▆▅▅▅▆▅▆▅▆▆▅▆▆▅▆▆▆▄▄▆▆▆▇▄▃▁▁▁
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▅▆▆▇█
+wandb:                        euclidean/intra_high_scaled_mean ▆▆▆▆▅▄▄▄▄▄▄▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇██▇█▄▃▃▃▂▂▁▁
+wandb:                    euclidean/intra_high_std_scaled_mean ▆▆▅▄▄▃▃▃▄▅▅▅▅▅▅▆▆▇▇▇▇▇▇█▇▇▇██▇█▅▃▃▃▄▂▂▁▁
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▃▃▄▄▅▅▆▆▆▇▇█
+wandb:                         euclidean/intra_low_scaled_mean ▆▇██▆▄▄▄▄▆▆▆▆▆▆▅▆▆▆▆▆▆▆▆▅▅▅▅▅▅▅▅▅▅▅▂▂▁▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▅▇███▆▆▆▄▄▄▄▄▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▇▇▄▂▂▂▁
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▆▇▇█▇▇█▇▇▆▇████▇▇▇▇█▇▇█▆▇▆▇▇▇▆▇▆▇▅▅▅▂▄▁▁
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ████▇▇█████▇████████▇▇▇▇▇▆▆▇▇▇▇▆▆▆▇▃▄▁▂▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▆▆▆▆▆▆▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇█▇▇▇███▇█▇██▂▂▁▁▁▁▁
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▇███████▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▅▃▅▂▁▂
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean █▇█▇▇▆▇█▇██▇▇▇▇▇▇▇▇▇██▇▇▇████▇▇▇▇▆▄▃▂▂▂▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▃▅█▂▂▂▁▂▁▁▁▂▁▁
+wandb:                      euclidean_temporal/low_scaled_mean ▃▃▃▃▃▂▂▂▂▃▄▄▄▄▄▄▄▄▄▅▅▆▅▆▆▇▆▇▆▇▄█▇▂▄▅▁▁▁▁
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ██████▇▇▇▇████████████▇▇▇▇▇▇▆▇▆▆▅▅▄▂▁▂▂▁
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▁▁▂▂▁▁▃▃▃▂▁▂▂▁▂▁▁▂▂▂▁▂▂▁▁▂▁▂▂▂▃▂▅▆▄██▃▃▆
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ████▇▇▇▇▇███████████▇▇▇▇▇▇▇▇▇▇▄▃▅▂▂▂▂▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▁▁▁▂▂▃▄▄▃▃▁▁▂▁▁▂▁▁▂▂▂▂▃▁▂▁▂▁▁▁▂▃▃▂▅▆▇▅█▅
+wandb:                                                f1_score ▅▆▆▆▇▇▇▇█▇████████████▇▇████▇█▇█▇▇▅▄▁▂▁▁
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ██████▇▇▆▆▆▆▅▅▅▅▅▄▄▄▄▃▃▃▃▃▃▂▂▂▁▂▁▁▂▁▁▂▁▂
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▁▁▁▂▂▂▂▃▃▃▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▇▇▇▇███▇█
+wandb:                   neighbor_cosine/projection_ratio_mean █████▇▆▆▆▆▆▅▄▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▂▃▃▂▂▂▁
+wandb:                    neighbor_cosine/projection_ratio_std ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▇▇▇▇█
+wandb:                                     norms/avg_mean_high ▆▄▄▄▄▄▄▄▆▆▆▆▆▆▅▆▆▆▆▆▆▆▆▆▇▇▇███▄▃▂▄▃▂▂▂▁▁
+wandb:                           norms/avg_mean_high_perturbed ██████▇▇▇▇▇██▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▄▄▄▁▁
+wandb:                                      norms/avg_mean_low ▇▇██▇▆▆▄▄▄▅▅▅▆▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▂▂▁▁▁▁
+wandb:                            norms/avg_mean_low_perturbed ██████▇▇▇▇▇▇▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▃▂▂▁▁
+wandb:                                norms/avg_ratio_low_high ██▇▇▇▆▅▅▅▅▅▅▅▅▅▅▅▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▅▅▅▄▅▅▄▄▄▃▂▃▃▂▂▂▂▂▂▃▃▆▆▄▄▃▄▄▂▂▅▄▃▃▄▄▃▁▂
+wandb:                                         norms/mean_high ▄▄▄▄▄▄▅▄▄▃▃▃▃▅▅▄▄▄▄▄▄▅▄▅▅▃▄▅▃▄▄▅█▄▆▄▂▂▁▁
+wandb:                               norms/mean_high_perturbed ▆█▇▇█▇█▇▇▇▆▆▇▇▇▇▇▇▇▆▆▆▆▇▇▆▇▆▆▆▅▆▆▆▅▅▂▂▁▁
+wandb:                                          norms/mean_low ███▇▆▅▅▅▄▄▄▄▄▆▅▄▅▅▅▅▆▆▆▅▅▅▅▆▆▄▅▂▂▂▂▂▁▁▁▁
+wandb:                                norms/mean_low_perturbed ▇▇▆█▆▇▇▇█▇▆█▇▆▇▆▆▆▇▆▇▆▆▆▆▇▆▆▆▅▅▆▅▆▆▄▂▂▁▁
+wandb:                                    norms/ratio_low_high ██▇▇█▇▇▇▇▆▆▆▆▅▄▅▅▄▄▄▄▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▇▅█▃▅▄▅▆▅▆█▆▄▆▆▅▅▇▅▃▅▆▆▅▃▅▅▇▆▄▇▃▄▄▃▂▁▆▆
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▂▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▅▅▅▄▅▅▅▅▅▅▆▅██▃▃▂▄▅▄▁▁
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁▁▂▂▂▁▂▂▂▅▄▃▂█▄▂▃▁▁
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▃▃▂▂▂▂▂▂▂▂▄▄▄▄▄▄▅▅▅▅▆▆▇▇▇▇▆▇▇█▄▃▃▂▂▁▁▁▁▁
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std  █▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▁▂▃▅▇▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 14739.44528
+wandb:                                                Val Loss 14755.61644
+wandb:                                                  auc_pr 0.05832
+wandb:                                                 auc_roc 0.62016
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -2.72231
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.00147
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.03184
+wandb:              differences/temporal_euclidean_low_vs_high 11.31624
+wandb:       differences/temporal_euclidean_low_vs_high_scaled 0.00229
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 50.33296
+wandb:                             euclidean/inter_scaled_mean 0.09258
+wandb:                               euclidean/intra_high_mean 51.101
+wandb:                        euclidean/intra_high_scaled_mean 0.03861
+wandb:                    euclidean/intra_high_std_scaled_mean 0.01462
+wandb:                                euclidean/intra_low_mean 48.37869
+wandb:                         euclidean/intra_low_scaled_mean 0.03714
+wandb:                     euclidean/intra_low_std_scaled_mean 0.04645
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.15187
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.06412
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.02735
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.05565
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.05086
+wandb:                     euclidean_temporal/high_scaled_mean 0.04957
+wandb:                      euclidean_temporal/low_scaled_mean 0.05299
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.06293
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.02369
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.0475
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.01927
+wandb:                                                f1_score 0.10129
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.38053
+wandb:                 neighbor_cosine/cosine_similarities_std 0.50729
+wandb:                   neighbor_cosine/projection_ratio_mean 0.42964
+wandb:                    neighbor_cosine/projection_ratio_std 0.69755
+wandb:                                     norms/avg_mean_high 0.02789
+wandb:                           norms/avg_mean_high_perturbed 0.04536
+wandb:                                      norms/avg_mean_low 0.02647
+wandb:                            norms/avg_mean_low_perturbed 0.0388
+wandb:                                norms/avg_ratio_low_high 0.94899
+wandb:                      norms/avg_ratio_low_high_perturbed 0.85535
+wandb:                                         norms/mean_high 0.06694
+wandb:                               norms/mean_high_perturbed 0.11552
+wandb:                                          norms/mean_low 0.06371
+wandb:                                norms/mean_low_perturbed 0.09702
+wandb:                                    norms/ratio_low_high 0.95175
+wandb:                          norms/ratio_low_high_perturbed 0.83981
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.02378
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.01309
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.02607
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.01231
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:10_cover  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/y7xgurdq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_100804-y7xgurdq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_101758-wxfviejj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:11_donors 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/wxfviejj
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▄▄▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▄▅▅▅▇█
+wandb:                                                  auc_pr ▂▂▃▃▁▁▂▂▄▄▅▅▆▆▆██▆▆▆▇▇▇▆▅▆▆█▆▆▆▆▇▄▅▅▄▄▄▄
+wandb:                                                 auc_roc ▆▇▇▇▇▇██████▇▇██████▇▇▇▅█▇█▇▄▄▅▅▅▁▅▆█▂▇▁
+wandb:                                           current_sigma ████▆▅▅▅▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▃▄▅▄▆▄▃█▆▁▄▄
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▅█▇█▆▇▆▅▆▄▄▄▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▁▂▂▂▂▂▁▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▇▅▂▃▄▄▄▄▅▇▇▇█▆▇▇▇▇▅▅▄▄▄▅▄▂▃▄▄▄▂▃▄▅▄▄▃▁▁▃
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▃▄▄▃▅▇█
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▇▆▆▇█▇█▆▆▆▆▆▆▆▆▅▆▅▅▅▅▅▄▅▅▄▄▄▃▄▃▃▃▃▂▃▂▁▂▂
+wandb:                                                   epoch ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▄█
+wandb:                             euclidean/inter_scaled_mean ▆▅█▄▄▄▄▇▅▄▃▄▃▂▃▃▂▃▂▃▂▂▂▂▂▂▂▂▃▂▂▂▁▄▁▂▃▁▃▃
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▅▅▅▆█
+wandb:                        euclidean/intra_high_scaled_mean █▇▆▅▆▆▇▅▅▅▄▄▃▄▄▃▃▃▄▃▄▃▄▃▃▃▃▁▂▃▂▁▁▂▂▁▄▄▄▃
+wandb:                    euclidean/intra_high_std_scaled_mean ▅▇███▆▇▅▅▅▇▆▅▅▅▅▄▄▃▄▄▄▄▄▅▂▂▂▂▂▁▁▁▂▂▁▁▂▁▂
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▅▆▅▇▆▇▇█
+wandb:                         euclidean/intra_low_scaled_mean ▄▅███▆▆▅▅▄▆▆▅▅▄▄▄▄▃▃▃▃▃▂▂▃▂▁▁▂▂▁▁▁▁▁▂▂▂▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▂▃▃▄▅▇▇▇█▇▇▇█▆▆▅▄▃▃▄▄▄▃▄▃▂▂▁▁▂▁▁▁▂▁▂▂▂▂▂
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▇▇▆▆▇▆▇▇▇▆█▇▇▇█▇█▇▇▇███▇█▆▇▆▄█▃▃▃▅▅▂▂▂▁▂
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▃▃▄▆▆▆▅▅▅▆▇▇████▇████████▄▅▆▅▅▇▄▄▁▂▂▃▃▃▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▄▇▇▇▆▆▇██▇▇███▇████▇█▇███▇▆▄▅▆▃▂▁▁▃▂▃▃▄▁
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▇▇▇▇▇▆▇▇▇▇█▇▇██▇██▇█▇▇▇▇▇▆▄▆▆▄▆▆▄▃▃▂▁▂▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean █▇▇█▇▇▇▇▇▇█████▇▇▇▇██▇██▆▆▅▅▅▃▃▂▂▁▁▃▂▃▁▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▂▂▁▂▂▁▂▂▁▂▂▂▂▃▁▂▂▃▂▃▃▃▂▁▃▂▁▂▂▂▃▂▂▄▂█▁
+wandb:                      euclidean_temporal/low_scaled_mean ▂▇█▂▄▄▆▅▃▄▄▃▄▃▄▃▃▄▃▂▃▃▃▂▂▄▁▂▁▂▁▂▁▂▁▂▅▃▅▁
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▆▆▆▆▅▆▆▇▇▇▇▇▇██████▇█████▇▇▅▆▆▅▆▄▃▂▃▄▄▃▁
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▆▂▂▃▂▄▂▃▂▂▁▂▂▂▂▁▁▁▁▄▂▁▁▃▄▅▅▄▅▃▆▆▇▇█▇▇▇▅▆
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▄▆▆▆▇▆▆▇▇▇██████▇▇██▇▇▇▇▇▅▆▆▅▅▅▄▄▄▃▂▂▃▃▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▅▃▁▁▂▂▂▅▄▄▃▁▃▂▂▁▂▁▂▃▂▂▃▂▂▂▂▃▂▁▅▄▄▆▃▇▅█▇▆
+wandb:                                                f1_score ▃▁▁▂▃▃▅▄▅▆▇▆▆▅▆▆▄▅▆▄▄▃▃█▃▄▃▅▄▄▄▄▄▃▃▃▇█▄▃
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ██████▇▅▅▄▃▂▂▂▃▂▁▂▂▁▂▂▂▃▃▃▄▆▆▇▆▇▇█▇▇████
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▂▂▂▂▃▃▃▄▄▅▅▅▆▇██▇█████▇▇▇▆▅▆▅▄▄▄▃▃▃▄▃▃▃
+wandb:                   neighbor_cosine/projection_ratio_mean ▇▇▆▆▄▄▃▃▂▂▂▂▂▂▁▁▁▁▃▃▄▃▃▄▄▅▅▆▆▆▇▆▇▇▇▇████
+wandb:                    neighbor_cosine/projection_ratio_std ▁▁▁▂▂▃▄▅▅▅▆▇▇▇██▇██▇▆▅▄▄▄▄▃▄▃▃▂▂▂▁▂▂▂▁▂▁
+wandb:                                     norms/avg_mean_high ▅▆▆██▅▄▄▃▃▃▃▃▃▃▂▂▂▃▄▃▂▂▃▁▂▁▆▅▅▁▂▄▄▂▁▂▃▇▂
+wandb:                           norms/avg_mean_high_perturbed ▄▆▆▅▆▇▇▇▇▇▇█▇████████████▇▇▇▇▇▅▆▄▄▄▂▁▄▃▂
+wandb:                                      norms/avg_mean_low ███▇▇▄▄▅▅▅▄▄▄▄▃▃▃▃▃▃▃▃▃▃▃▂▂▁▁▁▁▂▁▁▁▂▂▂▂▁
+wandb:                            norms/avg_mean_low_perturbed ▁▃▃▆█▇▆█▇█▇██▇▇▇▇▇▇█▇▇█▇▇▇█▇▇▇▆▅▄▃▁▂▂▂▂▂
+wandb:                                norms/avg_ratio_low_high ▇▇▇▇▇█████▇▇▇▆▆▅▅▅▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed ██▇▆▆▆▅▅▅▅▄▃▄▃▃▄▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁
+wandb:                                         norms/mean_high ▃▆▆█▄▂▂▃▃▃▃▂▄▂▅▂▃▃▂▃▃▄▂▄▃▃▂▂▂▅▂▄▅▂▂▁▂▅▅▂
+wandb:                               norms/mean_high_perturbed ▁▆▅▆▆▇█▆▆▆▇█▇█▇█▇███▇██▇▇▆█▇▄▃▇▅▄▄▅▇▂▂█▃
+wandb:                                          norms/mean_low ▄▆▇▆██▄▅▅▆▄▃▆▄▄▃▃▃▃▄▃▃▃▃▂▃▁▂▂▂▃▁▂▄▂▂▃▁▄▁
+wandb:                                norms/mean_low_perturbed ▇▇▇▅▆▇▇▇▇▇▇▇█▇▇▇▇▆▇█▇▇▇▆▆▇▆▇▅▅▅▆▆▅▄▂▅▁▂▁
+wandb:                                    norms/ratio_low_high ▇▇█▆▇▇▇██▇▇▆▆▆▅▄▄▃▄▃▂▃▃▃▃▂▂▂▂▃▂▂▂▂▁▂▁▂▁▁
+wandb:                          norms/ratio_low_high_perturbed ▇█▇█▆▅▄▄▅▅▄▄▄▄▄▄▄▄▄▃▃▃▃▃▃▃▃▃▃▃▂▃▂▂▁▃▂▂▃▂
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled  ▁▁▂▂▁▃▂▃▃▁▁▂▂▂▂▂▂▂▂▃▂▂▃▃▃▃▃▂▃▂▂▄▃▃▄▄▆██
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▃▃▂▃▃▁▁▁▁▁▃▂▂▂▂▂▂▂▂▄▂▃▃▂▁▃▃▁▂▄▂▃▃▅▅▆▄▇█▇
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▄██▅▆▆▄▅▅▆▇▄▆▄▄▄▄▄▃▃▃▆▄▄▃▃▃▃▂▃▂▃▁▁▃▄▄▅▆▂
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std █▆▅▆▄▃▂▃▃▂▂▂▂▄▂▁▂▂▃▂▂▄▂▂▂▁▂▄▂▄▂▂▄▃▇▇▇▄▄▄
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 5890.35805
+wandb:                                                Val Loss 6254.91377
+wandb:                                                  auc_pr 0.76337
+wandb:                                                 auc_roc 0.76842
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -6.80288
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.00995
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.01402
+wandb:              differences/temporal_euclidean_low_vs_high 10.60013
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.02077
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 82.07625
+wandb:                             euclidean/inter_scaled_mean 0.07616
+wandb:                               euclidean/intra_high_mean 75.5073
+wandb:                        euclidean/intra_high_scaled_mean 0.09866
+wandb:                    euclidean/intra_high_std_scaled_mean 0.04679
+wandb:                                euclidean/intra_low_mean 68.70442
+wandb:                         euclidean/intra_low_scaled_mean 0.08871
+wandb:                     euclidean/intra_low_std_scaled_mean 0.06081
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.20407
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.34388
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.08081
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.21881
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.08544
+wandb:                     euclidean_temporal/high_scaled_mean 0.0377
+wandb:                      euclidean_temporal/low_scaled_mean 0.03558
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.39126
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.16106
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.23607
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.09913
+wandb:                                                f1_score 0.74519
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.95603
+wandb:                 neighbor_cosine/cosine_similarities_std 0.10676
+wandb:                   neighbor_cosine/projection_ratio_mean 0.9598
+wandb:                    neighbor_cosine/projection_ratio_std 0.1415
+wandb:                                     norms/avg_mean_high 0.0905
+wandb:                           norms/avg_mean_high_perturbed 0.24972
+wandb:                                      norms/avg_mean_low 0.06667
+wandb:                            norms/avg_mean_low_perturbed 0.15416
+wandb:                                norms/avg_ratio_low_high 0.73668
+wandb:                      norms/avg_ratio_low_high_perturbed 0.61733
+wandb:                                         norms/mean_high 0.06593
+wandb:                               norms/mean_high_perturbed 0.1747
+wandb:                                          norms/mean_low 0.04021
+wandb:                                norms/mean_low_perturbed 0.10453
+wandb:                                    norms/ratio_low_high 0.60988
+wandb:                          norms/ratio_low_high_perturbed 0.59833
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.10913
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.06438
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.08836
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.04218
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:11_donors  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/wxfviejj
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_101758-wxfviejj/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_102725-ijyxmzgf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:12_fault 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/ijyxmzgf
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▅▅▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▄▄▅█
+wandb:                                                  auc_pr █▇▆▆▅▄▃▄▄▃▃▃▃▄▃▄▃▃▄▃▃▃▂▂▃▃▂▃▃▂▃▂▂▃▂▂▃▂▁▂
+wandb:                                                 auc_roc █▇▆▆▅▅▅▄▅▅▅▅▅▄▅▅▅▅▄▆▄▅▅▅▅▄▄▃▅▅▅▄▃▂▁▂▃▂▁▃
+wandb:                                           current_sigma ██▇▇▇▅▅▅▅▄▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▂▂▃▂▄▄▃▃▃▆█▄▇▅
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▄▄▅██▇▆▆▆▆▆▅▅▅▅▅▅▅▄▄▃▄▃▂▂▃▃▂▂▂▂▁▂▁▁▁▁▁▁▂
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ██▇▇█████▇▇▇▆▇▇▆▅▆▆▅▅▅▅▅▄▄▄▄▄▂▃▃▃▃▃▄▂▂▁▂
+wandb:              differences/temporal_euclidean_low_vs_high ██████████████████████████▇▇▇▇▆▇▆▆▅▅▆▆▅▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ████████████▇▇▇▇▇▆▇▆▆▅▅▅▅▅▄▄▄▃▃▃▃▃▃▂▂▂▂▁
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▂▃▄▄▅▆▅▅▆▆▆█
+wandb:                             euclidean/inter_scaled_mean ▁▃▄▃▂▃▁▃▄▂▂▂▂▄▄▄▃▄▂▅▅▇▄▃▆▅▅▅▄▇▇▇▅▆▆▅█▇█▆
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▆▇██
+wandb:                        euclidean/intra_high_scaled_mean ▁▁▂▂▂▃▂▃▃▃▂▃▃▃▄▄▅▆▇▇▇▇▇▇▇▇█▇▇███▇███▇▇█▆
+wandb:                    euclidean/intra_high_std_scaled_mean ▁▁▁▂▂▂▂▂▃▂▃▃▃▄▃▃▅▅▄▅▅▅▆▆▆▆▅▆▆▆▆▆▅▆▇█▇▇▇█
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▆▇▇██
+wandb:                         euclidean/intra_low_scaled_mean ▅██▇▆▅▄▆▆▃▄▃▁▁▂▆▅▄▄▄▅▆▃▃▃▄▄▄▅▄▅▄▃▄▄▃▄▄▄▄
+wandb:                     euclidean/intra_low_std_scaled_mean ▁▁▃▄▆█▇▇▆▆▆▄▃▄▆▅▅▄▄▄▇▆▆▄▆▄▆▅▆▅▅▆▄▅▃▄▇▅▅▃
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▁▆▆▅▅▅▅▅▆▅▆▅▆▇▆▅▅▅▅▇█▇▅▇▅▆▆▅▆▆▇▆▇▅▆▇▆▆▄▆
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▂▃▅▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇███▇▇█████▇▇█▇▇▇▇
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▁▃██▆███▇▆▇▆▆▆▆▇▆▆▆▅▅▅▅▅▆▆▅▆▆▆▆▆▆▆▆▆▆▆▆▇
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▁▄██▇▇▇▆▇▇▆▆▇▅▆▆▆▆▆▆██▇▇▅▇▆▅▄▇▆▅▆▅▆▄▄▄▅▄
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▂▁▂▃█▄▅▇▆▇▄▅▅▆▄▄▄▂▃▄▃▃▁▂▂▃▁▁▁▁▃▁▂▃▅▁▂▃▅▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▃▃▃▄▅▄▆▇▅▄▅▅▇█▅▆
+wandb:                      euclidean_temporal/low_scaled_mean ▁▁▂▂▂▃▂▂▂▂▂▂▃▃▄▃▄▄▄▄▆▆▅▅▆▆▆▇▇▇▅▇▆▃▇▇▄█▆▆
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▁▁▂▂▂▂▂▃▂▃▄▅▅▆▅▄▄▆▆▆▆▆▆▇▇▇▆▆▇█▇▇▇▇██▇▇▇▇
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▂▃▆▄▄▂▂▄▃▃▃▃▂▂▄▂▁▆▃▁▃▁▂▃▂▂▃▂▂▂▂▂▃▃▃▃█▄▃▃
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▇▇██▇▆▆▅▆▅▅▆▅▆▅▆▄▅▄▅▅▅▇▇▆▄▅▆▅▃▆▆▃▃▃▁▂▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std █▃▅▅▃▄▃▄▄▄▄▃▃▃▃▃▇▄▃▄▃▃▃▂▄▂▂▄▄▂▄▃▃▆▃▃▄▄▂▁
+wandb:                                                f1_score █▇▇▆█▆▆▅▆▆▅▆▆▆▆▆▇▇▆▇▇▇▇▇▇▇▆▆▄▅▄▅▅▁▆▁▄▄▄▂
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ███▇▇▆▅▅▅▅▃▃▃▃▃▂▂▂▁▂▁▁▁▁▂▂▂▂▃▃▄▄▅▆▅▆▆▆▇▆
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▂▃▄▃▅▅▆▅▆▇██▇▇██▆▇▆▆▇▇▅▆▆▆▆▅▆▅▄▅▆▇▆▅▆▆▅
+wandb:                   neighbor_cosine/projection_ratio_mean ▇▇▆▆▆▅▅▄▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▃▂▂▃▄▄▄▅▆▅▆▆▆▇▆▇█
+wandb:                    neighbor_cosine/projection_ratio_std ▁▂▂▃▄▄▅▅▆▆▇█▅▇▆▇▆▆▇▇▇█▆▆▄▅▃▅▄▅▃▃▃▃▃▄▅▅▅▆
+wandb:                                     norms/avg_mean_high ▁▁▁▁▂▂▂▂▂▂▂▂▂▃▂▃▃▃▃▄▃▅▅▆▅▅▆▅▆▆▇▇▇▇▅█████
+wandb:                           norms/avg_mean_high_perturbed ▁▃▃▃▄▅▅▅▅▅▆▅▆▇▆▇▇▇▇▇▇██▇▇█▇▇▇█▆▆█▇▇▇▇█▇█
+wandb:                                      norms/avg_mean_low ▁▅▆███▇▇▇▆▅▄▇▆▅▆▄▅▅▄▄▄▄▅▆▆▅▅▄▅▅▆▅▅▅▅▆▅▄▅
+wandb:                            norms/avg_mean_low_perturbed ▅▆▇▅█▇▆▆▆▅▆▅▄▄▄▄▄▃▄▃▅▅▃▇▆▅▅▄▅▄▅▃▃▃▂▄▁▃▁▁
+wandb:                                norms/avg_ratio_low_high ██▇██▅▅▅▄▄▃▃▃▃▃▂▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed ██▇▆▇▆▆▅▅▅▅▄▄▄▄▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▂▂▁
+wandb:                                         norms/mean_high ▁▁▁▁▁▂▂▂▂▂▃▄▃▃▄▄▄▅▅▆▅▆▆▆▆█▇▄▅▇▇▇█▆▇▇▄▇▇█
+wandb:                               norms/mean_high_perturbed ▁▄▃▂▁▂▃▅▆▄▆▅▂▄▄▆▆▆▇▇▇▇▆▇▅▆▆▆▅▇▆▇▇▇█▇▇▇▇█
+wandb:                                          norms/mean_low ▂▃█▅▆█▄▅▇▃▄▆▄▆▃▂▄▂▄▂▁▄▄▄▃▄▂▄▅▄▅▃▃▅▆▆▃▄▆▆
+wandb:                                norms/mean_low_perturbed ▄▆█▆▆▅▅▅▇▅▂▁▄▄▇▄▄▁▄▄▄▂▄▇▆▂▆▃▄▂▆▃▄▁▃▅▂▃▃▁
+wandb:                                    norms/ratio_low_high █▇▇▄▅▄▃▃▄▃▂▂▃▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed ▇▆▆█▇▆▅▆▅▃▂▃▃▂▃▃▃▃▂▃▃▃▁▃▂▂▃▁▂▂▂▂▂▂▂▂▂▂▁▁
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇███▆
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▁▁▁▃▃▄▃▄▃▃▄▄▄▅▄▄▆▄▄▄▅█▄▅▆▇
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled  ▁▁▁▁▁▂▂▂▃▃▃▃▃▃▃▃▄▄▄▃▃▄▅▆▇▇▇▆▇███▇▅▇▇█▆▇
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▁▁▃▂▁▄▂▃▃▃▄▂▂▂▃▂▄▅▄▄▂▂▅▃▄▃▃▃▄▄▃▅██▄▄▄▆▄▆
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 36559.72396
+wandb:                                                Val Loss 37336.69922
+wandb:                                                  auc_pr 0.55444
+wandb:                                                 auc_roc 0.49338
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 21.45366
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.04073
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.03643
+wandb:              differences/temporal_euclidean_low_vs_high -31.61389
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.36136
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 97.11241
+wandb:                             euclidean/inter_scaled_mean 0.71958
+wandb:                               euclidean/intra_high_mean 55.77253
+wandb:                        euclidean/intra_high_scaled_mean 0.53854
+wandb:                    euclidean/intra_high_std_scaled_mean 0.248
+wandb:                                euclidean/intra_low_mean 77.22619
+wandb:                         euclidean/intra_low_scaled_mean 0.57926
+wandb:                     euclidean/intra_low_std_scaled_mean 0.21157
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.76258
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.87515
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.20566
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.5527
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.18638
+wandb:                     euclidean_temporal/high_scaled_mean 0.67367
+wandb:                      euclidean_temporal/low_scaled_mean 0.42568
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.93046
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.04394
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.46452
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.02306
+wandb:                                                f1_score 0.49331
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.70688
+wandb:                 neighbor_cosine/cosine_similarities_std 0.20186
+wandb:                   neighbor_cosine/projection_ratio_mean 0.72879
+wandb:                    neighbor_cosine/projection_ratio_std 0.24135
+wandb:                                     norms/avg_mean_high 0.72857
+wandb:                           norms/avg_mean_high_perturbed 0.70155
+wandb:                                      norms/avg_mean_low 0.41992
+wandb:                            norms/avg_mean_low_perturbed 0.38806
+wandb:                                norms/avg_ratio_low_high 0.57636
+wandb:                      norms/avg_ratio_low_high_perturbed 0.55315
+wandb:                                         norms/mean_high 0.55581
+wandb:                               norms/mean_high_perturbed 0.6458
+wandb:                                          norms/mean_low 0.41806
+wandb:                                norms/mean_low_perturbed 0.39947
+wandb:                                    norms/ratio_low_high 0.75217
+wandb:                          norms/ratio_low_high_perturbed 0.61857
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.76848
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.15033
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.40712
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.04877
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:12_fault  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/ijyxmzgf
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_102725-ijyxmzgf/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_102755-kpdh6xyn
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:13_fraud 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/kpdh6xyn
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▄█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▅▆▇█
+wandb:                                                  auc_pr ▅▅▃▁▂▁▁▃▃▃▃▄▃▅▅▅▅▅▅▅▅▅▆▄▆▄▆▆▇▇▇▇▆▇▆▇█▇▇▆
+wandb:                                                 auc_roc █▇▆▄▁▂▄▆▆▇▇▇▇▇▇▇████████████████▇█▇▇▇▇▆▅
+wandb:                                           current_sigma ██▇▇▇▆▅▅▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▄█▂▄▂
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▂█▄▃▃▂▃▂▂▂▂▂▁▂▂▁▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▂▂▂▂▄▄▃▂▁▁▁▁▁▂▂▂▃▃▄▃▅▅▄▆▇▆▆▇▇▆▇▇▇▇█▇▆▇█▇
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄█▃▅
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ██▇▆▄▅▅▄▅▄▅▃▃▃▄▄▃▃▃▃▃▄▃▃▃▃▃▃▃▂▃▂▂▂▁▁▁▁▂▂
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▂▂▃▃█▄▇▅▆
+wandb:                             euclidean/inter_scaled_mean ▅▄█▃▂▃▂▂▂▂▃▂▁▂▂▁▃▁▂▂▂▁▁▁▂▁▂▁▁▁▁▃▁▁▁▂▂▁▁▁
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▃▅▅▆▇█
+wandb:                        euclidean/intra_high_scaled_mean █▆▄▆▆▅▅▄▄▂▃▃▃▂▂▁▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃
+wandb:                    euclidean/intra_high_std_scaled_mean █▇▆▄▆▄▄▄▄▂▃▄▃▂▂▂▂▃▂▂▂▂▂▂▂▁▁▂▁▁▂▁▂▂▂▂▂▂▂▁
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▆█▇
+wandb:                         euclidean/intra_low_scaled_mean █▆▅▅▅▄▄▄▂▂▃▂▃▂▂▁▁▁▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▂▅▃▃▃▃▂▂▁▁▂▂▁▁▁▃▂▃▃▄▃▆▅▆▇▃▇▅█▆██▇▇▆▇▇▇██
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▄▅▇█▄▄▇▃▄▄▂▂▂▃▂▂▂▂▂▃▃▃▂▂▁▁▂▅▁▁▁▁▂▂▁▂▂▃▂▂
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁██▆▆▇▅▆▆▅▅▅▄▄▄▃▄▄▃▃▃▃▂▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▁▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▆█▇▇▆▆▅▃▃▃▃▃▃▄▂▃▃▃▃▃▂▂▂▂▃▂▁▁▂▂▄▃▂▃▁▃▂▂▂▁
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▃▅█▆▂▂▂▂▂▂▃▂▂▂▂▁▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▂▁▂▁▁▁▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▃█▃▄▃▃▂▂▂▂▂▂▁▂▃▁▁▁▂▁▂▂▂▃▃▄▄▅▆▅▅▄▄▃▄▅▆▅▆▅
+wandb:                     euclidean_temporal/high_scaled_mean ▂▃▂▃▂▄▂▂▂▂▃▂▁▁▁▂▂▂▁▁▂▃▂▂▁▁▁▂▁▂▂▃▄▂▆█▃▂▂▅
+wandb:                      euclidean_temporal/low_scaled_mean ▂▂▃▃▄▂█▂▁▂▂▂▃▂█▂▃▁▃▁▂▂▂▂▁▂▁▁▁▁▃▁▂▁▁▁▂▂▂▆
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean █▇▆▅▅▄▄▂▂▂▂▃▃▃▄▃▂▂▂▁▂▂▁▁▂▂▂▁▁▁▁▁▁▂▁▂▂▂▂▂
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▆▃▃▂▂▆▂▄▄▃▅▆▂▃▆█▃▄▃▃▃▁▁▂▁▁▂▂▂▂▁▁▂▂▁▃▂▂▁▄
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean █▆▄▅▄▄▄▄▃▃▄▂▂▃▃▃▂▂▁▂▁▂▂▂▁▂▂▁▁▂▂▂▂▁▂▁▁▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▄▃▂█▄▂▂▂▂▅█▃▃▃▁▂▃▁▁▃▁▂▂▂▁▁▂▁▂▁▁▂▃▃▂▂▄▄▂▃
+wandb:                                                f1_score ▆▆▅▃▁▁▃▃▂▄▃▃▄▃▄▆▅▅▅▆▆▆▇▇▆▆▅▅▆▆▆▇▆▇███▇▇▆
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ██▆▅▅▄▄▄▂▂▂▁▂▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▂▄▄▄▄▄▅▅▅▅▅
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▂▃▂▃▄▅▄▄▅▅▆▆▆▆▆▆▇▇█▇▆▇▇█▆▄▇▆▄▅▆▅▆▅▆▇▄▅▅
+wandb:                   neighbor_cosine/projection_ratio_mean █▅▅▄▄▃▂▂▂▁▁▁▁▂▂▁▁▁▁▂▃▂▃▃▃▃▃▅▄▄▄▄▅▄▅▆▆▆▆▇
+wandb:                    neighbor_cosine/projection_ratio_std ▁▂▃▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███▇█▇▇▇▇▇▇▇▆▇▆
+wandb:                                     norms/avg_mean_high ▄█▄▄▅▅▅▅▄▄▄▄▄▄▄▃▃▂▂▂▁▁▂▁▁▁▁▁▂▂▁▂▂▂▂▃▃▃▄▆
+wandb:                           norms/avg_mean_high_perturbed █▆▅▅▅▄▄▂▄▂▃▄▃▂▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▂▂▂▁▂▂▂▂▃▁
+wandb:                                      norms/avg_mean_low ▄▅█▆▆▆▅▄▄▃▃▄▄▃▂▂▂▂▂▂▂▁▁▁▁▁▂▁▁▂▂▂▂▂▂▂▃▁▁▂
+wandb:                            norms/avg_mean_low_perturbed ▆█▃▃▃▂▂▂▂▃▁▂▂▁▁▁▂▂▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁
+wandb:                                norms/avg_ratio_low_high █▄▅▅▅▄▃▄▃▃▃▃▃▃▄▄▄▄▄▄▄▃▃▄▃▃▃▃▄▂▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▄▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▂▂▂▂▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▁
+wandb:                                         norms/mean_high ▅▅▃▅▃▃█▂▂▂▂▁▂▂▁▁▁▁▁▁▂▅▂▁▂▂▂▄▂▁▂▅▄▄█▂▃▂▂▂
+wandb:                               norms/mean_high_perturbed ▁▅▄▄▆█▄█▂▂▃▂▂▂▂▆▂▂▁▁▂▂▂▂▂▂▂▂▂▁▂▃▃▂▃▃▁▆▁▁
+wandb:                                          norms/mean_low ▃▄█▄█▃▃▄▂▂▃▂▂▂▂▁▂▃▄▂▂▂▂▁▂▂▂▁▁▁▂▂▂▁▁▁▁▁▁▅
+wandb:                                norms/mean_low_perturbed ▂▄▇█▆▅▄▄█▃▃▂▁▂▂▂▂▁▂▅▂▁▂▁▁▁▁▂▁▃▁▁▂▂▁▁▁▂▂▂
+wandb:                                    norms/ratio_low_high ▆▅▄▄▅▅▅▅▅▅▄▅▅▅▄▅▅▆▆▆▆▅▆▅▆▄▆▆▅▅▅▆▄▃▂█▁▂▆▁
+wandb:                          norms/ratio_low_high_perturbed ▆▆▆▅▆▅▄▃▄▃▃▃▂▂▃▂▂▁▃▃▂▂▃▄▅▂▄▆▄▅▅▃█▃▁▃▂▁▂▄
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled  ▂▂▂▁▃▂▂▂▂▂▂▃▁▂▂▁▂▂▂▁▁▁▁▁▁▁▂▁▁▃▃▂▃▃▄▅▆▂█
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▁▂▁▃▃▂▂▂▂▂▁▂▂▂▃▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▂▃▃▂▂▂█
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▅██▆▆▅▄▄▂▂▄▂▂▃▃▁▁▁▂▂▄▃▃▂▂▂▂▂▂▂▁▁▂▂▄▃▃▄▆▂
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std  ▃▃▃▃█▆▆▄▄▄▂▂▄▃▂▆▇▃▃▁▁▁▂▁▁▂▁▂▂▁▁▁▁▁▂▂▂▅▂
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 33014.79715
+wandb:                                                Val Loss 35921.63772
+wandb:                                                  auc_pr 0.53003
+wandb:                                                 auc_roc 0.90364
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 58.28322
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.01468
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.06829
+wandb:              differences/temporal_euclidean_low_vs_high 78.05666
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.01234
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 122.20654
+wandb:                             euclidean/inter_scaled_mean 0.02756
+wandb:                               euclidean/intra_high_mean 63.93172
+wandb:                        euclidean/intra_high_scaled_mean 0.0206
+wandb:                    euclidean/intra_high_std_scaled_mean 0.00726
+wandb:                                euclidean/intra_low_mean 122.21494
+wandb:                         euclidean/intra_low_scaled_mean 0.03527
+wandb:                     euclidean/intra_low_std_scaled_mean 0.07555
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.04533
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.06307
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.01225
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.04847
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.0751
+wandb:                     euclidean_temporal/high_scaled_mean 0.01333
+wandb:                      euclidean_temporal/low_scaled_mean 0.01774
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.08669
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.08118
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.05075
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.04398
+wandb:                                                f1_score 0.6087
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.58165
+wandb:                 neighbor_cosine/cosine_similarities_std 0.26058
+wandb:                   neighbor_cosine/projection_ratio_mean 0.60608
+wandb:                    neighbor_cosine/projection_ratio_std 0.29954
+wandb:                                     norms/avg_mean_high 0.03216
+wandb:                           norms/avg_mean_high_perturbed 0.05296
+wandb:                                      norms/avg_mean_low 0.02415
+wandb:                            norms/avg_mean_low_perturbed 0.03296
+wandb:                                norms/avg_ratio_low_high 0.75088
+wandb:                      norms/avg_ratio_low_high_perturbed 0.62239
+wandb:                                         norms/mean_high 0.02094
+wandb:                               norms/mean_high_perturbed 0.03664
+wandb:                                          norms/mean_low 0.01771
+wandb:                                norms/mean_low_perturbed 0.02457
+wandb:                                    norms/ratio_low_high 0.84582
+wandb:                          norms/ratio_low_high_perturbed 0.67064
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.04654
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.05704
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.0342
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.03061
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:13_fraud  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/kpdh6xyn
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_102755-kpdh6xyn/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_104132-u7xzan78
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:14_glass 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/u7xzan78
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb: updating run metadata
+wandb: uploading config.yaml
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▄█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▆▆▆▇█
+wandb:                                                  auc_pr ▁▁▂▂▃▃▃▃▃▃▄▃▄▃▃▃▄▃▃▅▅▅▄▆▅▇▇▇▆███▅▆▇▃█▇▂▇
+wandb:                                                 auc_roc ▁▂▄▄▅▄▅▆▄▄▅▄▅▆▅▇▄▆▆▆█▆▆▆▇██████▅▆█▇▇▇▇▆█
+wandb:                                           current_sigma █▆▆▆▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ████████████▇▇█▇█▇█▇▇▇▇▇▇▇▆▆▅▇▆▄▅█▃▃▅▁▂▃
+wandb:          differences/euclidean_intra_low_vs_high_scaled ███▇▇▇▆▆▅▅▅▅▅▅▅▄▅▅▅▅▄▄▄▄▃▄▃▃▃▃▂▃▂▃▃▁▂▂▂▂
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std █████▇▇▆▆▆▅▅▅▅▅▅▅▅▅▅▅▅▄▅▅▃▃▃▃▂▂▂▂▄▂▄▂▂▁▂
+wandb:              differences/temporal_euclidean_low_vs_high ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▆▄▆▆▅▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled █▅▆▅▅▅▅▅▅▅▅▆▆▅▆▆▆▆▇▇▇▅▆▆▆▅▆▇▇▆▆▆▄▄▁▄▄▃▃▁
+wandb:                                                   epoch ▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▅▄▄▅▆▆▆█
+wandb:                             euclidean/inter_scaled_mean ▃▄▅▅▄▄▅▄▄▃▂▃▂▂▁▂▂▃▂▃▂▄▇▆▅▆▇▅▇▃▅▆▆█▅▇▅▆▅▆
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅▆▆▇▆▆▇█
+wandb:                        euclidean/intra_high_scaled_mean ▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▅▄▄▄▄▅▅▇▇▇▇▇▇████▇▇███▇
+wandb:                    euclidean/intra_high_std_scaled_mean ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▃▃▄▆▇▇▆▆▇▇▆▇▆▇█▇▇▇
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▄▅█▅▆▇▅▆▅▇▇█
+wandb:                         euclidean/intra_low_scaled_mean ▆▆▇▇▅█▇▆▆▅▄▃▃▃▃▃▄▃▃▃▅▅▄▃▃▄▃▃▄▃▂▃▂▃▃▃▃▃▃▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▅███▇▆▆▆▆▅▅▄▄▄▅▅▄▅▆▅▅▄▄▅▅▅▄▅▄▆▅▃▃▅▄▁▁▂▄▄
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▃▄█▆▄▇▇▆▆▅▅▆▄▅▄▅▄▆▅▅▄▆▅▄▆▄▆▆▇▅▃▆▄▃▆▂▄▂▁▂
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▄▃▄▄▄▅▇▇▆▆▆▇▇█▇▇▇█▇▇█▇▇▇█▇▇█▇▇▇▆▆▆▄▄▄▅▄
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▃▃▃▃▁▃▃▃▃▃▄▄▄▅▄▅▅▅▅▅▄▅▅▅▄▆▆▆▅▆▆▆▆▆▅▇▆█▇▇
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ███▇▇▇█▇▇█▆▆▆▆▆▆▆▆▆▆▅▆▅▅▅▄▄▄▄▄▃▂▂▂▂▂▂▂▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ██▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▅▅▆▅▄▇▆▆▅▅▅▅▄▄▄▅▅▅▄▄▃▃▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▂▂▂▂▃▄▄▅▄▂▄▄▃▄▅▃▅▅▄▄▄█▄▆█
+wandb:                      euclidean_temporal/low_scaled_mean ▇▁▁▁▁▂▂▂▂▂▃▂▄▃▃▃▅▅▅▄▃▃▆▆▅▆▅█▄▅▅▃▄▄▅▃▄▆▂▃
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▂▂▁▂▄▄▅▆▆▆▆▆█▇▇▇▇▇▇▆▇▅▇█▇▅▅▇█▆▇▇▇▆▅▆▄▃▄▃
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▁▄▆▅▄▆▄▆▄▄▅▅▆▄▄▃▆▄▄▄▅▅▆▄▃▄█▆▅▆▆▇▆▆▄▄▅▆▆▆
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▇▇█▇▇█▇▇▇▇▆▆▆▆▆▅▅▆▆▆▅▅▄▄▄▃▄▃▃▃▃▃▂▂▂▂▂▂▂▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▅▅▅▅▃▆▄▅▅▅█▇▇▇▁▅▆▆▆▄▃▃▂▅▇▆▃▃▁▃▃▃▂▂▂▁▁▂▂▁
+wandb:                                                f1_score ▁▂▃▃▃▃▃▂▂▄▄▄▄▄▄▄▄▅▄▆▅▆▅▇▆▅█▇▆▇▇▆▄▆▆▅▅▇█▇
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ███▇▇▇▇▇▆▇▆▆▆▆▆▅▄▄▃▄▃▂▃▄▃▂▂▃▂▁▂▁▁▂▂▁▂▁▃▂
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▁▁▁▂▂▂▃▂▃▂▃▂▄▄▃▄▄▄▄▅▅▆▆▆▇▆▆▇▇▇▇▇██▇▇█▆▇
+wandb:                   neighbor_cosine/projection_ratio_mean █▇▇▇▇▆▆▆▆▅▅▅▄▄▄▄▅▄▃▄▂▃▃▃▃▁▂▁▁▂▃▄▃▅▃▃▄▃▅▂
+wandb:                    neighbor_cosine/projection_ratio_std ▁▁▁▁▂▁▁▂▂▂▂▃▃▂▂▃▃▂▃▃▃▄▄▅▄▄▄▄▄▄▄▄▅▅▆▄█▆▆▆
+wandb:                                     norms/avg_mean_high ▁▁▁▂▂▂▂▂▂▂▂▂▃▃▂▃▄▄▄▃▄▄▅▆▆▆▇▇▇▇▆▇▇▇▇██▇▇▇
+wandb:                           norms/avg_mean_high_perturbed ▂▁▁▂▁▄▅▅▆▆█▇▇▇▇▆▇█▇▅▆▄▅▆▆▆▅▅█▆▇▇▇▇▆▇▅▅▅▅
+wandb:                                      norms/avg_mean_low ▇▆█▇▇▅▄▃▃▂▄▄▂▃▂▄▄▃▅▅▂▄▄▅▄▃▄▃▂▂▃▂▃▂▂▁▁▁▂▁
+wandb:                            norms/avg_mean_low_perturbed ████▇▇▇▇▆▆▆▆▆▆▆▅▅▅▆▆▆▄▄▅▅▅▄▄▄▄▄▄▄▃▃▂▂▂▁▁
+wandb:                                norms/avg_ratio_low_high ▆▇▆█▄▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▅▅▅▄▄▃▃▄▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁
+wandb:                                         norms/mean_high ▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▂▂▂▃▃▂▆▆▅▅▄▇▅▅▇▆▆▆▆▆▇██▆
+wandb:                               norms/mean_high_perturbed ▁▃▅▃▄▄▅▆▇▇▇▇█▇▆▅▇▆▇▆▅▅▆▅▆▅▇▆▅▆▅▆▅▆▆▅▅▆▃▅
+wandb:                                          norms/mean_low ▅▇█▇▇▄▄▆▅▃▃▃▅▄▂▅▅▃▅▄█▃▄▄▄▃▅▃▃▄▂▂▃▄▇▂▂▁▁▂
+wandb:                                norms/mean_low_perturbed ▅██▇▆▇▄▅▅▅▇▄▅▅▃▅▅▅▆▆▄▄▃▄▃▄▃▂▂▃▂▅▃▂▁▃▃▂▁▁
+wandb:                                    norms/ratio_low_high ▅█▆▇▅▅▄▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▂▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▆██▆▅▆▅▄▇▄▄▅▄▃▄▅▄▆▃▄▄▅▄▃▃▄▄▄▃▃▃▂▂▄▂▁▁▂▂
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▄▃▄▅▅▅▅▄▆▆▄▄▅▅▆▇███
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▄▄▄▃▅▇▆▆▅▄▄▅▅▃▃▅▇▅▅▄█▅▅▇█
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▇▂▁▁▁▂▂▂▂▂▂▂▂▂▂▃▅▅▅▅▆▆▆█▇▆▇▇▆▆▆▆▅▆▇▅▄▃▃▃
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std  ▁▁▁▁▁▁▂▁▂▂▂▃▂▃▄▄▄▅▆▄█▆▆▆█▄▆█▆▅▄▆▅▆▃▅▃▃▃
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 10181.17627
+wandb:                                                Val Loss 9849.42871
+wandb:                                                  auc_pr 0.87564
+wandb:                                                 auc_roc 0.97389
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -18.20142
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.38648
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.11791
+wandb:              differences/temporal_euclidean_low_vs_high -11.19645
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.2687
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 33.60325
+wandb:                             euclidean/inter_scaled_mean 0.62624
+wandb:                               euclidean/intra_high_mean 33.01017
+wandb:                        euclidean/intra_high_scaled_mean 0.75561
+wandb:                    euclidean/intra_high_std_scaled_mean 0.36286
+wandb:                                euclidean/intra_low_mean 14.80875
+wandb:                         euclidean/intra_low_scaled_mean 0.36913
+wandb:                     euclidean/intra_low_std_scaled_mean 0.24496
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.46273
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.59661
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.30308
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.14294
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.10362
+wandb:                     euclidean_temporal/high_scaled_mean 0.49988
+wandb:                      euclidean_temporal/low_scaled_mean 0.11136
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.58417
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.04981
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.08321
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.0165
+wandb:                                                f1_score 0.82
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.71596
+wandb:                 neighbor_cosine/cosine_similarities_std 0.46466
+wandb:                   neighbor_cosine/projection_ratio_mean 0.75597
+wandb:                    neighbor_cosine/projection_ratio_std 0.84827
+wandb:                                     norms/avg_mean_high 0.70857
+wandb:                           norms/avg_mean_high_perturbed 0.44992
+wandb:                                      norms/avg_mean_low 0.24981
+wandb:                            norms/avg_mean_low_perturbed 0.09539
+wandb:                                norms/avg_ratio_low_high 0.35255
+wandb:                      norms/avg_ratio_low_high_perturbed 0.21201
+wandb:                                         norms/mean_high 0.57679
+wandb:                               norms/mean_high_perturbed 0.44792
+wandb:                                          norms/mean_low 0.15769
+wandb:                                norms/mean_low_perturbed 0.07862
+wandb:                                    norms/ratio_low_high 0.2734
+wandb:                          norms/ratio_low_high_perturbed 0.17552
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.41045
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.13165
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.14175
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.03314
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:14_glass  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/u7xzan78
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_104132-u7xzan78/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_104159-5r0jr96t
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:15_Hepatitis 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/5r0jr96t
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▄▄▄▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂█
+wandb:                                                  auc_pr ▁▆▇▇████████████████████████████████████
+wandb:                                                 auc_roc ▁▃▄▅▅██████████████████████████████████▇
+wandb:                                           current_sigma ██▇▇▇▅▅▅▅▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇████▇▇▇█▇▇▅▇▄▄▆▆▃▃▃▁
+wandb:          differences/euclidean_intra_low_vs_high_scaled █▆▆▅▆▆▅▅▅▅▅▅▅▆▆▆▆▅▆▆▆▆▆▆▆▅▅▄▄▃▃▂▂▁▁▁▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▇▇▇▇▇█▇▆▅▅▇▇▇▇▆▆▆▆█▆▇▆▆▇▇▅▅▅▄▄▃▃▂▂▂▂▁▁▁▁
+wandb:              differences/temporal_euclidean_low_vs_high ███████████████████████████▇▇▇▆▆▆▄▄▂▃▂▃▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▆▆▆▆▆▆▆▅▅▆▆▆▆▆▆▇██▇▇▇▇▇▇▇█▇█▇▅▆▆▅▄▄▃▂▁▁▁
+wandb:                                                   epoch ▁▁▁▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▇▇██▇
+wandb:                             euclidean/inter_scaled_mean ▄▂▁▁▂▂▂▁▂▃▅▃▆▄▄▄▁▄▅▂▇█▆▅▄▄▄▄▇█▄█▅▆▅▆▆▅▇▅
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▄▅▅▆█▆▇▇▇██
+wandb:                        euclidean/intra_high_scaled_mean ▁▂▂▁▂▂▁▂▂▃▃▂▂▄▂▃▃▃▃▃▄▄▅▅▆▆▇▇█▇▆▇▇▆▆██▇▆▆
+wandb:                    euclidean/intra_high_std_scaled_mean ▂▂▂▁▂▃▃▃▂▂▄▂▂▄▃▄▄▂▄▃▃▄▄▄▄▇▆▆▇▇▇█▇███▇█▇█
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▂▃▄▄▄▄▄▅▅▅▆▆▆▆▆██▆█▇▇█
+wandb:                         euclidean/intra_low_scaled_mean ▇██▅▅▅▅▅▄▄▄▄▄▅▄▃▃▄▅▅▆▆▆▆▆▆▆▆▆▆▅▅▅▄▄▂▂▂▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▆▇▇▇████▇█▆▆▆▆▇▇████▇▇█▇█▇▇▇▇▇▆▆▆▆▄▄▄▃▁▂
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▃▃▅▄▇▆▃▆▆▇▅█▆▃▇▆▅▇▄▄▁▅▅▇██▅▆▅▆▅▄▃▇▆▅▆▄▇▄
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▂▃▃▃▅▅▃▄▄▄▄▅▄▅▅▆▆▆▆▆▇█▇██▇▇▇▇▆▆▇▇█▇▆▇▇▅
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▄▄▇▄▇▅█▆▇▇▅▄▄▃▄▄▃▃▃▃▂▁▁▁▁▂▁▂▂▃▃▃▃▂▃▃▄▇▆█
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean █▇▇▆▆▆▆▆▆▆▆▆▆▅▆▆▅▅▅▅▆▅▅▅▅▅▅▃▄▄▄▂▂▂▂▂▂▂▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ███▇▇█▇▇▇▇▇▇▆▇▇▆▇▇▆▅▆▅▅▄▃▅▄▃▃▂▂▂▂▂▂▁▁▁▁▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▄▄▂▃▂▃▃▂▄▃▅▅▅▅▆▇█▆▆▆▅▅
+wandb:                      euclidean_temporal/low_scaled_mean ▂▁▁▁▂▂▃▃▂▂▅▇█▆▇▇█▇▆█▇▇▆▇▆▇█▇▆▅▆▅▃▄▄▂▂▃▂▂
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▁▃▃▂▄▃▃▃▄▃▃▃▅▅▄▄▆▆▆█▇▇██▇██▇▇▇▆▇▇▆▆▆▆▆▄▃
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std  ▅▆▅▅█▃▃▂▄▄▃▄▇▇▄▆▇▆▄▅▄▄▅▅▄▄▄▃▂▃▃▄▅▁▅▂▃▂▆
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▇██▇▇▇█████▇▇▇▇▇▇▇▆▆▇▇▇▇▆▆▅▅▅▆▅▅▅▄▄▃▃▂▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▅▄▅▄█▅▆▆▆▅▅▅▇▄▄▅▇▄▄▄▅▅▄▃▅▅▄▃▃▃▁▂▂▃▂▃▂▂▁▁
+wandb:                                                f1_score ▁▃▆▇▇▇▇████████████████████████████████▆
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean █▆▄▄▃▄▄▃▅▅▄▄▅▃▄▆▆▄▇▄▄▃▅▆▃▁▃▃▄▅▆▆▄▄▆▆▃▄▅▄
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▃▄▆▇▇█▇▄▄▇██▆█▄▅▃▃▄▂▇▆▆▄▅▇▄▄▅▅▅▅▄▆▄▄▄▄▄
+wandb:                   neighbor_cosine/projection_ratio_mean ▆▅▅▅▄▃▂▃▁▂▂▂▃▁▃▁▃▄▂▂▃▆▅▅▄▇▅▄▄▅▅▂▃▅▅█▃▆▅▆
+wandb:                    neighbor_cosine/projection_ratio_std ▂▃▃▄▄▅▅▆▆▆▆▇█▇█▇▅▆▇▄▃▃▅▆▁▁▆▆▁▄▄█▁▃▁▁▂▅▁▆
+wandb:                                     norms/avg_mean_high ▁▂▂▂▂▂▂▂▂▂▁▂▃▂▃▃▄▃▄▄▃▂▃▃▃▃▅▃▃▅▅▅▆▇█▇███▇
+wandb:                           norms/avg_mean_high_perturbed ▁▁▂▂▁▂▃▁▃▃▃▃▂▃▃▄▄▄▄▄▅▅▄▅▅▅▅▆▆▆▇▇▇▇▆█▇▇▇▇
+wandb:                                      norms/avg_mean_low ███▄▄▃▂▄▅▆▆▆▅▅▅▆▆▅▆▆▅▅▆▆▆▄▄▅▅▄▃▃▃▂▂▂▁▂▁▁
+wandb:                            norms/avg_mean_low_perturbed █▇▆▆▆▅▆▆▆▆▅▆▆▆▄▅▅▅▄▄▅▅▄▄▃▃▃▄▄▃▃▃▂▂▂▂▁▁▂▁
+wandb:                                norms/avg_ratio_low_high █▆▆▄▃▃▃▃▃▃▃▃▃▃▄▃▃▃▄▃▄▃▃▃▃▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▇▅▅▅▅▅▅▅▄▄▄▄▄▃▃▃▃▃▃▂▂▂▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+wandb:                                         norms/mean_high ▂▂▂▃▃▂▃▂▄▂▅▇▅▃▄▂▁▄▃▃▃▂▆▂▅▅▆▆▅▆██▇▇▇▇█▆▇▇
+wandb:                               norms/mean_high_perturbed ▂▄▂▁▃▅▃▂▂▅▄▅▅▅▆▄▆▆▃▇▆▆▆▇▆▅█▆▆██▇▇█▇█▇▅▇▇
+wandb:                                          norms/mean_low █▆▅▄▄▄▄▃▃▄▄▂▂▃▃▅▇▆▅▆▅▆▃▆▄▄▄▅▄▃▃▅▄▃▃▃▂▂▂▁
+wandb:                                norms/mean_low_perturbed ▇▅▆█▇▅▇▆▇▆▆█▆▇▅▆▆▆▄▆▆▃▆▇▅▃▆▄▅▃▃▃▄▂▃▄▃▂▁▁
+wandb:                                    norms/ratio_low_high ▆▆▃▃▅▅▃▃▃▄▃▃▅▄▃▄▅▂▄▄▃▃▄▂█▂▂▂▂▁▁▁▂▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▅▅▆▅▅▅▅▅▅▄▄▅▅▄▅▃▃▂▃▃▃▃▃▂▁▂▂▂▂▂▂▂▂▁▁▁▂▁▁
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▁▁▁▁▁▂▁▂▂▂▂▂▃▂▃▃▃▄▄▄▄▄▃▄▆▆▆▆▆▆▆▆▆▇▇▇██
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▂▂▂▂▂▃▂▃▄▃▅▅▇▅▄▂▅▄▃▅▅▅▇▄▆▅▅▄▄▅▅▇█▆▅▄▃
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▂▁▁▁▁▁▁▁▂▃▆▆▆▆▆▆▇▇▆▇▇▇▇█▇▇▇▆▇▆▅▅▅▄▄▅▄▃▃▁
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▆▂▁▁▁▁▁▁▂▂▆▆▄▅▆▄▃▅▆▇▅▆▆▄█▆▅▄▆▆▆▄▅▃▂▃▁▃▃▃
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 30385.83789
+wandb:                                                Val Loss 29664.36719
+wandb:                                                  auc_pr 0.98671
+wandb:                                                 auc_roc 0.99417
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -3.1412
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.38568
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.30172
+wandb:              differences/temporal_euclidean_low_vs_high -27.95488
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.40202
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 57.20825
+wandb:                             euclidean/inter_scaled_mean 0.75293
+wandb:                               euclidean/intra_high_mean 36.16727
+wandb:                        euclidean/intra_high_scaled_mean 0.59118
+wandb:                    euclidean/intra_high_std_scaled_mean 0.44049
+wandb:                                euclidean/intra_low_mean 33.02607
+wandb:                         euclidean/intra_low_scaled_mean 0.2055
+wandb:                     euclidean/intra_low_std_scaled_mean 0.13878
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.60267
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.73544
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.23768
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.16377
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.08608
+wandb:                     euclidean_temporal/high_scaled_mean 0.57494
+wandb:                      euclidean_temporal/low_scaled_mean 0.15344
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.63177
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.07036
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.08784
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.01264
+wandb:                                                f1_score 0.88889
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.94758
+wandb:                 neighbor_cosine/cosine_similarities_std 0.1703
+wandb:                   neighbor_cosine/projection_ratio_mean 0.95775
+wandb:                    neighbor_cosine/projection_ratio_std 0.15979
+wandb:                                     norms/avg_mean_high 0.76377
+wandb:                           norms/avg_mean_high_perturbed 0.6183
+wandb:                                      norms/avg_mean_low 0.148
+wandb:                            norms/avg_mean_low_perturbed 0.1203
+wandb:                                norms/avg_ratio_low_high 0.19378
+wandb:                      norms/avg_ratio_low_high_perturbed 0.19457
+wandb:                                         norms/mean_high 0.69026
+wandb:                               norms/mean_high_perturbed 0.58126
+wandb:                                          norms/mean_low 0.26935
+wandb:                                norms/mean_low_perturbed 0.132
+wandb:                                    norms/ratio_low_high 0.39021
+wandb:                          norms/ratio_low_high_perturbed 0.22709
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.50036
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.10129
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.09834
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.02515
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:15_Hepatitis  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/5r0jr96t
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_104159-5r0jr96t/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_104224-hq7ztlb7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:16_http 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/hq7ztlb7
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▄▄▅▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▄▅▇█
+wandb:                                                  auc_pr ██████████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇█▇▁▇
+wandb:                                                 auc_roc ███████████████████████████████████████▁
+wandb:                                           current_sigma █▇▆▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▁▁▁▁▁▁▂▂▃▃▃▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▅▅▄▅▅▆▄▅▅█▅▆
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▃▃▃▄▄▆▆██▇▅▅▄▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▅▂▁▁▂▄▄▄▅▅█▆▆██▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▄
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▄▄▄▄▄▄▄▆▆▇▇▆▇▇▆▆▇██▆▆▃▅▅
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▃▃▃▃▃▂▃▃▃▃██▆▇█▆▆▃▆▂▂▂▂▂▁▁▁▂▂▁▂▁▁▂▁▁▁▁▁▂
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▆▅▅▅▆▆▆▅▅▆▆▇▇█▆█
+wandb:                             euclidean/inter_scaled_mean ▅▄▃▅▅▆█▆▄▄▁▁▁▁▃▁▁▁▁▁▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▂▃▂▂▂
+wandb:                               euclidean/intra_high_mean ▁▁▁▂▂▂▂▂▂▃▂▃▃▃▃▃▄▄▄▅▆▆▆▆▇▆█▆▇▇▇▇▆█▇▆▆▅▆▇
+wandb:                        euclidean/intra_high_scaled_mean ▅▅▆▆▆▆▇███▇▃▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:                    euclidean/intra_high_std_scaled_mean ▄▄▅▅▅▆▇█▇▇▇█▇▅▅▄▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▅▄▅▆▅▆▆▆▅▆▅█▆▆▇▇▇▅▇█▇▇▇
+wandb:                         euclidean/intra_low_scaled_mean ▃▄▄▄▄▅▅▅▅▅▅█▅▅▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃
+wandb:                     euclidean/intra_low_std_scaled_mean ▂▂▂▃▃▃▄▅▇██▅▅▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▄▆▄█▆▇█▆▅▇▄█▆▃▃▃▁▁▁▁▃▁▂▁▁▁▆▁▂▃▂▂▂▂▂▄▄█▆▇
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▅▆▆▆▆▇▇▇▇█▇███▄▄▃▂▂▁▂▁▁▂▁▁▁▂▁▂▂▂▃▂▂▃▃▄▄▆
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▂▃▅▅▆▇▇▇▆▆▅▃▂▂▂▃▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▄▅▅█▇▇██
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▂▄▄▅▅▆▆█████▇█▆▅▃▃▂▃▁▁▁▁▁▁▁▁▁▁▁▂▂▄▃▃▃▃▃▄
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▄▄▄▄▅▆▆▇▇██▇▂▂▃▃▃▁▁▁▁▁▁▁▂▁▁▁▂▂▁▂▂▂▂▄▃▃▄▄
+wandb:                     euclidean_temporal/high_scaled_mean ▂▅▂▄▂▂▄▇▂▂▄█▃█▃▂▁▁▁▃▁▁▂▂▁▂▁▁▃▂▁▂▃▂▂▂▂▅▆█
+wandb:                      euclidean_temporal/low_scaled_mean ▅▂▂▃▄▂▂▂▂▆▄▄█▂▄▂▃▅▂▂▁▂▁▂▂▁▂▂▃▁▁▁▃▁▁▂▃▂▃▃
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▆▆▇█▇█████▇▆▅▄▄▂▂▁▂▁▁▁▁▂▁▂▃▃▂▃▃▂▃▃▄▄▄▄▅▇
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▂▃▅▆▆▄▄▄▂▃▂▅█▇▄▂▂▂▃▁▃▃▂▆▄▄▄▃█▁▆▅▅▃▆▄▅▆▇▃
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▃▄▆▅▆▆▇▇▇▇█▇██▆▅▃▃▂▅▄▃▃▁▁▁▁▂▂▂▂▂▃▂▂▃▄▄▅▇
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▁▁▃▆▄▄▃▂▄▃▃▂▃▂▅▃▂▂▁▂▂▅▃▃▃█▃▄▂▂▇▂▂▅▆▆▄▃▃▃
+wandb:                                                f1_score ██████▇██▄▄▇▃▄▄▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▁▄▄▄▁▅▂
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean █▆▄▅▆▅▄▃▃▃▅▇▅▂▅▄▅▂▅▄▃▄▂▅▁▆▅▄▇▆▄▆▄▇▆▆▇▇█▇
+wandb:                 neighbor_cosine/cosine_similarities_std ▄▁▃▄▅▆█▄▄▃▄▃▅▃▄▅▄▃▄▃▂▂▅▄▃▃▁▄▂▄▃▄▄▄▃▃▂▃▂▃
+wandb:                   neighbor_cosine/projection_ratio_mean ▄▃▃▁▂▁▂▃▃▃▂▅▅▅▅▅▁▆▆▅▂▆▄▃▅▅▆▅▅▇▅▇█▇▅██▇▆▇
+wandb:                    neighbor_cosine/projection_ratio_std ▃▅▅▃▅▆▃▅▄▄▃█▅█▅▃▄▇▄▄▄▅▄▆▇▅▇▅▆▁▆▄▁▃▃▂▃▂▄▃
+wandb:                                     norms/avg_mean_high ▃▄▄▄▄▄▄▅▅▅▅▆▆▇▆▆▆▅▅▅▃▃▂▁▁▁▁▁▁▁▁▁▁▂▂▅▆▅▅█
+wandb:                           norms/avg_mean_high_perturbed ▅▅▆▆▇████▆▆▅▅▃▃▄▄▁▁▁▁▁▁▂▂▃▂▂▁▂▂▂▂▂▂▃▂▂▅▇
+wandb:                                      norms/avg_mean_low ▂▄▄▅▅▇██▇█▄▃▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▃▄
+wandb:                            norms/avg_mean_low_perturbed ▅▅▇▆▇▇██▇▆▂▂▂▂▁▁▁▁▁▁▁▂▂▁▂▁▂▂▂▂▂▂▂▂▂▄▄▄▄▅
+wandb:                                norms/avg_ratio_low_high ▅▅▅▄▅▅▇███▇▇▇▆▆▆▆▆▅▅▆▅▅▆▅▅▄▄▄▄▄▃▃▁▁▂▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed ▆▆▆▆▆▇▇▇███▇▇▇▇▆▅▅▄▄▄▃▃▃▃▂▂▁▁▁▁▂▂▂▃▂▂▂▃▃
+wandb:                                         norms/mean_high ▂▄▄▃▄▄▄▇▃▆▃▅▃▂▂▂▂▂▁▂▁▂▁▁▂▁▁▁▁▁▂▂▃▇▁▂▄██▂
+wandb:                               norms/mean_high_perturbed ▄▄▆▅▇▆▆▆▇███▅▆▂▁▁▁▂▂▁▂▁▁▁▃▄▁▁▂▄▂▂▄▂▃▃▅▆▅
+wandb:                                          norms/mean_low ▂▃▃▆▅▇▆██▃▂▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▂▁▁▂▁▁▁▁▂▂▂▂▂
+wandb:                                norms/mean_low_perturbed ▃▄▄▄▅▆█▇▇▃▆███▇▂▁▁▁▁▁▁▃▂▁▁▁▁▂▃▃▅▃▃▆▄▅▇▅▅
+wandb:                                    norms/ratio_low_high ▄▄▄▄▅▄▄▄▅▅▅▅▅▅▇▇█▇█▆▅▆▅▅▅▄▅▄▄▄▆▄▅▃▁▁▁▁▃▁
+wandb:                          norms/ratio_low_high_perturbed ▅▅▅▆▆▆▇▇█▇▆▅▅▅▄▄▄▄▅▃▂▂▂▂▂▂▃▂▂▂▂▂▁▄▃▃▂▂▃▃
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▂▂▂▂▂▃▃▂▂▂▂▂▂▂▂▃▂▂▂▁▃▂▁▁▁▁▁▁▁▁▂▁▂▁▂▄▃▇█▅
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▂▂▂▂▂▂▂▂▂▃▃▃▂▃▃▃▁▁▂▁▁▁▁▁▁▂▁▁▂▂▂▃▂▄▄▂▂▂▇█
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▃▃▃▂▄▇▆▆██▃▃▄▆▃▂▂▂▂▁▂▂▁▁▂▁▂▂▂▂▂▂▁▁▂▃▃▃▃▇
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▄▃▄▄▅▄▅▅▅████▇▆▇▇▂▂▂▃▃▁▂▁▂▂▃▂▁▂▃▁▂▁▃▃▃▃▆
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 3503.06911
+wandb:                                                Val Loss 4218.09142
+wandb:                                                  auc_pr 0.02534
+wandb:                                                 auc_roc 0.70997
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 9.21925
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.11841
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.11335
+wandb:              differences/temporal_euclidean_low_vs_high 1.27205
+wandb:       differences/temporal_euclidean_low_vs_high_scaled 0.03503
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 8.25092
+wandb:                             euclidean/inter_scaled_mean 0.12298
+wandb:                               euclidean/intra_high_mean 2.35584
+wandb:                        euclidean/intra_high_scaled_mean 0.05052
+wandb:                    euclidean/intra_high_std_scaled_mean 0.03
+wandb:                                euclidean/intra_low_mean 11.57509
+wandb:                         euclidean/intra_low_scaled_mean 0.16893
+wandb:                     euclidean/intra_low_std_scaled_mean 0.14335
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.37671
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.36555
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.264
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.30502
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.20118
+wandb:                     euclidean_temporal/high_scaled_mean 0.02341
+wandb:                      euclidean_temporal/low_scaled_mean 0.06642
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.34578
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.03759
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.25862
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.03592
+wandb:                                                f1_score 0.04082
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.99619
+wandb:                 neighbor_cosine/cosine_similarities_std 0.04809
+wandb:                   neighbor_cosine/projection_ratio_mean 0.99375
+wandb:                    neighbor_cosine/projection_ratio_std 0.0669
+wandb:                                     norms/avg_mean_high 0.13803
+wandb:                           norms/avg_mean_high_perturbed 0.29187
+wandb:                                      norms/avg_mean_low 0.17723
+wandb:                            norms/avg_mean_low_perturbed 0.23522
+wandb:                                norms/avg_ratio_low_high 1.28403
+wandb:                      norms/avg_ratio_low_high_perturbed 0.8059
+wandb:                                         norms/mean_high 0.08249
+wandb:                               norms/mean_high_perturbed 0.29527
+wandb:                                          norms/mean_low 0.15436
+wandb:                                norms/mean_low_perturbed 0.25667
+wandb:                                    norms/ratio_low_high 1.87119
+wandb:                          norms/ratio_low_high_perturbed 0.8693
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.06224
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.04969
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.09727
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.04707
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:16_http  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/hq7ztlb7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_104224-hq7ztlb7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_105047-esnkl0f3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:17_InternetAds 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/esnkl0f3
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▄▄▅▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▄▆██
+wandb:                                                  auc_pr ▅▅▁▂▂▆▆███▇▇█████▇█▇██▇▇▇▇▇▇▇▇▇▇▇██▇▇███
+wandb:                                                 auc_roc ▁▁▂▄▇███████████████▇▇█▇█▇▇▇▇▇▇▇▇▇█████▇
+wandb:                                           current_sigma █▇▆▅▅▄▄▄▄▄▄▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▅▄▅▅▇▆▆▆▇▇▇█▇
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▆█▃▂▂▂▃▃▂▂▃▃▃▃▃▃▄▄▅▄▄▅▅▅▅▆▅▄▄▃▅▅▅▅▂▁▁▃▄▆
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▃▃▄████▇▆▅▂▂▂▁▁▁▁▁▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▃▄▄▃
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▆▆▃▃▄▄▅▆▆▇▇█
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▄▃▂▂▁▁▃▃▅▅▄▅▅▆▇▆▇▇▆█▆▆▆▇▆▇█▇██▆▆▆▃▁▃▂▃▆█
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇▇███
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▆▅▆▆▆▆▇██
+wandb:                             euclidean/inter_scaled_mean ▆▆▆▆▆███▆▇▆▅▄▇▄▅▅▅▆▄▃▆▄▅▅▃▃▆▄▁▂▁▃▂▂▄▄▄▄▄
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▃▄▄▄▆▇█
+wandb:                        euclidean/intra_high_scaled_mean ▂▂▃▅▆████▆▅▄▃▃▄▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂
+wandb:                    euclidean/intra_high_std_scaled_mean ▂▃▄▄▃▄▆▆▇█▅▅▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▂▂▂▂▂
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▆▆▇██
+wandb:                         euclidean/intra_low_scaled_mean ▇▇▇█████▆▆▆▇▆▇▅▅▆▅▅▆▆▅▅▆▆▅▅▄▆▅▁▁▁▂▂▄▅▆▇▆
+wandb:                     euclidean/intra_low_std_scaled_mean ▁███▇▄▃▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▁▁▁▁▁▁▁▂▂▁▁▁
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▄▅▆▆▇███▇█▇▅█▇▇▄▂▇▃▂▂▃▄▃▅▃▂▁▂▂▁▁▁▁▁▁▂▂▃▂
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▂▆██████████▇▆▆▇▆▆▆▄▄▄▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▄█▆▅▆▆▆▅▅▆▅▆▅▄▄▄▄▃▄▄▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▆█▇▇▇▇▇▇████▇▇█▅▅▆▅▅▅▅▄▅▄▃▄▃▂▁▁▁▂▂▂▃▂▂▅▃
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▄█▆▅▄▃▃▂▂▁▁▁▁▁▂▁▁▁▁▁▁▂▂▁▁▃▂▁▁▁▁▁▁▁▂▁▁▂▂▂
+wandb:                     euclidean_temporal/high_scaled_mean ▂▂▇█▆█▇▅▇▄▃▃▃▃▃▃▃▂▃▄▂▃▃▃▂▂▂▁▁▂▁▂▁▁▁▁▁▁▂▂
+wandb:                      euclidean_temporal/low_scaled_mean ▃▂▂▂▂▄▄▅▅▆▅▅▅▅▅▅▆▄▆▄█▆▇▅▅▆▄▂▂▄▁▂▂▃▁▄▂██▄
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▂▂▆▇██████▇▇▇▇▇▇▆▆▄▅▄▃▄▃▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▃▂▂▂▂▃▄▄▄▅▇▄█▇▆▃▇▇▇▇▅▃▂▃▂▃▂▂▂▂▂▁▁▁▁▁▂▁▁▁
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▅▅▅▆▆▇▇▇▇█▇▇▇██▇▇▇▇▇▆▅▄▄▄▄▃▃▂▃▃▃▁▁▂▃▃▂▄▄
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▂▃▅▁▁▁▁▁▂▂▂▁▂▂▄▇▇██▇▅▆▅▄▄▃▂▃▃▃▃▂▁▁▁▂▃▄▃▂
+wandb:                                                f1_score ▁▁▂▂▂▄▅▅▅▅▇▇▇▇▇████████████████████████▇
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ▆▆█▆▃▂▁▁▁▁▂▂▂▃▃▄▄▄▅▅▆▆▇▇▇▇▇█▇▇▇██▇▇▇███▇
+wandb:                 neighbor_cosine/cosine_similarities_std ▅▆▅▇█▆▅▄▂▁▁▁▁▁▂▃▃▃▂▄▅▄▅▅▅▄▅▅▄▃▅▄▅▄▅▅▄▅▅▃
+wandb:                   neighbor_cosine/projection_ratio_mean ▆▆██▆▂▂▂▁▁▁▂▂▃▃▃▄▅▅▅▆▆▆▆▇▆▇▇▇▇▇▇▇█▇▇▇▇▇▇
+wandb:                    neighbor_cosine/projection_ratio_std ▇▇▇▇▆▄▄▃▁▁▂▂▃▃▃▄▄▅▄▅▅▆▆▆▆▆▇▆▇▇▇▇▇▇▇█▇▇▇▇
+wandb:                                     norms/avg_mean_high ███▇▄▄▃▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂
+wandb:                           norms/avg_mean_high_perturbed ▂▃▇██████████▇▇▇▆▄▄▃▃▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:                                      norms/avg_mean_low ███▆▆█▇▇▇▆▅▆▆▆▆▆▅▅▅▅▆▅▆▆▅▆▅▅▆▅▁▁▁▃▂▄▅▄▅▄
+wandb:                            norms/avg_mean_low_perturbed ▇▅▆▇▇▇▇▇▇█▇▇▇▇▇█▆▆▅▄▅▅▅▄▄▄▄▄▃▃▃▃▂▁▂▂▂▂▃▅
+wandb:                                norms/avg_ratio_low_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃█▆▆▅▄▃▃▃▃
+wandb:                      norms/avg_ratio_low_high_perturbed ▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▄█▄▅▄▅▄▄
+wandb:                                         norms/mean_high ▂▂▂▅▅██▅▄▄▄▄▃▃▃▁▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁▂▂
+wandb:                               norms/mean_high_perturbed ▃▆▇▇█████▇█▇▄▅▇▇▅▆▂▃▂▂▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                          norms/mean_low ▆▆▇▇▇▄▇▅▇▄▆▄▆▅▆█▃▆▃▇▃▄▃▃▂▅▅▅▆▄▁▂▁▂▄▂▁▇▇▄
+wandb:                                norms/mean_low_perturbed ▆▅▅▅▅▆▆▆▇▆▆▆▇█▇▆▅▄▄▃▅▂▆▃▄▃▃▂▃▃▃▃▁▁▁▃▃▁▃▄
+wandb:                                    norms/ratio_low_high ▄▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▂▃▂▃▃▃▃█▅▃▃▄▃▃▃▃▃▃
+wandb:                          norms/ratio_low_high_perturbed ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▂▂█▆▃▃▄▃▃▂▃▃▃▃
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▃▄▄██▇██▆▆▅▅▅▄▄▅▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▂
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std  ▂▁▂▁▄▃▃▃▄▆▄▆▇█▆▂▃▃▃▄▃▄▄▃▃▂▂▂▂▂▁▁▁▁▂▂▁▂▂
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▁▁▁▄▄▄▆▅▆▆▆▆▆▇▇█▆▆▇▆▇▇▇▇▇██▆▆▇▇▆▆▂▅▁▂▅▄▇
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▃▃▃▄▃▁▁▁▂▃▃▄▆▄▄▄▄▆▅▆▄█▃▄▆▇█▅▄█▄▇▁▁▂▃▃▃▃▅
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 2551865.75
+wandb:                                                Val Loss 75720032.0
+wandb:                                                  auc_pr 0.61849
+wandb:                                                 auc_roc 0.78878
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 283.31798
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.3405
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.15117
+wandb:              differences/temporal_euclidean_low_vs_high 230.69664
+wandb:       differences/temporal_euclidean_low_vs_high_scaled 0.22256
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 243.64331
+wandb:                             euclidean/inter_scaled_mean 0.29971
+wandb:                               euclidean/intra_high_mean 58.17036
+wandb:                        euclidean/intra_high_scaled_mean 0.02513
+wandb:                    euclidean/intra_high_std_scaled_mean 0.01661
+wandb:                                euclidean/intra_low_mean 341.48834
+wandb:                         euclidean/intra_low_scaled_mean 0.36563
+wandb:                     euclidean/intra_low_std_scaled_mean 0.16778
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.22556
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.03304
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.00994
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.28622
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.18205
+wandb:                     euclidean_temporal/high_scaled_mean 0.0118
+wandb:                      euclidean_temporal/low_scaled_mean 0.23515
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.03348
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.01036
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.20231
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.05593
+wandb:                                                f1_score 0.66033
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.6308
+wandb:                 neighbor_cosine/cosine_similarities_std 0.27484
+wandb:                   neighbor_cosine/projection_ratio_mean 0.56107
+wandb:                    neighbor_cosine/projection_ratio_std 0.33215
+wandb:                                     norms/avg_mean_high 0.01932
+wandb:                           norms/avg_mean_high_perturbed 0.02309
+wandb:                                      norms/avg_mean_low 0.25359
+wandb:                            norms/avg_mean_low_perturbed 0.19262
+wandb:                                norms/avg_ratio_low_high 13.12717
+wandb:                      norms/avg_ratio_low_high_perturbed 8.34365
+wandb:                                         norms/mean_high 0.02164
+wandb:                               norms/mean_high_perturbed 0.02454
+wandb:                                          norms/mean_low 0.30025
+wandb:                                norms/mean_low_perturbed 0.22469
+wandb:                                    norms/ratio_low_high 13.87698
+wandb:                          norms/ratio_low_high_perturbed 9.15794
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.01449
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.00603
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.23705
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.06895
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:17_InternetAds  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/esnkl0f3
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_105047-esnkl0f3/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_105159-99opdke6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:18_Ionosphere 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/99opdke6
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▆▇█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▄▄▅█
+wandb:                                                  auc_pr ▂▆█▄▃▃▂▁▁▃▂▂▄▃▅▄▆▅▆▆▇▇▇▆▇▇██▇█▆▇▇▇▇▅▅▄▄▃
+wandb:                                                 auc_roc ▇▆█▆▆▅▄▄▃▂▁▄▁▂▄▅▆▇▆▇▇████████▇█▇▇█▇▆▆▆▆▆
+wandb:                                           current_sigma ██▇▇▇▆▅▄▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ██████████████████████████████▇███▇▆▇▄▆▁
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▇████▇▇▇▆▆▆▅▅▅▅▄▄▄▄▄▃▄▄▃▃▃▃▃▃▃▂▂▂▁▂▂▂▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▇▇▇▇████▇▇▇▇▇▇▇▆▆▆▆▆▅▃▂▂▂▃▃▃▃▃▃▃▃▃▃▁▂▂▁▁
+wandb:              differences/temporal_euclidean_low_vs_high ██████████████████████████████▇▇▇▇▇▆▆▆▅▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled █▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▅▄▄▄▄▃▂▁▁▁▁
+wandb:                                                   epoch ▁▁▁▁▁▂▂▂▂▂▃▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▆▇▇▇█
+wandb:                             euclidean/inter_scaled_mean ▃▃▂▂▁▁▂▂▁▂▂▃▂▃▂▂▄▅▁▅▅▄▅▄▄▄▆▅█▆▆█▇▇▆▅▆▆▄▆
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▆▇▇▇▇██
+wandb:                        euclidean/intra_high_scaled_mean ▁▁▁▁▂▂▂▂▂▂▂▃▅▅▅▆▆▅▆▆▆▆▆▇▆▇▇▆▇▇████▇█▇▇█▇
+wandb:                    euclidean/intra_high_std_scaled_mean ▄▃▁▁▁▁▁▁▁▁▂▂▂▂▂▄▅▅▆▇▆██▇▆▆▇▆▆▆▆▆▆▆▇▆▆▆▆▆
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▃▄▄▄▅▅▅▆▆▆▇█
+wandb:                         euclidean/intra_low_scaled_mean ▇██▇▇▅▅▅▅▅▄▅▅▅▄▄▄▄▄▄▄▄▅▅▄▄▃▄▄▅▅▅▅▅▅▅▃▂▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▇▇▇███▇▇▆▆▇▆▇▇██▇▇████▇▇▇▇▆▆▆▆▇▆▅▅▄▇▆▄▄▁
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▃▅▁▃▂▂▄▂▅▄█▃▃█▅▃▇▅▁▂▁▇▆▇█▃▆▆▅▅▄▂▅▅▆▃▆▆▆▆
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▂▁▁▂▂▂▃▂▂▂▃▃▃▄▃▃▄▄▅▅▇▆▆▆▇▇█▇███▇▇▇▇█▇▇▇
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▇▅▅▇▇▇▇█▇█▇▅▄▅▆▅▅▃▆▄▂▂▂▁▁▂▂▂▃▂▁▂▃▂▄▃▃▃▃▄
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▇▇▇████▇▇▇█▇▆▆▆▆▅▅▅▅▅▅▅▅▅▅▄▄▃▄▃▄▄▃▃▃▂▂▂▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▇▇▇█▇█▇▇▇▆▆▆▆▅▆▇▅▅▅▅▆▄▅▄▃▃▃▄▃▃▄▄▃▁▂▃▂▂▁▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▁▁▂▂▂▃▂▂▂▃▃▃▃▅▃▃▃▅▄▄▄▆▅▆▆█▆▇▇█▇▇
+wandb:                      euclidean_temporal/low_scaled_mean ▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃▄▄▅▆▅▅▆▆▅▆▅▅▆█▆▇▇▄▆▇█▆▅▄▄
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▆▆▇▆▇▇▇█▇██▇▇▇▇▇▆▆▇
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▇▂▃▇▁▄▄▅▅▅█▄▅▇▇▄▄▅▂▃▃▅▄▅▁▁▂▁▃▅▅▃▃▄▄▄▆▃▃▃
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▇▇███▇▇███▇▇▇▆▇▇▆▆▆▆▅▅▅▅▅▅▅▅▅▅▃▃▃▂▂▂▂▂▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▃▇█▄▇▄▄▅▇▄▅▅▅▇▅▆▇█▆▄▇▂▂▃▆▅▅▄▃▂▃▂▃▂▁▄▁▃▃▁
+wandb:                                                f1_score █▄▂▁▁▃▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄▄▄▃▄▃▃▃▂▂▅
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean █▇▆▄▃▃▃▃▂▂▂▂▁▁▁▁▁▂▁▂▂▂▁▂▁▂▁▁▂▂▂▂▂▂▂▂▂▃▂▃
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▁▂▃▃▅▇▇▇███▇▇▇▇▇▇▇▇▇▇▆▆█▆▆▆▆▆▆▆▆▆▆▆▇▆▆▅
+wandb:                   neighbor_cosine/projection_ratio_mean █▆▆▄▄▃▃▃▂▂▂▂▂▂▁▂▁▁▁▂▂▂▃▃▂▃▃▃▃▃▄▄▃▄▄▄▄▆▃▅
+wandb:                    neighbor_cosine/projection_ratio_std ▁▃▅▅▆▆▇▇▇▇█▇▇▇▇▆▇▇▇▆▅▆▆▆▆▅▆▅▆▆▅▆▄▆▅▅▅▅▅▇
+wandb:                                     norms/avg_mean_high ▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▄▄▄▄▄▄▅▅▅▆▅▅▅▆▆▆▆▆▆▇█████
+wandb:                           norms/avg_mean_high_perturbed ▁▃▄▃▃▃▃▃▄▄▅▄▅▅▆▅▆▆▆▆▆▆▇▇▇██████▇█▇▇████▇
+wandb:                                      norms/avg_mean_low █▇█▆▅▅▅▅▄▅▅▄▄▄▄▄▄▅▄▄▄▄▄▅▄▃▄▅▆▅▄▄▄▅▃▁▃▂▁▁
+wandb:                            norms/avg_mean_low_perturbed ███▇██▇▇▇█▆▆▆▆▇▆▆▆▆▆▅▅▅▅▅▅▅▅▅▅▄▄▃▄▃▂▂▁▁▁
+wandb:                                norms/avg_ratio_low_high ▅▅█▇▆▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed ▇██▇█▇▆▆▆▅▅▄▄▄▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:                                         norms/mean_high ▁▁▁▁▂▁▁▂▂▂▂▂▂▂▃▄▄▄▄▅▄▄▅▅▅▄▅▄▆▇▆▆▇███▇█▇▇
+wandb:                               norms/mean_high_perturbed ▁▄▁▄▂▄▂▃▅▄▄▁▃▄▅▄▂▆▆▆▆▆▇▆▅█▇█▇█▇▇▆▇█▆▇▇██
+wandb:                                          norms/mean_low ▇▇█▇▇▆▆▃▅▄▄▃▃▄▃▃▂▃▄▄▄▇▄▄▂▅▅▅▄▃▆▅▄▅▃▂▁▂▁▂
+wandb:                                norms/mean_low_perturbed ▆▇▄▆█▇▅▅█▇█▇▄▆▅▅▄▆▅▅▅▄▄▅▃▄▄▄▅▅▅▅▁▃▂▁▁▂▂▂
+wandb:                                    norms/ratio_low_high ▄▆███▄▄▃▄▃▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▇▇▇█▅▆▆▆▄▅▄▅▃▄▄▄▄▃▄▃▃▃▂▃▃▂▂▂▂▂▂▂▂▁▂▁▁▁▁
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▃▄▄▄▄▃▄▄▅▅▆▆▆▆▇▇▇▇█
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▂▃▃▃▃▄▄▄▃▃█▅▅▄▄▅▄▅▄▆
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▃▄▃▁▁▁▁▂▂▂▃▃▄▄▅▅▄▆▆▅▆▆▇▇▇▇▇███▆▇▆▆▆▆▆▄▄▅
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▂▂▁▁▂▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▄▄▄▅▆▆▄█▇▃▄▆▆▇▇█▄▃▄
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 48454.47656
+wandb:                                                Val Loss 59286.875
+wandb:                                                  auc_pr 0.97466
+wandb:                                                 auc_roc 0.9728
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -43.61125
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.5128
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.11428
+wandb:              differences/temporal_euclidean_low_vs_high -52.47209
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.5274
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 91.32758
+wandb:                             euclidean/inter_scaled_mean 0.80037
+wandb:                               euclidean/intra_high_mean 90.66403
+wandb:                        euclidean/intra_high_scaled_mean 0.80519
+wandb:                    euclidean/intra_high_std_scaled_mean 0.24775
+wandb:                                euclidean/intra_low_mean 47.05278
+wandb:                         euclidean/intra_low_scaled_mean 0.29238
+wandb:                     euclidean/intra_low_std_scaled_mean 0.13347
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.66674
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.94251
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.17916
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.21947
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.09018
+wandb:                     euclidean_temporal/high_scaled_mean 0.59242
+wandb:                      euclidean_temporal/low_scaled_mean 0.09483
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.94178
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.04206
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.12957
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.02309
+wandb:                                                f1_score 0.9115
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.59215
+wandb:                 neighbor_cosine/cosine_similarities_std 0.35191
+wandb:                   neighbor_cosine/projection_ratio_mean 0.66653
+wandb:                    neighbor_cosine/projection_ratio_std 0.34892
+wandb:                                     norms/avg_mean_high 0.76369
+wandb:                           norms/avg_mean_high_perturbed 0.71534
+wandb:                                      norms/avg_mean_low 0.2044
+wandb:                            norms/avg_mean_low_perturbed 0.15056
+wandb:                                norms/avg_ratio_low_high 0.26765
+wandb:                      norms/avg_ratio_low_high_perturbed 0.21048
+wandb:                                         norms/mean_high 0.77337
+wandb:                               norms/mean_high_perturbed 0.65242
+wandb:                                          norms/mean_low 0.16303
+wandb:                                norms/mean_low_perturbed 0.10538
+wandb:                                    norms/ratio_low_high 0.2108
+wandb:                          norms/ratio_low_high_perturbed 0.16152
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.66996
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.09725
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.14256
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.02619
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:18_Ionosphere  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/99opdke6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_105159-99opdke6/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_105222-m2dpfjqc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:19_landsat 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/m2dpfjqc
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▄▅▅█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▄▅▆█
+wandb:                                                  auc_pr ▁▁▂▅▆▇████▇▇▇▆▇▆▄▅▃▄▃▃▃▃▃▃▃▃▃▃▂▂▂▃▂▂▂▂▂▂
+wandb:                                                 auc_roc ▂▃▃▆▇▇█▆▇▇▇▇▅█▆▅▆▄▅▄▃▃▅▃▃▅▃▃▃▃▄▃▅▂▃▂▂▂▃▁
+wandb:                                           current_sigma ███▅▅▅▄▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ██████████▇▇▇▇▇▆▆▆▆▆▅▅▄▃▃▃▂▁▂▂▂▂▃▂▂▂▃▂▂▃
+wandb:          differences/euclidean_intra_low_vs_high_scaled █████████▇▆▆▅▄▄▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▇███▇▇███▆▆▅▅▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▁▁▂
+wandb:              differences/temporal_euclidean_low_vs_high ▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇█████▇██▅▅▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled █▇▇▇▇▇██▇▇▇▇▆▇▇▆▆▆▆▆▆▆▆▆▆▅▅▅▅▆▅▅▅▄▄▃▄▄▂▁
+wandb:                                                   epoch ▁▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▅▆▆▆▇█
+wandb:                             euclidean/inter_scaled_mean ▄▄▄▄▃▃▃▃▂▁▁▂▁▂▂▃▅▅██▇▇▇▆▇▆▆▆▆▆▆▅▆▅▆▆▅▅▅▄
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇█
+wandb:                        euclidean/intra_high_scaled_mean ▁▁▁▁▂▂▂▂▂▂▃▃▃▄▄▄▆▆▇▇█████████▇▇▇▇▇▇▇▇▆▆▆
+wandb:                    euclidean/intra_high_std_scaled_mean ▂▁▁▁▁▁▂▂▂▃▃▃▃▅▆▇▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█████
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▅▅▅▅▆▆▇▇▇▇███
+wandb:                         euclidean/intra_low_scaled_mean ▄██▇▇▇▇▆▆▄▃▃▃▃▃▂▂▂▂▂▃▄▄▄▅▅▃▂▁▁▁▂▂▁▁▂▂▃▁▂
+wandb:                     euclidean/intra_low_std_scaled_mean ▆▇██▆▇▇▇▆▄▅▅▅▄▄▄▄▃▄▃▂▂▂▂▂▂▂▁▁▂▃▃▃▃▃▃▄▅▅▄
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▆█▆▆▅▅▅▄▇▆█▅▅▅▅▇▆▃▆▃▅▃▄▇▇▆▄▇▇▇▄▅▄▁▅▅▄▄▆▁
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▁▁▁▁▂▃▂▃▂▄▄▄▅▄▆▆▆▄▄▇▇▇█▇▇█▇▇█▇▇▇▆▇▅▆▅▅▄
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▄▆▄▇█▆▇▃█▆▇▅▆▄▆▃▆▅▆▄▅▅▅▄▄▄▆▆▆▅▄▁▁▅▄▂▆▄▅▄
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▆▇▇█▇▇▆▆▇▆▆▆▅▄▇▅▅▅▅▅▅▅▄▄▄▃▂▂▂▃▁▁▃▃▂▁▂▂▂▂
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▇▇▇██▇▇▆▇█▇▆▆▅▆▄▆▆▆▆▅▆▆▅▄▁▂▅▄▄▃▄▄▃▄▄▃▂▅▇
+wandb:                     euclidean_temporal/high_scaled_mean ▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▆▅▆▆▇▆▆▆▆▆▆█▇▇▇▆▇█▇█▇▇█
+wandb:                      euclidean_temporal/low_scaled_mean ▁▁▁▁▂▂▃▅▂▂▅▆▆▆▆█▇▆▆▆▅▅▇▅▅▅▅▅▅▅▅▅▅▆▇▇█▅▆▄
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▂▁▂▃▂▄▃▃▄▃▃▄▄▃▃▄▅▅▇▆█▆██▇▇██▇█▇▇▇█▇▆▆▅▅▅
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std █▇▄▅▅▅▃▇▇▆▃▅▅▆▅▆▆▆▆▅▄▄▄▇▇▃▁▂▂▄▁▄▄▆▅██▄▅▆
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ██▇▇▇▇▇▇▇▆▇▆▇▆▆▆▆▆▆▆▆▆▆▅▅▅▄▄▄▄▃▃▃▂▃▂▂▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std █▆▆▅▃▇▇▆▆▅▃▅▅▆▇▆▅▆▅▆▇▄▇█▃▃▅▄▄▃▄▁▃▂▄█▃▃▁▃
+wandb:                                                f1_score ▂▁▂▃▇████▇▇▆▇▇▆▆▅▅▆▆▅▅▄▄▃▄▅▄▄▄▄▄▄▂▄▃▃▃▃▃
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean █▇▇▇▇▆▆▆▆▅▄▄▄▃▃▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▃▂▂▂▄▄▄▄▄▅▅▅▇▇▇▆▆▅▅▄▄▄▅▄▅▅▅▅▅▆▆▆▇▆▆▇▇█▇
+wandb:                   neighbor_cosine/projection_ratio_mean ████▇▇▇▇▆▆▆▅▅▅▄▃▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂
+wandb:                    neighbor_cosine/projection_ratio_std ▂▂▃▂▂▂▁▃▂▃▃▃▅▃▅▄▂▃▃▂▁▂▁▂▂▂▃▂▃▄▂▄▃▅▅▄▅▆█▇
+wandb:                                     norms/avg_mean_high ▂▁▁▁▁▂▂▂▃▃▄▄▇▇███████▇███▇▇▇█▇▇▇▇▇▆▆▆▆▆▆
+wandb:                           norms/avg_mean_high_perturbed ▁▂▂▂▂▄▄▄▄▄▄▄▄▄▆▆▇▇▇▇▇▇▆█▇██▇▇▆▇▇▇▆▆▄▅▆▆▅
+wandb:                                      norms/avg_mean_low ██▇▇▆▅▄▃▃▃▂▂▂▄▄▄▄▄▄▄▃▃▃▂▂▂▂▂▃▁▂▂▂▂▂▂▂▁▂▂
+wandb:                            norms/avg_mean_low_perturbed █▆▇▇▇▆▆▆▆▆▅▄▅▄▄▄▄▄▄▄▅▅▄▄▃▄▃▃▃▂▂▂▂▁▁▂▁▂▁▂
+wandb:                                norms/avg_ratio_low_high ▃████▆▅▄▄▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █████▇▇▇▆▆▆▅▅▅▅▅▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▂▂▁▂
+wandb:                                         norms/mean_high ▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▆▆▆▇▇█▇█▇▇▇▇▇▇▇▇▇▇▆▇▇▆▆▆▆
+wandb:                               norms/mean_high_perturbed ▅▃▂▁▁▄▅▂▄▁▃▅▂▄▆▄▆▄▅▆▅▇██▄▅▆█▄▇▅▄▆▄█▇▂▇▅▁
+wandb:                                          norms/mean_low ███▇▇▇▇▇▆▆▆▄▄▃▃▃▄▄▅▄▃▅▅▅▆▄▄▃▂▂▂▂▁▃▃▃▁▃▂▃
+wandb:                                norms/mean_low_perturbed ▆▇▄█▆▆▄▄▄▆▄▅▄▄▃▄▄▄▃▄▄▅▃▄▃▃▄▃▂▄▃▂▄▁▄▁▂▅▁▄
+wandb:                                    norms/ratio_low_high ▅█▇▇▅▅▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed ██▇█▆▅▆▄▅▅▄▄▄▅▄▄▄▃▃▃▂▂▂▂▂▂▂▂▁▂▁▁▂▁▃▂▃▂▂▂
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▁▁▁▁▁▂▂▂▂▂▃▃▅▅▅▆▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇██
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std █▁▁▁▂▁▁▁▁▁▂▁▁▃▂▃▂▂▃▂▂▃▃▃▃▃▂▂▂▂▃▂▂▃▃▃▄▃▃▂
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▁▁▁▁▂▃▄▃▃▃▃▃▃▄▄██▇▇▇▆▆▆▆▇▆▆▇▆▇▇█▇█▆▇▇▇▇▇
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std █▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▁▂
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 59808.37839
+wandb:                                                Val Loss 61789.61914
+wandb:                                                  auc_pr 0.36605
+wandb:                                                 auc_roc 0.51463
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -9.27827
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.22428
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.00294
+wandb:              differences/temporal_euclidean_low_vs_high -3.05297
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.06618
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 70.75224
+wandb:                             euclidean/inter_scaled_mean 0.70011
+wandb:                               euclidean/intra_high_mean 74.07803
+wandb:                        euclidean/intra_high_scaled_mean 0.73094
+wandb:                    euclidean/intra_high_std_scaled_mean 0.16189
+wandb:                                euclidean/intra_low_mean 64.79976
+wandb:                         euclidean/intra_low_scaled_mean 0.50666
+wandb:                     euclidean/intra_low_std_scaled_mean 0.16483
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.56068
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.72038
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.1638
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.50318
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.16463
+wandb:                     euclidean_temporal/high_scaled_mean 0.24134
+wandb:                      euclidean_temporal/low_scaled_mean 0.22332
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.72317
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.04364
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.23715
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.0217
+wandb:                                                f1_score 0.36534
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.16096
+wandb:                 neighbor_cosine/cosine_similarities_std 0.19936
+wandb:                   neighbor_cosine/projection_ratio_mean 0.16427
+wandb:                    neighbor_cosine/projection_ratio_std 0.20948
+wandb:                                     norms/avg_mean_high 0.51689
+wandb:                           norms/avg_mean_high_perturbed 0.50812
+wandb:                                      norms/avg_mean_low 0.34907
+wandb:                            norms/avg_mean_low_perturbed 0.34651
+wandb:                                norms/avg_ratio_low_high 0.67531
+wandb:                      norms/avg_ratio_low_high_perturbed 0.68194
+wandb:                                         norms/mean_high 0.54837
+wandb:                               norms/mean_high_perturbed 0.44316
+wandb:                                          norms/mean_low 0.40888
+wandb:                                norms/mean_low_perturbed 0.31608
+wandb:                                    norms/ratio_low_high 0.74562
+wandb:                          norms/ratio_low_high_perturbed 0.71324
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.2644
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.02835
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.19822
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.02335
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:19_landsat  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/m2dpfjqc
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_105222-m2dpfjqc/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_105408-e3t93n7z
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:1_ALOI 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/e3t93n7z
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▄█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▅▆█
+wandb:                                                  auc_pr ▄▅▅▅▅▅▄▄▄▃▄▃▃▃▃▃▂▃▂▃▂▂▂▂▁▁▂▁▃▂▄▂▄▃▃▃▅▄▇█
+wandb:                                                 auc_roc ▆▆▆▅▅▃▄▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▂▁▁▃▃▃▃▄▅▅▅▇▇█
+wandb:                                           current_sigma ██▇▇▇▆▆▅▄▄▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▄▃▃█
+wandb:          differences/euclidean_intra_low_vs_high_scaled █▇▆▄▄▃▃▃▃▃▂▃▃▃▃▂▃▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▃██▄▃▁▁▁▁▁▁▁▁▄▄▅▄▅▅▅▅▄▅▅▅▅▅▄▄▄▇▆▆▆▄▅▅▅▄▅
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▅▆▅▅▄▇█
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▅█▆▆▅▄▄▄▄▃▄▃▃▃▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▂▂▁▁▁▁▁▁▁
+wandb:                                                   epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▇▇▇▇▇████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▄▅▆▇▇█
+wandb:                             euclidean/inter_scaled_mean ▅█▆▄▃▂▂▂▃▂▂▃▁▂▂▃▂▂▂▁▃▂▁▁▂▁▁▁▂▂▁▁▁▂▁▁▁▁▁▁
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▂▃▃▃▃▄▄▄▄▅█
+wandb:                        euclidean/intra_high_scaled_mean ▇█▆▆▅▅▆▆▆▅▅▄▄▅▄▄▄▅▄▃▃▃▂▂▂▂▂▂▂▁▁▂▁▂▂▁▁▁▂▁
+wandb:                    euclidean/intra_high_std_scaled_mean ▄▅▇█▆▅▅▅▅▄▅▄▃▃▃▃▂▂▃▂▂▂▂▂▂▂▂▂▁▁▂▂▁▁▂▁▁▁▁▁
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▃▅▅▆▇█
+wandb:                         euclidean/intra_low_scaled_mean ▃▇█▄▄▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▆▇▇█▇▃▃▃▂▂▁▂▁▂▁▂▂▂▂▂▂▂▂▁▃▂▂▂▂▂▂▁▂▁▂▂▂▁▂▁
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▂█▇▆▆▇▄▃▂▂▂▂▂▂▃▂▂▁▂▁▁▂▁▂▁▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ██▇▄▄▃▃▃▃▂▂▃▃▂▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▂▁▁▁▁▁▁▁▁▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▆████▅▅▅▅▄▃▄▄▂▂▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▂▅▆█▅▅▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▅██▇▇▆▅▄▄▄▂▂▂▁▁▂▂▂▂▂▁▂▂▁▁▂▁▂▂▁▂▂▁▂▂▁▂▁▁▁
+wandb:                     euclidean_temporal/high_scaled_mean ▂▃▆▃▂▄▄▃▂▃▃▃█▅▇▂▂▄▂▄▂▂▄▁▃▁▁▁▂▁▁▂▁▄▁▆▁▅▃▃
+wandb:                      euclidean_temporal/low_scaled_mean ▂▅▅█▄▄▄▄▃▃▃▄▄▃▃▄▂▃▃▂▄▃▂▂▂▂▂▂▁▂▁▂▁▃▂▁▁▁▁▂
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▂▄█▅▅▄▃▃▃▃▃▃▂▃▂▂▂▂▂▂▁▂▁▁▁▂▂▂▂▁▁▁▂▂▁▁▁▁▁▁
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▃█▄▂▂▄▅▃▃▅▅▃▃▄▂▃▂▃▃▃▂▄▂▂▂▃▃▃▁▂▁▂▂▂▂▁▁▁▁▁
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▂▄▄█▇▆▃▃▃▃▂▂▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▇▅██▄▅▅▅▅▂▇▄▄▃▃▃▃▂▂▂▃▄▄▂▂▁▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+wandb:                                                f1_score ▂▁▂▃▃▄▃▃▂▃▄▂▃▂▃▂▂▃▂▃▃▂▃▃▂▃▃▄▃▄▅▅▄█▄▆▆▅▆▇
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ██▆▅▄▂▂▂▂▂▁▁▂▁▂▁▁▂▂▂▁▂▂▂▂▃▃▃▃▄▅▄▄▄▆▅▅▅▅▅
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▂▂▃▃▄▄▆▆▆▆▇▇▇▇▇██▇▇████▇▇▇▇▇▇▇▆▇▆▆▆▅▅▅▄
+wandb:                   neighbor_cosine/projection_ratio_mean █▇▇▇▇▆▆▆▆▄▄▂▂▁▂▁▂▁▁▁▁▁▁▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅▅▆
+wandb:                    neighbor_cosine/projection_ratio_std ▁▃▆▆▆▇▇▇▇▇█▇███▇████▇▇▇▇█▇▆▇▇▆▆▅▅▅▄▄▅▅▅▆
+wandb:                                     norms/avg_mean_high ▁▅▇█▆▅▆▅▅▄▄▄▅▄▄▃▃▂▃▂▂▂▃▂▂▂▂▁▂▁▂▂▁▂▂▂▃▂▂▂
+wandb:                           norms/avg_mean_high_perturbed ██▆▅▅▄▄▃▃▃▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                      norms/avg_mean_low ▇▇█▆▅▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                            norms/avg_mean_low_perturbed ██▆▅▅▄▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁
+wandb:                                norms/avg_ratio_low_high █▇▇▆▆▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed ██▇▇▇▆▆▆▅▄▄▅▄▄▄▃▄▃▃▃▃▃▂▂▂▃▂▂▁▁▁▂▂▄▂▃▂▂▂▇
+wandb:                                         norms/mean_high ██▄▅▅▃▃▅▃▅▄▃▃▃▃▄▃▂▄▂▄▁▅▃▂▃▂▂▁▂▁▁▁▁▅▁▂▅▄▂
+wandb:                               norms/mean_high_perturbed ▆██▇▇▄▄▃▄▅▃▂▂▃▂▃▂▂▂▄▁▂▂▁▂▁▁▂▁▂▂▁▁▁▂▂▁▁▁▁
+wandb:                                          norms/mean_low █▄▄▃▄▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁
+wandb:                                norms/mean_low_perturbed ▂█▇▆▆▄▆▇▅▅▅▂▃▃▂▂▂▂▂▂▁▂▁▂▂▂▁▂▁▁▁▂▂▁▁▁▁▁▁▁
+wandb:                                    norms/ratio_low_high ██▇█▇▅▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▃▃▃▃▂▂▂▁▂▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed ██▇▅▅▆▅▆▅▅▆▆▅▅▅▃▃▅▅▂▅▄▂▄▃▅▇▆▂▄▂▄▄▃▄▂▂▅▁▂
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▇█▇▅▄▄▃▃▄▇▅▅▃▄▄▅▅▃▂▆▂▃▂▂▃▃▁▂▂▁▁▃▂▄▁▂▃▅▅▃
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▃▃▄█▇▄▄▃▁▃▃▆▆▅▅▅▂▂▅▅▆▆▄▄▅▂▃▃▃▂▂▁▂▄▃▄▃▁▅▄
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled █▇▆▅▄▃▃▃▃▃▃▃▃▃▃▄▄▃▂▃▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std █▅▅▅▁▄▂▁▃▄▂▂▂▂▄▄▄▄▃▅▂▁▂▄▄▂▂▂▁▁▁▁▂▂▃▂▃▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 25413.54639
+wandb:                                                Val Loss 34862.78341
+wandb:                                                  auc_pr 0.07634
+wandb:                                                 auc_roc 0.56112
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 83.68443
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.01172
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.06099
+wandb:              differences/temporal_euclidean_low_vs_high 64.50911
+wandb:       differences/temporal_euclidean_low_vs_high_scaled 0.00269
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 148.67931
+wandb:                             euclidean/inter_scaled_mean 0.01916
+wandb:                               euclidean/intra_high_mean 62.38419
+wandb:                        euclidean/intra_high_scaled_mean 0.00575
+wandb:                    euclidean/intra_high_std_scaled_mean 0.00184
+wandb:                                euclidean/intra_low_mean 146.06862
+wandb:                         euclidean/intra_low_scaled_mean 0.01747
+wandb:                     euclidean/intra_low_std_scaled_mean 0.06283
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.02599
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.02097
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.00356
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.01971
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.06252
+wandb:                     euclidean_temporal/high_scaled_mean 0.0076
+wandb:                      euclidean_temporal/low_scaled_mean 0.00808
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.02322
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.00794
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.01437
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.00511
+wandb:                                                f1_score 0.09416
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.79994
+wandb:                 neighbor_cosine/cosine_similarities_std 0.22217
+wandb:                   neighbor_cosine/projection_ratio_mean 0.80691
+wandb:                    neighbor_cosine/projection_ratio_std 0.29646
+wandb:                                     norms/avg_mean_high 0.01143
+wandb:                           norms/avg_mean_high_perturbed 0.01764
+wandb:                                      norms/avg_mean_low 0.01068
+wandb:                            norms/avg_mean_low_perturbed 0.01213
+wandb:                                norms/avg_ratio_low_high 0.93437
+wandb:                      norms/avg_ratio_low_high_perturbed 0.68741
+wandb:                                         norms/mean_high 0.01597
+wandb:                               norms/mean_high_perturbed 0.02174
+wandb:                                          norms/mean_low 0.01149
+wandb:                                norms/mean_low_perturbed 0.01299
+wandb:                                    norms/ratio_low_high 0.71942
+wandb:                          norms/ratio_low_high_perturbed 0.59739
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.00895
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.00381
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.01165
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.0043
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:1_ALOI  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/e3t93n7z
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_105408-e3t93n7z/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_110713-l616rzoa
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:20_letter 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/l616rzoa
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▅▅▆█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▄▄█
+wandb:                                                  auc_pr ▁▁▂▂▂▂▃▃▄▄▅▅▅▅▆▅▅▅▆▅▆▆▆▆▆▆▆▆▆▆▇▆▆▇▇▇████
+wandb:                                                 auc_roc ▁▁▂▃▃▄▄▄▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▇▆▅▆▇▆▆▆▆▆▇▇▇▇▇█▇
+wandb:                                           current_sigma █▇▇▆▅▅▄▄▄▃▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ████████████████████▇▇▇▇▇▇▆▆▆▆▅▅▄▅▃▂▁▁▁▂
+wandb:          differences/euclidean_intra_low_vs_high_scaled ██████▇▇▇▇▆▆▆▅▅▄▄▄▃▃▃▃▃▃▃▂▃▂▂▂▂▂▂▁▁▂▁▁▁▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ██▇▇▇▆▆▆▅▅▅▄▃▄▃▃▃▃▃▃▃▃▃▄▄▄▄▄▄▃▃▂▂▂▂▁▁▁▁▁
+wandb:              differences/temporal_euclidean_low_vs_high  ████████████████████▇▇▇▇▇▆▅▅▄▃▃▂▁▁▁▁▁▁▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ████████████████▇▇▇▇▆▆▄▄▄▄▄▄▂▂▂▂▂▂▂▁▁▁▂▁
+wandb:                                                   epoch ▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▅▅▅▅▆▇▇▇█
+wandb:                             euclidean/inter_scaled_mean ▁▂▁▃▅▄▄▄▇▃▇▄▁▄▆▇▅▅▆▅▄▅▇▄▅▄▆▅▇▅█▆▆▅▃██▇▇▇
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▇▇▇██
+wandb:                        euclidean/intra_high_scaled_mean ▁▂▂▂▃▃▃▃▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇▇▇██████████████▇
+wandb:                    euclidean/intra_high_std_scaled_mean ▁▁▁▃▃▃▄▄▄▅▅▅▅▅▇████▇▇▆▆▆▆▅▅▅▅▆▆▅▅▅▅▆▆▆▆▆
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▄▄▅▅▆▆▆▇▇▇▇▇▇▇▇▇▇█████
+wandb:                         euclidean/intra_low_scaled_mean ▇▇███▇▇█▇▇█▆▆▆▅▆▅▅▅▄▄▄▄▄▄▄▃▄▃▃▃▂▃▃▂▁▁▁▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▆▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇█▇▆▆▅▅▄▆▅▄▅▄▄▄▄▃▃▂▂▂▂▁▁
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▄▃▂▁▇▅▅▃▆▇▇▄▅▆▂▄▅▆▆▄█▇█▆▆▆▅▆▄▃█▇▆▇▆▆▅▆▄▅
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▄▄▃▃▃▃▃▄▅▄▆▆▆▆▆▇▇▇▇▇▇▇██▇█████▇▇▇▆▆▆▆▆▆
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean █▅█▇█▆▇▇▇▆▄▄▄▄▃▄▄▂▂▂▂▁▂▃▃▁▂▂▂▂▁▁▂▂▁▄▄▃▃▄
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean █▇▇▇▇▆▆▇▆▇▆▆▆▆▆▅▅▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▇▇▇██▇▇▇▇▇▇▆▆▆▆▅▅▆▅▅▅▄▅▄▄▄▄▄▄▄▃▃▃▃▃▂▁▁▁▁
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▁▁▂▂▃▃▃▃▃▃▄▃▄▄▄▃▄▅▅▅▆▆▆▆▆█▅▇▆▇▆▆█▆
+wandb:                      euclidean_temporal/low_scaled_mean ▂▂▂▂▂▃▅▆▇▇█▇▆▆▆▅▇▇▆▇▇█▆▆▆▅▅▅▆▄▄▃▃▂▂▂▂▂▂▁
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▁▃▄▄▄▅▅▆▆▆▆▇▇▇▇▇█▇▇████████████▇▇▇▇▇▇▇▇▆
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▅▃▄▇▆▆▇▄▂▅▄▆▇▂▅▅▁█▄▅▄▃▃▃▅▃▃▂▂▅▃▃▃▃▆▄▃▄▄█
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean █▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▅▆▅▅▅▅▅▅▄▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▆▆▆▆█▆▅▇██▅▇▃▃▆▃▆▅▇▆▄▄▅▃▂▄▄▂▂▁▂▂▂▂▁▁▂▁▁▁
+wandb:                                                f1_score ▁▂▄▄▄▄▄▅▄▅▄▄▅▄▄▄▄▄▄▄▄▄▄▄▅▄▅▄▅▅▅▅▅▅▆█▅▇▇█
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean █▇▇▆▆▆▅▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▂▂▂▃▂▃▃▃
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▂▂▃▃▃▃▅▅▅▅▅▄▄▅▅▄▄▅▄▅▅▄▄▄▅▄▅▅▆▆▆▇▆▇▇▇█▇█
+wandb:                   neighbor_cosine/projection_ratio_mean █▇▆▆▅▅▅▅▃▃▁▁▁▁▁▁▂▁▂▁▂▁▂▂▃▃▃▂▃▄▄▄▄▄▄▄▄▄▄▄
+wandb:                    neighbor_cosine/projection_ratio_std ▁▁▂▂▂▃▃▃▃▂▃▃▂▃▃▂▂▃▂▂▃▃▂▄▃▅▄▆▆▅▆▇▆▇▇██▇▆█
+wandb:                                     norms/avg_mean_high ▁▁▁▁▂▂▂▃▃▃▄▄▄▄▄▄▅▅▆▆▇▇▇▇▇▇▇▇▇▇█▇▇███████
+wandb:                           norms/avg_mean_high_perturbed ▂▁▂▁▂▁▁▁▂▂▄▅▆▅▅▅▇▇▆▇▆▇▆▆▇▇▇███▇███▇█████
+wandb:                                      norms/avg_mean_low ▇▇▇▇████▇█▇███▇▇▆▅▆▅▄▄▃▃▃▃▃▃▃▂▂▁▂▁▁▁▁▁▁▁
+wandb:                            norms/avg_mean_low_perturbed ██▇▆▆▇▆▆▅▆▆▅▅▆▅▄▅▅▄▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁
+wandb:                                norms/avg_ratio_low_high ██▇▆▅▅▅▅▄▄▄▄▄▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▇▇▆▆▆▆▅▅▅▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                         norms/mean_high ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▅▄▄▄▄▄▅▅▆▆▅▆▆▆▆▆▇▇▇▇▇██▆▇▇
+wandb:                               norms/mean_high_perturbed ▁▂▁▃▃▄▄▃▃▃▇▄▃▄▆▅▄▆▄▅▆▇▇▅▆▄▆▆█▇▅▆█▇▅▇▇▇▇▆
+wandb:                                          norms/mean_low ▇▇▇█▇▇█▇▇▆▇▇▇▇▆▇▆▆▆▅▅▅▄▃▃▄▄▄▃▂▃▃▃▂▃▁▂▂▂▁
+wandb:                                norms/mean_low_perturbed ██▇▆▆▇▇▆▆▄▆▇▇▅▅▅▆▄▅▅▅▄▄▅▆▄▃▃▃▄▃▂▃▃▃▁▁▁▂▁
+wandb:                                    norms/ratio_low_high ▇███▆▅▅▄▄▄▄▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▇█▅▆▅▅▅▅▅▅▅▄▄▄▅▄▄▄▃▄▃▃▃▃▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▂▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▄▄▅▅▅▆▆▆▆▆▇███▇▇▇████▇█▇
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▂▃▁▁▁▁▁▂▂▁▂▂▂▂▂▁▂▂▄▄▃▄▅▃▃▅▅▄▅▇▅▆███▇█▇▆▆
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled █▁▁▁▂▂▂▃▃▃▄▄▄▄▄▅▅▆▆▆▅▆▇▅▆▆▆▅▄▄▄▄▄▂▂▂▂▂▁▁
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▂▁▁▁▂▂▃▄▃▃▅▅▆▃▆█▇▆▆█▆█▃▄▅▇▄▆▆▄▆▄▄▅▃▃▃▄▃▂
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 53278.43359
+wandb:                                                Val Loss 52938.16211
+wandb:                                                  auc_pr 0.14247
+wandb:                                                 auc_roc 0.46352
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -34.22254
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.55445
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.09978
+wandb:              differences/temporal_euclidean_low_vs_high -59.05531
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.66069
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 69.43562
+wandb:                             euclidean/inter_scaled_mean 0.79956
+wandb:                               euclidean/intra_high_mean 63.30446
+wandb:                        euclidean/intra_high_scaled_mean 0.74938
+wandb:                    euclidean/intra_high_std_scaled_mean 0.18142
+wandb:                                euclidean/intra_low_mean 29.08192
+wandb:                         euclidean/intra_low_scaled_mean 0.19494
+wandb:                     euclidean/intra_low_std_scaled_mean 0.08164
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.72892
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.8272
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.17401
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.16496
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.06794
+wandb:                     euclidean_temporal/high_scaled_mean 0.72372
+wandb:                      euclidean_temporal/low_scaled_mean 0.04216
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.86977
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.06696
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.04741
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.00631
+wandb:                                                f1_score 0.08
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.33197
+wandb:                 neighbor_cosine/cosine_similarities_std 0.26109
+wandb:                   neighbor_cosine/projection_ratio_mean 0.35206
+wandb:                    neighbor_cosine/projection_ratio_std 0.3057
+wandb:                                     norms/avg_mean_high 0.76081
+wandb:                           norms/avg_mean_high_perturbed 0.71844
+wandb:                                      norms/avg_mean_low 0.13054
+wandb:                            norms/avg_mean_low_perturbed 0.11069
+wandb:                                norms/avg_ratio_low_high 0.17158
+wandb:                      norms/avg_ratio_low_high_perturbed 0.15407
+wandb:                                         norms/mean_high 0.77833
+wandb:                               norms/mean_high_perturbed 0.71372
+wandb:                                          norms/mean_low 0.12617
+wandb:                                norms/mean_low_perturbed 0.10648
+wandb:                                    norms/ratio_low_high 0.16211
+wandb:                          norms/ratio_low_high_perturbed 0.14919
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.70911
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.09072
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.04842
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.01187
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:20_letter  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/l616rzoa
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_110713-l616rzoa/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_110825-wveg453d
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:21_Lymphography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/wveg453d
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▃▄█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▄▄▅▆█
+wandb:                                                  auc_pr ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                                 auc_roc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                           current_sigma ███▇▇▆▆▆▅▅▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▇▆▆▆▆▆▆▆▇▇▇▇▆▇▇▆▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▆▆██▃▅▁▂▂
+wandb:          differences/euclidean_intra_low_vs_high_scaled ██▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▆▇▇▆▅▃▄▄▄▃▃▂▂▁
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▇█▆▆▆▆▇▆▇▇▆▆▆▇▅▆▆▆▆▆▆▆▄▅▅▄▃▃▃▄▄▁▃▂▂▂▂▁▂▁
+wandb:              differences/temporal_euclidean_low_vs_high ███████████████████████████▇▇▇▆▆▆▅▄▄▄▂▂▁
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▇▆▆▆▆▆▇▇▇▇████▇███████▇▆▆▆▅▅▄▄▄▄▄▄▃▁▁▂▂▁
+wandb:                                                   epoch ▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▄▄▆▅▆▆▆▇▇███
+wandb:                             euclidean/inter_scaled_mean ▁▃▃▂▃▃▃▃▂▂▃▂▅▃▃▂▂▅▂▄▃▅▂▄▆▇▇▆▇▇▇▇▆▇▆▆▅█▇▇
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▄▄▄▅▅▆▆█
+wandb:                        euclidean/intra_high_scaled_mean ▁▁▂▃▃▃▃▃▃▂▃▃▃▃▃▃▃▃▃▃▃▄▃▄▄▅▅▆▆▆▇▆▇▇▇████▇
+wandb:                    euclidean/intra_high_std_scaled_mean ▁▁▁▃▃▃▃▃▃▃▃▃▂▃▄▃▃▃▄▃▄▃▅▅▆▄▄▇▆▆▇▇▇▇▇████▇
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▄▄▄▆▆▆▆▆▇█▇
+wandb:                         euclidean/intra_low_scaled_mean ▄▄▆▆▅▅▆▆▆▆▅▅▅▄▄▆▆▆▅██▇████▇█▆▆▅▅▄▅▃▄▃▃▅▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▅▆▆▅▅▇▆▇██▅▅▅▅▅▅▅▆▄▃▅▅▆▄▆▄▄▆▇█▆▅▇▇▅▄▄▄▁▃
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▃▄▅▃▄▅▄▁▅▄▃▂▄▂▁▂▆▅█▃▆▃▄▆▇▆▆▆▆▆▇▄▅▅▅▄▆▅▄▁
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▁▃▅▄▅▅▄▄▅▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇█████████▇▇▇▇▇▇
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▁▁▇▇▆▇█▇▇▆█▆█▇█▆▇▇▇▆▅▅▅▅▆▅▅▅▅▅▅▅▅▅▆▆▆▇▇▇
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean █▇▇▆███▇▇█▇▆▇▇▆▇▆▆▇▆▇▆▅▅▆▆▆▅▆▅▅▄▃▄▄▃▂▂▃▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▅▅▆▅█▄▄▅▅▄▄▆█▃▅▂▃▄▄▂▂▂▂▂▂▂▃▅▃▄▂▄▃▃▂▁▂▃▄▃
+wandb:                     euclidean_temporal/high_scaled_mean ▁▁▁▁▁▁▂▁▂▂▂▃▂▂▃▂▂▂▃▄▃▅▄▆▄▆▇███▆▇▇▆▇█▇▇▇▆
+wandb:                      euclidean_temporal/low_scaled_mean ▃▁▁▁▁▁▁▁▂▂▃▃▄▄▄▄▅▅▆▅▇▇▆▅▇▆████▅▇▇▅▆▅▃▄▄▄
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▁▂▃▃▄▃▃▃▃▃▃▃▃▄▄▄▅▅▅▅▆▇▇▇▇▇▇▇▇██▇███▇██▇▅
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▅▅▅▅▃▃▄▅▃▄▄▂▃▃▅▂▃▃▂█▄▁█▄▇▃▅▄▅▅▃▃▂▂▅▃▃▅▆▇
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▄▇▇██▇██▇█▇▇▇█▇▇▇▆▇█▆▆▆▆▆▆▅▅▅▅▅▅▅▅▅▃▃▃▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▃▅▅▇█▄▃▃▄▅▄▄▃▅▄▃▇▄▆▃▄▅▇▄▃▆▄▄▂▁▂▃▂▅▅▃▁▁▂▂
+wandb:                                                f1_score ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ▇▇▇▆▆▅▄▄▄▃▂▂▂▁▁▂▂▂▂▃▃▂▄▃▄▅▅▆▆▆▆▆▅▇▇▇▇▆█▆
+wandb:                 neighbor_cosine/cosine_similarities_std ▂▁▁▂▂▄▄▅▅▆▇▇▇███▇▆▆▆▇▆▅▅▄▄▄▄▅▂▃▄▁▂▂▃▃▂▂▃
+wandb:                   neighbor_cosine/projection_ratio_mean ▅▄▄▄▃▂▂▂▂▂▂▁▁▁▂▂▂▃▂▃▃▃▄▃▄▄▅▅▅▄▆▅▅▇▅▇▆▆▆█
+wandb:                    neighbor_cosine/projection_ratio_std ▃▄▃▄▃▄▄▅▆▆▇▇█▇█▇▆▇▆▅▆▅▅▆▄▅▄▄▃▄▅▃▂▁▁▃▂▄▁▂
+wandb:                                     norms/avg_mean_high ▁▁▂▃▃▃▃▃▃▃▂▂▂▃▃▂▂▃▃▃▃▃▃▃▃▃▄▄▃▄▄▆▆▆▆▇▇▇▇█
+wandb:                           norms/avg_mean_high_perturbed ▂▁▁▂▂▂▁▂▂▂▁▁▂▂▂▃▃▃▃▃▅▄▄▇▆▇▇████▇▇▇▇██▇▇█
+wandb:                                      norms/avg_mean_low ▂▃▄▄▃▄▄▂▂▄▄▃▃▃▄▂▅▅▅▆▇▅▆▆▆▇▆▆█▇▃▄▅▄▃▂▃▃▄▁
+wandb:                            norms/avg_mean_low_perturbed ▇█▇▇▇▇▇▇▇▇▇▆▆▆▆▇▆▆▆▆▆▆▆▆▅▅▅▆▅▅▅▅▄▅▃▃▃▃▂▁
+wandb:                                norms/avg_ratio_low_high █▆▄▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:                      norms/avg_ratio_low_high_perturbed █▇▆▆▆▆▆▆▅▅▆▅▆▅▅▅▄▄▄▅▄▄▄▄▄▄▄▃▃▃▃▃▃▂▃▂▂▂▁▁
+wandb:                                         norms/mean_high ▁▁▃▃▃▃▃▂▂▂▃▂▃▃▃▂▂▃▂▃▂▄▂▃▂▃▅▃▃▅▄▄▅▇█▇▇▇██
+wandb:                               norms/mean_high_perturbed ▃▂▁▃▂▄▂▃▂▅▃▄▅▄▃▅▇▆▆▆▄▄▆▆▇▇▇▆▇▇█▇▇▆▇▆█▇▇█
+wandb:                                          norms/mean_low ▃▂▃▂▂▂▂▃▄▄▃▃▄▂▃▂▂▄▃▄▆▂▆█▃▃▇▂▄▅▃▇▆▆▄▄▂▃▁▃
+wandb:                                norms/mean_low_perturbed ▄▇█▄▇▅▆▅▇▄▆▅▃▆▄▃▆▅▆▄▇█▆▅▄▆▅▆▆▃▅▅▆▄▅▂▃▃▃▁
+wandb:                                    norms/ratio_low_high █▇▂▃▂▂▂▂▃▃▄▃▂▂▃▃▂▃▃▂▂▂▂▂▂▁▂▃▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:                          norms/ratio_low_high_perturbed █▅▄▅▄▄▄▄▃▅▄▃▅▄▄▃▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▂▃▃▃▄▄▄▄▄▄▄▄▅▆███▇▇██▇▇▇
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std  ▁▁▁▂▁▁▂▂▂▂▂▁▂▃▂▃▃▂▃▄▃██▇▅▆▇▅▇▅▅▅▅▅█▇▅▇▅
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▂▁▁▁▁▂▂▃▂▃▄▄▄▄▅▅▆▆▆▆▆▆▆▇▇██▇▇▇▇▇▇▅▅▆▅▅▄▄
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std ▂▃▁▁▁▁▁▂▁▃▃▂▃▂▅▆▄▆▅▄█▆▆█▅▄▄▄▄▄▅▅▆▄▅▄▆▃▃▂
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 27767.92318
+wandb:                                                Val Loss 26596.80273
+wandb:                                                  auc_pr 1
+wandb:                                                 auc_roc 1
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high -25.71666
+wandb:          differences/euclidean_intra_low_vs_high_scaled -0.40094
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std -0.11483
+wandb:              differences/temporal_euclidean_low_vs_high -28.67689
+wandb:       differences/temporal_euclidean_low_vs_high_scaled -0.38075
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 73.70248
+wandb:                             euclidean/inter_scaled_mean 0.83199
+wandb:                               euclidean/intra_high_mean 67.4237
+wandb:                        euclidean/intra_high_scaled_mean 0.7441
+wandb:                    euclidean/intra_high_std_scaled_mean 0.33516
+wandb:                                euclidean/intra_low_mean 41.70704
+wandb:                         euclidean/intra_low_scaled_mean 0.34316
+wandb:                     euclidean/intra_low_std_scaled_mean 0.22033
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.83745
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.8456
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.22292
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.30807
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.19238
+wandb:                     euclidean_temporal/high_scaled_mean 0.52859
+wandb:                      euclidean_temporal/low_scaled_mean 0.18589
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.7558
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.0525
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.18908
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.03042
+wandb:                                                f1_score 1
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.84975
+wandb:                 neighbor_cosine/cosine_similarities_std 0.24766
+wandb:                   neighbor_cosine/projection_ratio_mean 0.88056
+wandb:                    neighbor_cosine/projection_ratio_std 0.26865
+wandb:                                     norms/avg_mean_high 0.77007
+wandb:                           norms/avg_mean_high_perturbed 0.69132
+wandb:                                      norms/avg_mean_low 0.23316
+wandb:                            norms/avg_mean_low_perturbed 0.20556
+wandb:                                norms/avg_ratio_low_high 0.30278
+wandb:                      norms/avg_ratio_low_high_perturbed 0.29734
+wandb:                                         norms/mean_high 0.75858
+wandb:                               norms/mean_high_perturbed 0.77817
+wandb:                                          norms/mean_low 0.29243
+wandb:                                norms/mean_low_perturbed 0.26483
+wandb:                                    norms/ratio_low_high 0.38549
+wandb:                          norms/ratio_low_high_perturbed 0.34033
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.55798
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.08613
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.17722
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.02434
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:21_Lymphography  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/wveg453d
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_110825-wveg453d/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_110852-hxamp7wk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:22_magic.gamma 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/hxamp7wk
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                              Train Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▅▆▇█
+wandb:                                                Val Loss ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▄▄▅▅█
+wandb:                                                  auc_pr ▄▄▅▅▅▄▅▆▆▆▇▆▇▇▇█▇██▇██▇▇▇▇▆▆▅▆▅▅▃▅▅▁▂▁▂▁
+wandb:                                                 auc_roc ▄▅▅▅▅▅▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███▇█▆▅▅▄▅▅▄▃▂▂▂▂▂▁
+wandb:                                           current_sigma █▇▄▄▄▄▄▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                 differences/euclidean_intra_low_vs_high ▆▆▆▆▆▇▇▇▇██████▇█▇▇▇█▇▆▆▆▄▅▄▄▄▄▂▁▃▂▅▅▆▃█
+wandb:          differences/euclidean_intra_low_vs_high_scaled ▅▆█████▇▇▆▆▆▆▆▆▆▆▆▄▄▃▃▃▃▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std ▆▇▇▇▇▇██████▇▆▆▆▆▅▅▄▄▃▃▃▃▂▁▁▁▁▂▁▁▂▂▂▃▃▃▃
+wandb:              differences/temporal_euclidean_low_vs_high ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▃▃▄▄▄▄▅▅▅▅▆▇▆▆▆██
+wandb:       differences/temporal_euclidean_low_vs_high_scaled ▁▃▄▄▆▆▆▇▇▇██████▇▇▇██▄▄▅▄▇▆▆▆▅▅▆▅▄▆▇█▆▇▅
+wandb:                                                   epoch ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇█████
+wandb:                                    euclidean/inter_mean ▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▆▆▆▆▇▇▇▇▇█
+wandb:                             euclidean/inter_scaled_mean ▃▄▅▆▆▆▇▇▆▆▇▇████▇▄▇▆█▇▆▆▄▃▆▆▅▇▁▆▅▄▄▄▁▄▄▃
+wandb:                               euclidean/intra_high_mean ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▄▄▅▅▅▅▅▅▆▆▆▆▇▆▇████
+wandb:                        euclidean/intra_high_scaled_mean ▁▂▂▂▃▄▄▄▅▆▆▆▆▇▇█▇▇▇▇█▇▇▆▆▇▇▇▆▆▅▅▅▅▅▅▅▅▄▄
+wandb:                    euclidean/intra_high_std_scaled_mean ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▅▅▅▆▆▆▆▇▆▆▇▇▇▇█▇██▆▇▇▇▆
+wandb:                                euclidean/intra_low_mean ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▆▆▆▆▇▇▇█▇▇█
+wandb:                         euclidean/intra_low_scaled_mean ▂▃▃▅▅▇▇▇▇▇▇██▇▇▇██▇▇▆▆▆▆▅▄▄▃▃▂▃▂▃▂▃▁▁▂▁▁
+wandb:                     euclidean/intra_low_std_scaled_mean ▄▄▄▄▇██▆▅▅▆▇▆▇█▇▇▆▆▆▃▇▇▂▃▁▅▅▅▆▆▃▃▅▅▄▅▅█▆
+wandb:              euclidean_pert/inter_perturbed_scaled_mean ▅▆▇█▇▇▆██▇█▇█▄█▇▅▇▅▅▆▆▄▆▅▄▅▆▄▅▅▃▄▃▃▃▁▁▂▁
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean ▆▆██▇▇▇▇▇▇▇▇▇▇▆▆▇▆▆▆▆▆▅▅▆▄▄▄▄▄▄▄▃▃▃▂▂▂▂▁
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean ▁▂▄▆▆▅▇▇▇▆▆▆▅▆▆█▇▇▆▆▆█▇▇█▆▆███▆▇▇▆▄▇▁▄▄▂
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean ▄▇██▇███▇▇▇█▇▇▆▆▆▆▆▆▅▅▅▅▅▅▅▄▄▄▃▃▃▃▃▂▂▂▂▁
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean ▁▄▄▆▇▆▆▆▆▅▅▆▇▅▆▆▆▆▇▆▆▆▇▇▆██▆▇██▇▆▇█▇▇▇▅▇
+wandb:                     euclidean_temporal/high_scaled_mean ▃▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▃▃▅▃▄▂█▆▇▃▃▄▄▆▃▄▃▃▃
+wandb:                      euclidean_temporal/low_scaled_mean ▁▁▁▂▂▂▃▃▃▃▃▅▃▅▅▅▆▇▅▇▆█▅█▄▅█▃▄█▆▇▄▇▄▆▄▅▇▄
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean ▅▅██▇▇▇▇▇█▇▇▇▇▇▆▇▇▇▇▆▆▆▆▆▅▅▅▄▄▄▃▃▂▂▂▂▂▁▁
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std ▆▄▆▃▃▅▅▃▃▄▆▃▃▄▅▂▄▅▅▅▅▃▃▅▃▃▄▃▃▃██▆▃▁▃▅▄▃▃
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean ▇▇██████▇▇█▇▇▇▇▆▇▆▆▆▆▆▅▅▄▄▅▄▃▄▄▃▃▃▂▂▂▁▁▁
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std ▄▅▂▃█▃▆█▅▅▄▅▅▅▅▇▆▅▅▄▆▃▅▅▃▂▃▂▄▃▃▃▂▂▄▃▃▃▂▁
+wandb:                                                f1_score ▄▅▅▅▆▆▆▆▇▇▇▇▇▇▇█▇██▇▇▇▇▆▇▆▆▅▅▅▃▄▃▄▄▃▂▂▁▁
+wandb:                                           learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                neighbor_cosine/cosine_similarities_mean ███▇▇▇▇▆▆▆▄▄▄▃▃▃▃▂▂▂▁▁▁▁▂▂▁▁▁▁▁▂▂▂▂▁▁▁▁▂
+wandb:                 neighbor_cosine/cosine_similarities_std ▁▁▁▁▁▂▃▃▃▃▄▃▄▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇█
+wandb:                   neighbor_cosine/projection_ratio_mean ███▇▇▆▆▅▅▅▅▄▄▄▄▃▃▂▂▂▂▂▁▂▁▁▁▁▂▁▁▁▁▂▂▁▂▁▁▂
+wandb:                    neighbor_cosine/projection_ratio_std ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▆▇▇██▇▇▇
+wandb:                                     norms/avg_mean_high ▁▁▁▃▄▄▅▆▆▆▆▆▇▇▆▇▇▆▆▆▆▆███▆▇▇█▆▆▆▅▆▇▅▅▄▄▄
+wandb:                           norms/avg_mean_high_perturbed ▆▇▇█████████▇█▇█▇▇▇▇█▇▇▆▆▆▆▆▅▅▄▄▄▄▄▃▂▁▁▁
+wandb:                                      norms/avg_mean_low ▁▂▅▆▆▇▇█▇▇▇▇██▇████▆▆▅▆▆▆▃▃▃▄▄▁▂▂▂▁▁▂▁▁▁
+wandb:                            norms/avg_mean_low_perturbed ▅███████▇▇▇▇▇▆▅▅▅▅▄▅▄▅▅▅▄▃▄▃▃▃▂▂▂▂▂▂▁▁▂▁
+wandb:                                norms/avg_ratio_low_high █████▇▄▄▄▄▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:                      norms/avg_ratio_low_high_perturbed ▆▆▅▅▄▄▄▄▄▄▃▃▃▃▄▃▂▂▂▂▂▂▂▁▂▁▂▂▂▂▃▃▄▅▅▆▆█▇█
+wandb:                                         norms/mean_high ▁▂▂▃▃▄▄▅▅▄▆▆▆▆▆▅▆▇██▅▅▇▇█▃▅▄▇▅█▄▅▆▃▃▄▄▅▃
+wandb:                               norms/mean_high_perturbed ▆▆▇▇▆▆▇██▇█▇▇▇▆▆▇▆▇▅▆▄▄▄▆▄▅▅▄▂▄▃▄▃▃▂▃▂▁▁
+wandb:                                          norms/mean_low ▅▅▅▆▇▇▇▇▇██▇▇█▇▇▇▇▅▇▆▇▆▇▅▅▆▅▅▄▃▂▄▄▅▂▃▃▃▁
+wandb:                                norms/mean_low_perturbed ▅▆▇▆▇█▆▇▆▆▇█▇▅▇▇▆▆▇▅▄▅▅▅▅▅▆▄▄▅▅▄▄▃▃▂▂▃▂▁
+wandb:                                    norms/ratio_low_high ▇▆▇▇█▅▄▄▄▄▃▃▃▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂
+wandb:                          norms/ratio_low_high_perturbed ▅▅▄▅▄▄▄▃▄▄▄▃▃▃▄▃▃▃▃▃▂▂▃▃▂▁▃▃▃▄▅▄▆▇▅▅▅▇▄█
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled ▂▁▁▁▁▁▁▂▁▂▂▂▃▃▃▃▅▅▅▆▅▆▇▆▇▇▇█▆▅▆▆▇▆▅▆▆▆▅▅
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std ▇▇▅▁▂▁▂▁▁▁▁▁▁▂▂▂▂▂▃▂▂▂▃▄▆▇▇▄█▃▅▅▆▆▅▄▃▅▄▄
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled ▄▃▁▂▂▂▂▃▃▃▃▃▅▅▅▅▆▆▆▅▆▆▇▆▆▆█▇▆▆▇▇▇▇▇▇▇▅▆▅
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std █▁▂▂▁▁▁▁▂▁▂▁▁▃▂▁▂▂▂▂▂▃▃▃▄▂▄▃▃▂▃▃▃▃▃▄▄▃▂▃
+wandb: 
+wandb: Run summary:
+wandb:                                              Train Loss 16802.37395
+wandb:                                                Val Loss 16890.26299
+wandb:                                                  auc_pr 0.77881
+wandb:                                                 auc_roc 0.72688
+wandb:                                           current_sigma 0.01711
+wandb:                 differences/euclidean_intra_low_vs_high 4.94607
+wandb:          differences/euclidean_intra_low_vs_high_scaled 0.05495
+wandb:      differences/euclidean_intra_low_vs_high_scaled_std 0.04807
+wandb:              differences/temporal_euclidean_low_vs_high 6.40852
+wandb:       differences/temporal_euclidean_low_vs_high_scaled 0.09424
+wandb:                                                   epoch 700
+wandb:                                    euclidean/inter_mean 22.79819
+wandb:                             euclidean/inter_scaled_mean 0.32708
+wandb:                               euclidean/intra_high_mean 19.45635
+wandb:                        euclidean/intra_high_scaled_mean 0.27991
+wandb:                    euclidean/intra_high_std_scaled_mean 0.14915
+wandb:                                euclidean/intra_low_mean 24.40242
+wandb:                         euclidean/intra_low_scaled_mean 0.33486
+wandb:                     euclidean/intra_low_std_scaled_mean 0.19722
+wandb:              euclidean_pert/inter_perturbed_scaled_mean 0.3039
+wandb:         euclidean_pert/intra_high_perturbed_scaled_mean 0.20318
+wandb:     euclidean_pert/intra_high_std_perturbed_scaled_mean 0.1367
+wandb:          euclidean_pert/intra_low_perturbed_scaled_mean 0.27262
+wandb:      euclidean_pert/intra_low_std_perturbed_scaled_mean 0.19748
+wandb:                     euclidean_temporal/high_scaled_mean 0.06904
+wandb:                      euclidean_temporal/low_scaled_mean 0.21928
+wandb:      euclidean_temporal_pert/high_perturbed_scaled_mean 0.20351
+wandb:       euclidean_temporal_pert/high_perturbed_scaled_std 0.02103
+wandb:       euclidean_temporal_pert/low_perturbed_scaled_mean 0.18206
+wandb:        euclidean_temporal_pert/low_perturbed_scaled_std 0.02201
+wandb:                                                f1_score 0.6718
+wandb:                                           learning_rate 0.0005
+wandb:                neighbor_cosine/cosine_similarities_mean 0.2861
+wandb:                 neighbor_cosine/cosine_similarities_std 0.51255
+wandb:                   neighbor_cosine/projection_ratio_mean 0.32201
+wandb:                    neighbor_cosine/projection_ratio_std 0.73398
+wandb:                                     norms/avg_mean_high 0.1987
+wandb:                           norms/avg_mean_high_perturbed 0.13987
+wandb:                                      norms/avg_mean_low 0.23265
+wandb:                            norms/avg_mean_low_perturbed 0.18333
+wandb:                                norms/avg_ratio_low_high 1.17085
+wandb:                      norms/avg_ratio_low_high_perturbed 1.31072
+wandb:                                         norms/mean_high 0.19749
+wandb:                               norms/mean_high_perturbed 0.17235
+wandb:                                          norms/mean_low 0.24956
+wandb:                                norms/mean_low_perturbed 0.22938
+wandb:                                    norms/ratio_low_high 1.26367
+wandb:                          norms/ratio_low_high_perturbed 1.33088
+wandb:     temporal_scaled/euclidean_temporal_list_high_scaled 0.08704
+wandb: temporal_scaled/euclidean_temporal_list_high_scaled_std 0.01739
+wandb:      temporal_scaled/euclidean_temporal_list_low_scaled 0.18128
+wandb:  temporal_scaled/euclidean_temporal_list_low_scaled_std 0.02036
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:22_magic.gamma  at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/hxamp7wk
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250828_110852-hxamp7wk/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/SM/run_script/wandb/run-20250828_111138-ljixqtwp
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:23_mammography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/decreasing%20neighbor%20cosine%20new%20loss/runs/ljixqtwp
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/fromnumeric.py:3904: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:227: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:184: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2025-08-28T11:11:50.908] error: *** STEP 7572332.0 ON cn-l012 CANCELLED AT 2025-08-28T11:11:50 DUE to SIGNAL Terminated ***
+[2025-08-28T11:11:50.909] error: *** JOB 7572332 ON cn-l012 CANCELLED AT 2025-08-28T11:11:50 DUE to SIGNAL Terminated ***

@@ -1,0 +1,1770 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-04 10:34:04.021433: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-08-04 10:34:04.565515: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1754318044.775608 2120052 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1754318044.839189 2120052 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1754318045.255912 2120052 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754318045.255946 2120052 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754318045.255949 2120052 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754318045.255952 2120052 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-04 10:34:05.327573: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/DTE/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_103414-vjtaepm1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:10_cover 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/vjtaepm1
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▁▁▁▁▁▁▁▁▁▁▇███▇▇▇▇▆▅▅▅▅▃▃▃▂▂▃▃▃▂▂▃▂▂▂▁
+wandb:                                             auc_roc ▄▃▃▁▂▁▃▂▄▇████████████████▇▇█▇▇▇▇▇▇█▆▆▄▅
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▆▆▆▆█
+wandb:              direction_change/max_cosine_similarity ██████████████████████████████▇▆█▇▄▆▅▇▁▇
+wandb:      direction_change/mean_angle_difference_degrees █▇▆▅▅▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▂▂▄▆▆██
+wandb: direction_change/mean_angular_velocity_rad_per_step █▇▇▄▅▃▃▃▂▂▂▂▂▁▁▁▁▂▁▁▁▂▂▂▂▂▂▁▁▁▂▂▃▄▄▇▆▇▇█
+wandb:             direction_change/mean_cosine_similarity ▃▁▁▃▅▆▇▇▇▇████████████████████████▇▇▇▂▁▂
+wandb:            direction_change/mean_euclidean_distance ▂▃▃▄▅███▆▅▅▅▅▅▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▃▃▄▅▆▇██▆▆▅▄▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/min_cosine_similarity ▁▁▁▁▁▁▁▁▂▁▃▃▅▅▇▇▇▆▆▇▇▇▇▇▇██▇▇▇▆▇▇▇▇▅▇▄▅▃
+wandb:           direction_change/second_derivative_cosine ▇██▇▁▅▅▅▅▆▅▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▆▆▆▆▇▆▅▆▅▇
+wandb:        direction_change/second_derivative_euclidean ▃▅▂▂█▁▁▁▂▃▂▂▂▃▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ▆▆▇▇█▆▄▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▁
+wandb:  direction_change/std_angular_velocity_rad_per_step █▅▄▄▄▃▂▃▂▂▂▂▁▂▁▁▁▁▁▂▂▁▁▁▁▁▁▂▁▂▃▂▁▂▂▂▁▂▂▂
+wandb:              direction_change/std_cosine_similarity ▇▇█▆▆▃▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▃▂
+wandb:             direction_change/std_euclidean_distance ▅▇▇▇█▇▇▇▅▄▄▄▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▆▄█▃▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change █▂▅▂▁▂▁▁▂▁▁▁▃▂▁▂▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▃▁▂▁█▂▁▁▂
+wandb:                       dispersion/angular_dispersion ▅█▆▆▄▄▄▄▄▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▁▁
+wandb:                        dispersion/dispersion_single ▆█▅▃▄▄▄▃▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▃▂▂▂▂▁▃▂▁▂▁▂▂▂
+wandb:                           dispersion/mean from mean ▄▆█▆▅▄▇▅███▇▇█▇▇▆▇▇▇▆▇▆▆▆▆▆▆▆▆▆▆▆▅▆▅▄▁▄▂
+wandb:                   dispersion/std_angular_dispersion ▄▃██▅▃▅▆▆▄▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▂▂▂▂▄▄▄▃
+wandb:                                               epoch ▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇████
+wandb:                                            f1_score ▁▁▂▁▁▁▁▁▁▁▇█████████▇▇▇▇▆▃▄▄▃▃▃▄▄▄▁▂▃▂▂▂
+wandb:                                       learning_rate ████████████████████████████████▃▃▃▃▃▃▃▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 6.70627
+wandb:                                            Val Loss 1291.94692
+wandb:                                              auc_pr 0.03584
+wandb:                                             auc_roc 0.66915
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.72953
+wandb:      direction_change/mean_angle_difference_degrees 61.1912
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.06799
+wandb:             direction_change/mean_cosine_similarity 0.46232
+wandb:            direction_change/mean_euclidean_distance 0.32947
+wandb:               direction_change/mean_norm_difference 0.07549
+wandb:             direction_change/mean_percentage_change 547.47424
+wandb:              direction_change/min_cosine_similarity 0.29234
+wandb:           direction_change/second_derivative_cosine 0.00242
+wandb:        direction_change/second_derivative_euclidean 0.00017
+wandb:       direction_change/std_angle_difference_degrees 7.53622
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.06512
+wandb:              direction_change/std_cosine_similarity 0.11416
+wandb:             direction_change/std_euclidean_distance 0.00912
+wandb:                direction_change/std_norm_difference 0.03508
+wandb:              direction_change/std_percentage_change 1524.26973
+wandb:                       dispersion/angular_dispersion 7.85682
+wandb:                        dispersion/dispersion_single 9.25257
+wandb:                           dispersion/mean from mean 33.83567
+wandb:                   dispersion/std_angular_dispersion 1.85742
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.08621
+wandb:                                       learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:10_cover  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/vjtaepm1
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_103414-vjtaepm1/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105245-ki1w55p3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:11_donors 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/ki1w55p3
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▄▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▅▅▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▃▂▄▂▃▃▃▃▃▃▃▃▅▄▅▆▄▄▂▂▅▆▂▂██▇▇▆▆▂▃▃▃▂▂▂▃▃
+wandb:                                             auc_roc ▁▅▅▅▆▆▅▅▅▆▅▅▆▇▇▇▇██▇▇▅██▅██████▇█▇▇▆▅▇▅▆
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▆▆▇█
+wandb:              direction_change/max_cosine_similarity ██████████████▇▅▆▅▅▆▇▅▆▆▆▄▆█▇▇▇▇▇█▄▇▇▆▅▁
+wandb:      direction_change/mean_angle_difference_degrees ██▆▅▄▄▃▃▂▂▂▃▃▅▅▅▅▅▅▅▄▅▄▄▄▃▃▂▂▂▁▁▁▂▁▂▄▆▄▆
+wandb: direction_change/mean_angular_velocity_rad_per_step █▇▅▅▃▂▂▃▃▃▅▄▅▅▅▅▄▄▄▄▄▄▄▅▃▂▂▁▁▁▁▁▁▂▅▅▆▅▅▅
+wandb:             direction_change/mean_cosine_similarity ▁▂▂▂▄▆▇▆▆▇▇▇▇▆▆▆▆▆▆▆▇▇▆▆▆▆▇▇▇▇█████▆▆▇▆▆
+wandb:            direction_change/mean_euclidean_distance ▂▄▄█▇▆▆▆▅▄▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▃▃█▇▄▄▄▄▄▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▇█▅▂▁▁▁▂▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▂▁▁
+wandb:              direction_change/min_cosine_similarity ▁▁▁▁▁▁▁▁▁▁▂▄▁▅▁▅▆▂▃▄▃▄▃▆▅▇▆▆▇█▄▅▆▅▄▅▃▃▄█
+wandb:           direction_change/second_derivative_cosine ▄▃▂▂▃▃▃▄▃▃▄▃▃▄▄▃▃▃▃▃▃▃▃▃▃▃▄▃▃▂▄▃▃▄█▁▄▃▃▃
+wandb:        direction_change/second_derivative_euclidean ▇▆▇▇█▁▂▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees █████▄▄▄▄▄▄▄▄▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▁▁▂▃▃▃▂▂▂▂▁▁
+wandb:  direction_change/std_angular_velocity_rad_per_step ▇▇█▇▅▃▄▃▄▃▂▃▃▃▃▂▂▂▃▃▂▂▂▂▂▁▂▁▂▁▁▁▂▁▁▃▂▂▂▁
+wandb:              direction_change/std_cosine_similarity ███▆▅▅▄▄▄▃▂▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▄▅▄▃▂▄▂▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▃▅██▇▅▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▂▄▅▅▄▆▇█▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▃▂▂▁▁▁▁▆▁▁▁▄▃▁▁▁▂▁▁█▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▅▄▄▆▇▇▇▇█████▅▅▄▄▃▃▄▄▄▄▃▃▂▂▁▁▁▂▂▂▂▂▂▂▂▂▁
+wandb:                        dispersion/dispersion_single ▆▇█▇█▇▇▅▅▅▅▄▃▄▃▄▅▄▃▄▃▄▄▄▄▄▄▃▃▁▁▂▂▂▁▁▁▂▁▂
+wandb:                           dispersion/mean from mean █▅▃▃▃▄▃▅▁▃▂▂▃▁▃▃▄▃▅▆▅▅▄▅▅▄▅▇█▆▇▇▆▆▅█▆▅▃▅
+wandb:                   dispersion/std_angular_dispersion █▅▆▆▆▆▄▂▂▃▃▃▆▄▄▃▃▃▂▂▂▂▃▃▃▂▂▂▃▂▁▁▁▂▂▂▃▃▃▃
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▇▇▇▇▇▇▇███
+wandb:                                            f1_score ▂▄▄▄▄▄▄▄▄▄▄▅▅█▅▅▄▄▄▄▅▆▅▄▆▁█▇▁█▇▇▇▄▄▃▃▃▃▃
+wandb:                                       learning_rate ███████████████████████▄▄▄▄▄▄▄▄▄▄▄▄▄▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 9.14216
+wandb:                                            Val Loss 142.88915
+wandb:                                              auc_pr 0.26609
+wandb:                                             auc_roc 0.83379
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.98224
+wandb:      direction_change/mean_angle_difference_degrees 28.3823
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.49536
+wandb:             direction_change/mean_cosine_similarity 0.8664
+wandb:            direction_change/mean_euclidean_distance 0.23783
+wandb:               direction_change/mean_norm_difference 0.06293
+wandb:             direction_change/mean_percentage_change 359.44308
+wandb:              direction_change/min_cosine_similarity 0.78321
+wandb:           direction_change/second_derivative_cosine -0.00629
+wandb:        direction_change/second_derivative_euclidean -0.02818
+wandb:       direction_change/std_angle_difference_degrees 7.00483
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.09317
+wandb:              direction_change/std_cosine_similarity 0.06772
+wandb:             direction_change/std_euclidean_distance 0.02067
+wandb:                direction_change/std_norm_difference 0.02743
+wandb:              direction_change/std_percentage_change 1054.3143
+wandb:                       dispersion/angular_dispersion 13.53868
+wandb:                        dispersion/dispersion_single 16.98629
+wandb:                           dispersion/mean from mean 60.98315
+wandb:                   dispersion/std_angular_dispersion 2.66107
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.26513
+wandb:                                       learning_rate 1e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:11_donors  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/ki1w55p3
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105245-ki1w55p3/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_111032-k7w1f8ec
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:12_fault 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/k7w1f8ec
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▆▅▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▅▄▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▆▇▇▇▅▃▄▄▃▄▄▃▅▅▄▄▄▄▄▄▅▅▆▇████▇▆▆▅▅▅▄▅▄▃▃
+wandb:                                             auc_roc ▁▃█▇▄▄▃▄▂▅▄▆▅▄▄▅▄▄▅▅▆▇▇█▇██▇▇▇▆▆▆▆▅▅▅▅▅▅
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▆▆▇▇▇▇█
+wandb:              direction_change/max_cosine_similarity █▇▆▃▂▆▁▆▇▇█████████▇▇▇▇▇▇▇▇▆▇▇▇█▇▇█▇▇▇▅▆
+wandb:      direction_change/mean_angle_difference_degrees ▂▂▄▄██▅▅▄▄▄▄▄▃▄▄▄▃▃▃▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▂▂▂▂▃
+wandb: direction_change/mean_angular_velocity_rad_per_step ▁▁▆█████▇▇▅▅▅▅▃▄▄▄▃▄▃▃▃▃▃▃▃▃▂▂▂▁▁▁▁▁▁▂▂▃
+wandb:             direction_change/mean_cosine_similarity █▄▃▁▂▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇████████████████▇▇
+wandb:            direction_change/mean_euclidean_distance ▂▂▄█▄▃▃▃▃▂▁▁▂▁▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▃▄▅█▇▆▃▃▂▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▂▃▄▄▅▄▃▃▃▃▃▃▂▂██▂▆▁▂▂▂▁▁▁▁▁▁▁▃▁▁▃▁▂▁▂
+wandb:              direction_change/min_cosine_similarity ███▇▆▁▄▃▃▄▄▄▅▅▅▅▆▅▅▇▆▇█▇█▇▇▇███▇▇▇▇▇▇█▇▇
+wandb:           direction_change/second_derivative_cosine ▂▃▃▃▃█▃▂▁▃▂▃▃▂▃▃▂▃▃▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▂▃
+wandb:        direction_change/second_derivative_euclidean ▃▃▃▄█▆▁▁▂▁▁▂▅▅▅▃▂▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▂▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ▁▂▂▄▆██▇▇▇▇▇▆▇▅▅▅▅▅▅▄▄▃▂▂▁▁▁▁▂▂▂▂▃▂▂▂▂▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▂▄▇█▆▆▅▅▅▆▆▆▄▄▅▅▄▂▂▃▂▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃
+wandb:              direction_change/std_cosine_similarity ▁▁▁▃▇██▇▇▇▆▆▅▅▄▄▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▁▁▁▁█▆▇▆▅▆▄▃▄▅▄▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▁▁▃▆██▄▇▅▂▄▃▃▃▃▃▃▂▂▂▃▂▂▃▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▃▁▃▂▂▆▂▃▅▂▂▂▁▂▂█▂▁▂▃▁▁▂▂▁▂▁▁▁▃▁▁▃▁▁▁▂▁▃▁
+wandb:                       dispersion/angular_dispersion ▁▁▃▅▄▄▄▄▄▇▇████▆▅▄▃▂▃▂▂▁▁▁▂▂▂▁▃▄▄▄▄▃▃▂▄▄
+wandb:                        dispersion/dispersion_single ▁▅▆▅▄▄▅▆▇▆▇██▅▅▅▃▃▃▃▃▃▂▃▃▂▃▄▄▄▃▄▄▄▄▄▅▄▄▄
+wandb:                           dispersion/mean from mean ▄▆▄█▆▅▄▃▄▄▂▂▁▂▃▂▂▃▃▄▁▅▅▅▆▆▇▇▇▇▆▆▅▅▆▅▅▄▃▃
+wandb:                   dispersion/std_angular_dispersion ▂▁▂▁▃█▃▂▂▃▄▄▄▃▄▃▂▂▂▃▂▂▂▂▃▂▂▂▁▂▃▂▂▂▂▁▂▂▂▂
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                            f1_score ▁▂▁█▆▅▆▅▄▁▅▅▃▆▄▄▄▄▄▆▅▅▅▆▅██▇▆▆▄▅▆▆▅▅▃▃▃▅
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 5.3873
+wandb:                                            Val Loss 1.17656
+wandb:                                              auc_pr 0.55646
+wandb:                                             auc_roc 0.55488
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.95526
+wandb:      direction_change/mean_angle_difference_degrees 30.98429
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.54078
+wandb:             direction_change/mean_cosine_similarity 0.84872
+wandb:            direction_change/mean_euclidean_distance 0.22366
+wandb:               direction_change/mean_norm_difference 0.03099
+wandb:             direction_change/mean_percentage_change 329.52268
+wandb:              direction_change/min_cosine_similarity 0.76317
+wandb:           direction_change/second_derivative_cosine 0.00246
+wandb:        direction_change/second_derivative_euclidean -0.00048
+wandb:       direction_change/std_angle_difference_degrees 5.60447
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.07385
+wandb:              direction_change/std_cosine_similarity 0.05023
+wandb:             direction_change/std_euclidean_distance 0.03602
+wandb:                direction_change/std_norm_difference 0.01451
+wandb:              direction_change/std_percentage_change 558.55873
+wandb:                       dispersion/angular_dispersion 15.2836
+wandb:                        dispersion/dispersion_single 13.63303
+wandb:                           dispersion/mean from mean 49.26658
+wandb:                   dispersion/std_angular_dispersion 1.00561
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.53938
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:12_fault  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/k7w1f8ec
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_111032-k7w1f8ec/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_111137-2tj5a98l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:13_fraud 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/2tj5a98l
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▆▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▄▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ██▅▄▃▃▃▃▃▂▂▃▃▃▃▃▆▅▆▅▅▄▅▄▅▅▆▅▆▅▆▅▅▅▄▄▅▅▅▁
+wandb:                                             auc_roc ██████▇██▇▇▇▆▅▇▇████████████████████▇▆▇▁
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▆▆▆▇▇▇██
+wandb:              direction_change/max_cosine_similarity ████████████████████████████▇▇▇█▇▇▇▅▄▁▆▁
+wandb:      direction_change/mean_angle_difference_degrees ▅▅▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▄▄▄▇███▇
+wandb: direction_change/mean_angular_velocity_rad_per_step ▅▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▃▄▇▇▇▇▇███▇▇
+wandb:             direction_change/mean_cosine_similarity ▅▅▅▆▆▇▇▇▇▇██████████████████▇▇▆▄▄▂▂▂▂▁▁▂
+wandb:            direction_change/mean_euclidean_distance ▂▃▄▇█████▇▆▆▅▄▄▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▅▇███████▅▄▄▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▂▂▃▂▂▁
+wandb:              direction_change/min_cosine_similarity ▁▁▁▂▂▅▅▆▆▆▆▆▅▅▇█▇██▇██████████▄▄▄▃▃▄▁▁▅▃
+wandb:           direction_change/second_derivative_cosine ▂▁▆▆▄▆▅▅▄▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇▆▇▇▇█▆▆
+wandb:        direction_change/second_derivative_euclidean ██▆▁▁▄▄▅▅▃▃▂▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees █▆▆▆▅▄▄▃▃▂▂▂▂▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▂▂▂▁
+wandb:  direction_change/std_angular_velocity_rad_per_step █▆▆▅▅▄▄▂▃▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▃▃▃▂▂▂▂▁
+wandb:              direction_change/std_cosine_similarity ██▇▅▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▃▃▃▃▂▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▄▇█▇▇▇████▇▅▅▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▇█▆▇█▅▄▄▃▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁█▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▃▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▇█▆▆▆▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▃▄▄▄▄▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁
+wandb:                        dispersion/dispersion_single ▅█▇▅▄▄▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▃▃▃▃▃▂▂▃▂▂▁▂▁▁▁▁
+wandb:                           dispersion/mean from mean ▇██▇▆█▇▇███▇█████████████████▇▇▇▆▆▄▃▁▂▁▁
+wandb:                   dispersion/std_angular_dispersion ▅██▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▁▂▂▂▂▂▁▂▂▁▁
+wandb:                                               epoch ▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▇▇▇▇▇▇█████
+wandb:                                            f1_score ███▃▅▄▅▅▄▃▄▃▃▃▃▃▄▄▅▆▅▆▅▅▅▅▅▅▅▅▆▆▆▅▆▅▅▅▄▁
+wandb:                                       learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 43.90051
+wandb:                                            Val Loss 13.02249
+wandb:                                              auc_pr 0.00361
+wandb:                                             auc_roc 0.25088
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.49419
+wandb:      direction_change/mean_angle_difference_degrees 74.46179
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.2996
+wandb:             direction_change/mean_cosine_similarity 0.25868
+wandb:            direction_change/mean_euclidean_distance 1.01676
+wandb:               direction_change/mean_norm_difference 0.12237
+wandb:             direction_change/mean_percentage_change 815.15795
+wandb:              direction_change/min_cosine_similarity -0.23516
+wandb:           direction_change/second_derivative_cosine -6e-05
+wandb:        direction_change/second_derivative_euclidean -0.00014
+wandb:       direction_change/std_angle_difference_degrees 3.24367
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.05034
+wandb:              direction_change/std_cosine_similarity 0.05208
+wandb:             direction_change/std_euclidean_distance 0.00502
+wandb:                direction_change/std_norm_difference 0.02649
+wandb:              direction_change/std_percentage_change 8999.0902
+wandb:                       dispersion/angular_dispersion 4.09508
+wandb:                        dispersion/dispersion_single 3.57271
+wandb:                           dispersion/mean from mean 10.34814
+wandb:                   dispersion/std_angular_dispersion 0.50601
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.01087
+wandb:                                       learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:13_fraud  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/2tj5a98l
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_111137-2tj5a98l/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_113018-a5slgf4h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:14_glass 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/a5slgf4h
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▆▅▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▅▄▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▄▁▂▄▆▇▆███▇▇▆▇▇█▇▇▆▆▆▆▆▅▅▅▅▅▄▄▄▄▄▃▃▃▃▃▃▃
+wandb:                                             auc_roc ▇▃▁▃▆█▇▇████▇█▇▇▇▇▇▇▆▇▆▇▇▇▇▇▆▆▅▅▅▄▄▆▆▆▆▆
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▄▅▆▆▆▆█
+wandb:              direction_change/max_cosine_similarity ▇▇█████████████████████████▇███████▅██▇▁
+wandb:      direction_change/mean_angle_difference_degrees ▆▆▆▆▆██▆▇▆▃▄▄▄▄▄▄▄▄▄▄▄▄▂▃▂▁▂▁▁▁▁▂▂▂▄▅▄▅▇
+wandb: direction_change/mean_angular_velocity_rad_per_step ▅▅▆██▇▇▇▆▆▄▄▃▃▃▃▃▄▄▃▂▂▁▁▁▁▁▁▂▂▂▂▃▃▂▄▄▄▄▆
+wandb:             direction_change/mean_cosine_similarity ▆▅▅▅▅▁▁▃▃▂▂▂▃▃▄▆▆▅▅▅▆▆▆▆▆▇█▇▇▇███████▇▆▆
+wandb:            direction_change/mean_euclidean_distance ▅▆▇▆▅▆▆▆▅▄▅▄▄▄▄▃▃▃▃▄▆▆██▇▅▅▅▅▃▂▂▂▂▂▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▃▃▄▅▆▆▇██▆▆▅▆▆▆▅▄▄▄▄▄▅▆▆▅▅▅▄▄▄▃▂▂▂▂▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▅▃▄▄▃▂▂▆▅▃▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▂▁█▂▂▂▃
+wandb:              direction_change/min_cosine_similarity ▂▆▂▃▁▁▄▂▄▄▃▃▄▃▂▂▃▃▅▂▃▅▇▇▆▇▅████████▇▇███
+wandb:           direction_change/second_derivative_cosine █▅▅▃▆▂▄▅▇▄▅▆▇▃▁▄▄▃▄▄▅▃▄▄▄▄▄▄▄▅▄▄▄▄▄▄▅▄▅▅
+wandb:        direction_change/second_derivative_euclidean █▇▅▃▄▄▂▅▂▂▅▁▁▄▂▄▅▄▃▄▄▄▄▄▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ▃▅▅▅▇▇██▇▇▆▆▅▅▅▅▄▅▄▄▂▂▂▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▄▆▇▆▆▇▅▅▆▅█▆▆▄▃▅▆▅▄▄▄▅▄▁▂▂▁▁▁▂▂▂▂▃▂▂▃▁▃▂
+wandb:              direction_change/std_cosine_similarity ▂▅▅▆████▇▆▅▅▄▄▄▄▄▄▄▃▃▂▂▁▁▁▁▁▁▂▂▂▂▂▂▁▂▁▁▂
+wandb:             direction_change/std_euclidean_distance ▅▅▅▅▅▇▆██▇▇▆▇▇▅▅▅▆▅▅▅▄▄▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▄▅▅▇█▇▄▅▄▅▃▅▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▂▁▁▁▁▁▁▁▁▁▁▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▅▅▄▃▂▄▄▅▅▅▆▇█▇███▇██▇▆▅▅▄▄▄▄▅▅▅▅▃▃▂▂▂▂▂▁
+wandb:                        dispersion/dispersion_single ▅▅▄▄▃▆▄▃▆▇▅▇▅▆█▇▇▇██▅▆▃▃▄▃▆▄▅▅▁▂▄▂▂▁▂▂▁▂
+wandb:                           dispersion/mean from mean ▆▆▆▆▇▇▇▆▆▅▄▄▃▃▂▂▂▃▄▄▅▇▆▅▆▇▆▆▆▇▆██▆▆▃▃▃▂▁
+wandb:                   dispersion/std_angular_dispersion ▄▂▁█▅▇▄▄▃▁▃▂▄▄▃▂▇▇▄▃▂▂▂▁▃▄▄▁▃▃▇▆▆▄▄▃▃▃▂▁
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                            f1_score ▄▁▁▂▅▆▅▅▇▅▇▇▆█▅▇▅▇▆▆▄▄▄▄▄▅▅▄▄▃▃▂▂▂▂▂▃▃▃▃
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 1.46123
+wandb:                                            Val Loss 0.24194
+wandb:                                              auc_pr 0.28629
+wandb:                                             auc_roc 0.81688
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.99117
+wandb:      direction_change/mean_angle_difference_degrees 24.08337
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.42033
+wandb:             direction_change/mean_cosine_similarity 0.89933
+wandb:            direction_change/mean_euclidean_distance 0.0729
+wandb:               direction_change/mean_norm_difference 0.01883
+wandb:             direction_change/mean_percentage_change 337.57679
+wandb:              direction_change/min_cosine_similarity 0.71124
+wandb:           direction_change/second_derivative_cosine 0.00363
+wandb:        direction_change/second_derivative_euclidean 0.00023
+wandb:       direction_change/std_angle_difference_degrees 7.59587
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.13396
+wandb:              direction_change/std_cosine_similarity 0.05718
+wandb:             direction_change/std_euclidean_distance 0.00628
+wandb:                direction_change/std_norm_difference 0.01113
+wandb:              direction_change/std_percentage_change 525.67715
+wandb:                       dispersion/angular_dispersion 17.02061
+wandb:                        dispersion/dispersion_single 17.68255
+wandb:                           dispersion/mean from mean 41.41162
+wandb:                   dispersion/std_angular_dispersion 1.18163
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.24
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:14_glass  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/a5slgf4h
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_113018-a5slgf4h/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_113107-t01hij76
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:15_Hepatitis 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/t01hij76
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▅▅▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▂▂▂▂▃▄▆▄▆▇█████████████████████▇▇▇▇▇▇▆▆
+wandb:                                             auc_roc ▁▂▄▄▄▆▄▇█▇████▇█████████████▇▇▇▇▇▇▇▇▆▇▆▆
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▄▄▄▄▆▇▇▇█
+wandb:              direction_change/max_cosine_similarity █▇█▇██▇▇█▇▄▃▆▆▁▄▁▆█▇▇▇▇▆▅▆▇▇▇▇█▇▇▇▆▇▅▆▅▅
+wandb:      direction_change/mean_angle_difference_degrees ▂▁▁▁▁▁▂▃▄▇▇█▇▇▇▇▆▅▅▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂▂▂
+wandb: direction_change/mean_angular_velocity_rad_per_step ▁▁▁▁▁▂▂▇██▇▇▇▇▆▄▄▄▄▄▃▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▂▂▂▃
+wandb:             direction_change/mean_cosine_similarity █████▂▃▃▂▁▁▁▂▃▃▅▄▅▅▅▇▇▇▇▇███████████▇▇▇▇
+wandb:            direction_change/mean_euclidean_distance ▁▁▁▂▂▃▄███▇▅▅▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▁▁▁▁▁▂▂▅▅▇██▇▆▇▇▅▅▅▄▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▁▃▁▂▂▄▃▂▂▆▃▂▂▂██▁▁▁▁▁▂▁▁▁▂▂▁▂▁▁▁▁▁▂▂▂
+wandb:              direction_change/min_cosine_similarity ████████▇▃▁▁▂▂▂▁▂▂▂▄▅▄▅▅▇▇▇▇▇██████████▇
+wandb:           direction_change/second_derivative_cosine ▂▂▂▂▄█▃▃▃▁▁▁▁▃▃▂▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃
+wandb:        direction_change/second_derivative_euclidean ▅▅▅▅▆▇██▁▅▅▅▅▄▅▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:       direction_change/std_angle_difference_degrees ▁▁▁▁▁▃▃▆▇█▇██▇▇▇▆▆▆▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▁▁▂▅█▆▄▆█▇▅▅▄▄▄▄▄▂▂▁▁▁▁▁▁▁▁▁▂▂▃▂▂▃▂▂▂
+wandb:              direction_change/std_cosine_similarity ▁▁▁▁▃███▇▇▆▆▆▆▅▅▄▄▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂
+wandb:             direction_change/std_euclidean_distance ▁▁▁▁▁▁▂▂▆▆█▅▅▄▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▁▁▁▁▄▄▆▆█▆▆▇▅█▅▆▆▄▇▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁█▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▃▄▄▅▅▂▁██▆▆▆▆▆▆▆▆▇▇▇▇▇▇▆▄▄▄▄▁▁▃▄▄▄▃▃▄▄▃▁
+wandb:                        dispersion/dispersion_single ▄▃▄▃▃▄▄▆█▄▄▅▇▃▅▆▆▇▅▃▃▄▆▄▅▂▂▁▁▁▁▂▃▄▄▄▃▂▅▂
+wandb:                           dispersion/mean from mean ▅▅▅▅▅▇▇▇▄▄█▆▃▂▅▁▁▃▃▄▆▇▆▅▅▅▅▄▄▄▁▂▂▃▃▄▃▃▃▂
+wandb:                   dispersion/std_angular_dispersion ▂▂▁▂▃▅▅██▆▇▄▄▅▅▄▃▅▄▆▅▄▄▂▃▂▂▂▁▁▂▁▁▁▃▂▃▃▂▃
+wandb:                                               epoch ▁▁▁▁▁▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▇▇▇▇▇▇▇█████
+wandb:                                            f1_score ▁▁▂▂▂▂▃▅▄▆▇▇▇█▇█▇███████████▇▇▇▇▇▇▇▇▇▆▆▅
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 3.05869
+wandb:                                            Val Loss 0.96284
+wandb:                                              auc_pr 0.65722
+wandb:                                             auc_roc 0.82214
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.98858
+wandb:      direction_change/mean_angle_difference_degrees 15.4805
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.27019
+wandb:             direction_change/mean_cosine_similarity 0.95785
+wandb:            direction_change/mean_euclidean_distance 0.12685
+wandb:               direction_change/mean_norm_difference 0.02257
+wandb:             direction_change/mean_percentage_change 334.75013
+wandb:              direction_change/min_cosine_similarity 0.82106
+wandb:           direction_change/second_derivative_cosine -0.00103
+wandb:        direction_change/second_derivative_euclidean -0.00198
+wandb:       direction_change/std_angle_difference_degrees 5.41087
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.11367
+wandb:              direction_change/std_cosine_similarity 0.0292
+wandb:             direction_change/std_euclidean_distance 0.03096
+wandb:                direction_change/std_norm_difference 0.01779
+wandb:              direction_change/std_percentage_change 276.53558
+wandb:                       dispersion/angular_dispersion 11.23037
+wandb:                        dispersion/dispersion_single 10.44613
+wandb:                           dispersion/mean from mean 61.8833
+wandb:                   dispersion/std_angular_dispersion 1.21788
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.61728
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:15_Hepatitis  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/t01hij76
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_113107-t01hij76/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_113152-zqwsum4p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:16_http 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/zqwsum4p
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▅▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▅▄▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ████████████████████▇▂▂▂▂▂▂▁▂▁▁▂▂▂▁▁▅▄▆▇
+wandb:                                             auc_roc ██████████████████████████████████████▁█
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▅▅▇▇█
+wandb:              direction_change/max_cosine_similarity █████████████████████████████████████▇█▁
+wandb:      direction_change/mean_angle_difference_degrees ▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▃▄▅▅▅▅▆▆█▇
+wandb: direction_change/mean_angular_velocity_rad_per_step ▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▂▅▅▆▆▅▅▆▆▇█▇
+wandb:             direction_change/mean_cosine_similarity ▇▇███████████████████████▇▇▇▆▆▅▄▄▅▃▂▁▁▁▂
+wandb:            direction_change/mean_euclidean_distance ▇▇█▆▄▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▂▂█▆▇▆▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▂▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▂▁▁▂▁▁█▂▂▂▂▆
+wandb:              direction_change/min_cosine_similarity ▂▂▇▃▂▁▅▁▁▁▄▂▁▃▂▂▂▂▅▆██▃▇▇█▆▆█▃▂▄▄▅▁▅▅▄▁▆
+wandb:           direction_change/second_derivative_cosine ▂▃▂▃▅▄▃▃▂▂▂▆▄▅▄▃▂▆▄▃▄▄▃▃▄▄▄▄█▂▁▂▄▄▁▅▅▅▅▃
+wandb:        direction_change/second_derivative_euclidean ▅▅▆▇█▁▂▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ▅▄▄▅▄▅▆▅▃▃▃▂▂▃▃▃▃▄▃▃▄▄▃▂▂▂▁▂▂▂▅▃▇█▆▆▆▆▆▄
+wandb:  direction_change/std_angular_velocity_rad_per_step ▆█▄▄▅▆▆▂▃▃▃▆▄▄▃▃▄▃▃▃▃▄▂▂▂▁▃▂▃▃▆▃▂▅▄▄▆▂▃▃
+wandb:              direction_change/std_cosine_similarity ▆▆▅▄▅▄▄▃▃▂▄▃▃▃▃▄▄▃▃▃▁▁▁▁▃▆▆▆▅▅▅▆█▆▅▄▄▅▅▅
+wandb:             direction_change/std_euclidean_distance ▂▂▃▄▇▇██▆▄▇▄▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▂▁▂▄▆██▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▃▁▁▁▁▂▁▁▂▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▂▁
+wandb:                       dispersion/angular_dispersion ▅▅▆██▇▆▅▅▆▇▇▆▅▆▆▇▇▇▇▇▇▇▇▅▅▅▄▄▅▃▃▃▃▂▂▂▁▁▁
+wandb:                        dispersion/dispersion_single ▆█▆█▅▇▆▄▅▅▄▅▅▆▆▆▅▆▇▇▆▅▅▃▅▅▅▅▆▄▃▄▃▂▃▅▁▂▁▂
+wandb:                           dispersion/mean from mean ▆▇████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▆▇▅▆▅▂▃▄▆▂▃▃▂▁
+wandb:                   dispersion/std_angular_dispersion ▄▃▅▆▆█▁▂▁▁▂▂▂▂▂▂▃▃▂▂▄▃▂▂▃▄▄▄▅▅▂▃▅▅▆▄▄▄▅▃
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▇▇▇▇▇▇▇▇█
+wandb:                                            f1_score ██████████████████████████▇▃▂▂▁▂▂▁▂▂▄▅▄▄
+wandb:                                       learning_rate ██████████████████████████████████████▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 2.17751
+wandb:                                            Val Loss 0.16837
+wandb:                                              auc_pr 0.64883
+wandb:                                             auc_roc 0.99731
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.92283
+wandb:      direction_change/mean_angle_difference_degrees 84.69157
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.47815
+wandb:             direction_change/mean_cosine_similarity 0.06504
+wandb:            direction_change/mean_euclidean_distance 0.1967
+wandb:               direction_change/mean_norm_difference 0.05638
+wandb:             direction_change/mean_percentage_change 2493.61932
+wandb:              direction_change/min_cosine_similarity 0.34241
+wandb:           direction_change/second_derivative_cosine -0.00378
+wandb:        direction_change/second_derivative_euclidean -0.00031
+wandb:       direction_change/std_angle_difference_degrees 17.23388
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.14199
+wandb:              direction_change/std_cosine_similarity 0.25367
+wandb:             direction_change/std_euclidean_distance 0.00558
+wandb:                direction_change/std_norm_difference 0.01691
+wandb:              direction_change/std_percentage_change 6735.47626
+wandb:                       dispersion/angular_dispersion 13.81132
+wandb:                        dispersion/dispersion_single 6.70781
+wandb:                           dispersion/mean from mean 8.55289
+wandb:                   dispersion/std_angular_dispersion 8.00572
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.64796
+wandb:                                       learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:16_http  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/zqwsum4p
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_113152-zqwsum4p/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115033-4qv8yy5r
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:17_InternetAds 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/4qv8yy5r
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▆▅▄▄▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▅▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▂▁▁▁▁▄▄▅▅▅▅▅▅▆▆▇▇▇▇▇▇█████▇▇▇███████████
+wandb:                                             auc_roc ▂▁▁▁▂▄▆▇▇▇██████████████████████▇▇▇▇▇▇▇▇
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▆▆▆▇█
+wandb:              direction_change/max_cosine_similarity ███████████████████████████████████▃▃▂▂▁
+wandb:      direction_change/mean_angle_difference_degrees ▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▂▃▂▂▂▃▂▂▂▂▂▂▂▃▃▆▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▆▆▆▇▇▇█
+wandb:             direction_change/mean_cosine_similarity █████████████▇▇▇▇▇▇▇██▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▃▁
+wandb:            direction_change/mean_euclidean_distance ▅▄▄▄▄▃▄▄▄█▆▂▂▁▁▁▁▂▂▂▂▂▃▃▅▅▅▇▆▄▄▄▄▄▄▄▄▄▃▂
+wandb:               direction_change/mean_norm_difference ▃▃▃▃▃▃▅▆▇▇██▆▆▅▄▃▄▄▄▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁
+wandb:             direction_change/mean_percentage_change ▁▂▁▄▄▃▂▃▁▁▂▃▃▅▃▄▃▄▃▄▃▃▃▃▅▃▃▃▄▄▄▃▃▆▇▅▄▄▅█
+wandb:              direction_change/min_cosine_similarity █████████▆▄▆▃▆▄▆▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▅▅▄▁
+wandb:           direction_change/second_derivative_cosine ▁▄▄▄▄▄▄▄▄▄▇▆▆█▆▆▃▂▆▁▄▄▃▃▆▃▄▄▄▄▃▃▄▄▃▆▅▄▄▄
+wandb:        direction_change/second_derivative_euclidean █▇▁▁▁▁▁▁▁▂▃▅▅▆▄▂▂▂▂▃▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:       direction_change/std_angle_difference_degrees ▂▁▁▁▁▁▁▁▂▃▆▇█▆▆▅▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:  direction_change/std_angular_velocity_rad_per_step ▂▂▁▂▂▁▂▂▂▃▆▆█▇▇▅▅▅▅▆▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:              direction_change/std_cosine_similarity ▂▁▁▁▁▂▂▅▇▇█▇▇▆▆▆▆▅▄▄▄▄▄▄▄▃▃▃▃▃▂▂▂▂▂▁▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▅▅▄▄▄▅▅▇███▇▅▄▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▃▂▂▃▂▂▂▃▅▅▅▅█▅▅▄▅▄▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▁▁▁▆▁▁▂▂█▁▂▁▁▁▁▃▂▁▁▁▂▁▁▁▁▂▂▁▅▁▂▁▂▂▂▆
+wandb:                       dispersion/angular_dispersion ▃▁▂▂▂▂▂▂▂▂▃▃▃▃▄▅▅▅▅▆▆███▇▅▅▅▅▅▅▅▄▄▄▃▂▂▂▁
+wandb:                        dispersion/dispersion_single ▁▁▁▁▁▂▂▂▂▂▃▄▆▅▅▇▇▇██▇▆▇▅▅▄▄▅▅▅▄▄▃▂▂▂▂▁▁▁
+wandb:                           dispersion/mean from mean ▇▇▇▇▆▆▆▆▆▆▆▇▇▇▇██▇▇▇██████▇▇▇▆▆▅▅▄▂▂▂▂▁▁
+wandb:                   dispersion/std_angular_dispersion ▅▂▂▂▂▂▂▂▂▂▂█▇▅▇▅▄▆▄▆▄▄▃▂▃▁▂▂▂▁▂▃▆▂▁▂▂▁▁▁
+wandb:                                               epoch ▁▁▁▁▁▁▂▂▃▃▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇███
+wandb:                                            f1_score ▃▂▁▁▂▂▃▄▆▆▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇███▇▇▇█▇▇
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 642.38572
+wandb:                                            Val Loss 636.58038
+wandb:                                              auc_pr 0.7229
+wandb:                                             auc_roc 0.75448
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.43105
+wandb:      direction_change/mean_angle_difference_degrees 67.14471
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.1719
+wandb:             direction_change/mean_cosine_similarity 0.38789
+wandb:            direction_change/mean_euclidean_distance 1.42613
+wandb:               direction_change/mean_norm_difference 0.02993
+wandb:             direction_change/mean_percentage_change 1074.47606
+wandb:              direction_change/min_cosine_similarity 0.33205
+wandb:           direction_change/second_derivative_cosine 1e-05
+wandb:        direction_change/second_derivative_euclidean -9e-05
+wandb:       direction_change/std_angle_difference_degrees 0.86244
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.01383
+wandb:              direction_change/std_cosine_similarity 0.01382
+wandb:             direction_change/std_euclidean_distance 0.00241
+wandb:                direction_change/std_norm_difference 0.00608
+wandb:              direction_change/std_percentage_change 20144.59049
+wandb:                       dispersion/angular_dispersion 2.03121
+wandb:                        dispersion/dispersion_single 1.96532
+wandb:                           dispersion/mean from mean 11.71583
+wandb:                   dispersion/std_angular_dispersion 0.07244
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.60598
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:17_InternetAds  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/4qv8yy5r
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115033-4qv8yy5r/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115156-835n24v0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:18_Ionosphere 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/835n24v0
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▅▅▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▅▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▄▄▆▆▆▇███████████████████████████▇▇▇▇█
+wandb:                                             auc_roc ▁▄▅▅▄▇▆▇▇████████████████▇▇▇▇▇██▇▇▇▇▇▇▆▇
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▅▅▆▆▆▇▇█
+wandb:              direction_change/max_cosine_similarity ▇█▇▇▇█▅▆███████▇█▇▆▇█▇▇█▅▅▇▅▆▇▆▆▇▅▅▃▄▅▃▁
+wandb:      direction_change/mean_angle_difference_degrees ▁▁▁▁▂▆▇█▇▇▇▇▆▆▅▅▅▄▄▄▄▄▄▄▄▃▃▃▃▂▂▂▃▃▃▃▃▃▄▅
+wandb: direction_change/mean_angular_velocity_rad_per_step ▂▁▁▁▁▄▆▇▇█▇▇▆▆▆▆▆▆▄▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▃▄▅▅▅
+wandb:             direction_change/mean_cosine_similarity ████▇▄▃▂▁▂▂▃▃▃▄▄▄▅▅▆▅▆▇▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▆
+wandb:            direction_change/mean_euclidean_distance ▂▂▂▂▃█████▇▆▅▅▄▄▄▃▃▃▃▂▃▃▃▃▃▃▃▃▃▃▃▂▂▂▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▂▂▂▂▂▆▇▇▇█▇▇▆▆▅▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▂▂▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▁▁▁▁▁▁▁███▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/min_cosine_similarity ███▇▆▁▁▃▁▄▃▅▆▃▆▆▇▆▆▆▅▇▆▇▆▇▇▇▇███████▇▇▇█
+wandb:           direction_change/second_derivative_cosine ▄▄▄▄█▇▅▅▁▃▂▇▃▄▅▄▃▃▄▃▅▃▃▃▄▄▃▃▃▃▄▄▃▄▄▄▄▄▄▅
+wandb:        direction_change/second_derivative_euclidean ▆▅▅▄█▅▁▂▄▄▃▅▂▃▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ▁▁▁▄▆██▇▇▇▆▆▆▆▆▅▅▄▃▃▂▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▁▃▅█▇▇▇█▆▆▄▆▅▆▄▄▅▄▃▃▃▃▃▂▂▃▂▂▂▂▂▂▁▂▂▂▂
+wandb:              direction_change/std_cosine_similarity ▁▁▁▃▄▆▆█▇▇▅▄▃▄▄▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:             direction_change/std_euclidean_distance ▁▂▂▂▂▆████▆▅▅▄▄▅▅▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▂▂▂▄▅▅█▆▅▇▄▃▃▃▂▃▂▃▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▄▁▅█▂▂▅▄▃▇▁▄▁▂▁▂▃▁▅▁▁█▁▃▁▁▁▃▁▂▂▁▂▂▂▃▃▂▁
+wandb:                       dispersion/angular_dispersion ▃▁▁▂▁▅▅▃▃▅▆▅▇▇▆█▇▅▆▆▆▅▆▆▅▄▄▃▃▄▄▃▄▄▄▅▅▄▄▆
+wandb:                        dispersion/dispersion_single ▁▁▁▄▂▃█▆▅▆█▆▃▆▇▄▆▇▄▆▇▆▅▇▆▅▄▃▄▄▄▃▄▅▅▅▇▆▇▆
+wandb:                           dispersion/mean from mean ▆▆▆▆█▇▇█▆▅▆▅▇▇▅▅▅▇▅▆▅▆▅▄▅▃▅▃▄▄▇█▆▆▄▅▄▄▃▁
+wandb:                   dispersion/std_angular_dispersion ▂▂▂▃▂▃█▆█▅▇▅▅▄▅▂▂▅▄▄▄▄▂▂▂▂▁▂▁▂▁▁▅▄▃▄▃▂▂▃
+wandb:                                               epoch ▁▁▁▁▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇████
+wandb:                                            f1_score ▁▁▂▃▄▄▅▅▆▇▇▇▇███████████████▇▇▇▇▇▇█▇▆▆▅▇
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 4.7759
+wandb:                                            Val Loss 1.02346
+wandb:                                              auc_pr 0.96692
+wandb:                                             auc_roc 0.95258
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.97338
+wandb:      direction_change/mean_angle_difference_degrees 18.46552
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.32228
+wandb:             direction_change/mean_cosine_similarity 0.94545
+wandb:            direction_change/mean_euclidean_distance 0.12049
+wandb:               direction_change/mean_norm_difference 0.02013
+wandb:             direction_change/mean_percentage_change 188.37647
+wandb:              direction_change/min_cosine_similarity 0.7256
+wandb:           direction_change/second_derivative_cosine -7e-05
+wandb:        direction_change/second_derivative_euclidean -0.00177
+wandb:       direction_change/std_angle_difference_degrees 4.19043
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.0964
+wandb:              direction_change/std_cosine_similarity 0.02581
+wandb:             direction_change/std_euclidean_distance 0.0222
+wandb:                direction_change/std_norm_difference 0.01617
+wandb:              direction_change/std_percentage_change 159.07469
+wandb:                       dispersion/angular_dispersion 15.49968
+wandb:                        dispersion/dispersion_single 15.41338
+wandb:                           dispersion/mean from mean 48.98762
+wandb:                   dispersion/std_angular_dispersion 0.72342
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.90265
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:18_Ionosphere  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/835n24v0
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115156-835n24v0/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115233-88wwpg6m
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:19_landsat 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/88wwpg6m
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▆▆▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▅▄▆▇▅▅▅▅▅▅▄▅▄▄▄▅▄▄▅▄▅▄▅▄▅▄▄██▇▆▅▄▄▅▄▅▂▁▁
+wandb:                                             auc_roc ▇▄▅▄▆▅▅▅▅▅▄▅▄▄▅▅▅▅▅▄▅▄▅▅▅▆███▇▆▆▅▅▄▂▃▃▄▁
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▆█
+wandb:              direction_change/max_cosine_similarity ██████████████████████████████████▇▇▇▇▆▁
+wandb:      direction_change/mean_angle_difference_degrees ▄▄▄▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▄▄▇██
+wandb: direction_change/mean_angular_velocity_rad_per_step ▅▅▅▄▄▄▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▆▆▆▇█
+wandb:             direction_change/mean_cosine_similarity ▆▆▆▆▆▇▇▇▇▇▇█████████████████████████▇▇▇▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▂▂▄▅▆▆▅▆▆▇█▇▇▇▇▇▇▅▅▄▄▄▄▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▁▃▃▃▄▆▆█▇▅▄▄▄▃▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▂▂▂▃▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▁▁▁▁▁▁▁▁▁▁▂▂▂▂▁▂▂▂▂▃
+wandb:              direction_change/min_cosine_similarity ▃▁▂▁▂▃▁▁▄▄▅▆▆▇▇██████████▇▇██▇▆▆▆▆▇▆▆▄▅▅
+wandb:           direction_change/second_derivative_cosine ██▄▃▂▃▃▃▂▃▂▂▁▂▃▃▃▃▃▂▃▂▃▂▃▃▃▃▃▃▃▃▃▃▃▃▂▃▃▃
+wandb:        direction_change/second_derivative_euclidean ▆▆▆█▅▆▆▄▄▅▁▄▂▃▃▃▄▃▄▂▂▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ██▇▇▆▆▆▆▆▆▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ███▇▆▇▆▆█▆▅▆▄▄▄▂▃▁▁▁▁▁▁▁▂▂▃▂▃▂▃▃▂▂▄▃▃▄▂▂
+wandb:              direction_change/std_cosine_similarity ▆▆██▇▅▆▅▅▅▄▃▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▅
+wandb:             direction_change/std_euclidean_distance ▆▆▇▇██▇▆▅▅▅▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▂▄▆▇███▆▅▆▅▅▅▄▄▄▃▃▃▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▂▁█▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▅▆▅▅▅▆▆▆█▇▇▇▇▇▇▅▄▄▄▄▃▃▃▃▃▂▂▂▂▂▂▃▃▃▃▂▂▁▁▁
+wandb:                        dispersion/dispersion_single ▃▆▃▆█▆▇▅▆▅▅▅▃▃▂▂▂▂▂▂▂▂▂▂▁▃▃▂▂▂▂▂▃▂▂▂▂▂▁▁
+wandb:                           dispersion/mean from mean ▇▇▇▇▇▇▆██▇▇█▇██▇███▇▇████▇▇▇▇▆▆▆▆▅▄▃▂▃▂▁
+wandb:                   dispersion/std_angular_dispersion █▇▆█▆▇▇▆▇█▇▇▅▂▂▂▂▁▁▁▂▂▂▃▂▁▂▁▁▁▁▁▂▁▁▁▁▂▂▁
+wandb:                                               epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▇▇████
+wandb:                                            f1_score ▃▇▅▅▆▆▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▆█▇▇▅▅▅▄▄▄▃▁▆▅█▇
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 8.41298
+wandb:                                            Val Loss 2.77331
+wandb:                                              auc_pr 0.44087
+wandb:                                             auc_roc 0.52316
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.42352
+wandb:      direction_change/mean_angle_difference_degrees 74.22995
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.29556
+wandb:             direction_change/mean_cosine_similarity 0.26654
+wandb:            direction_change/mean_euclidean_distance 0.46376
+wandb:               direction_change/mean_norm_difference 0.05353
+wandb:             direction_change/mean_percentage_change 978.61985
+wandb:              direction_change/min_cosine_similarity -0.14451
+wandb:           direction_change/second_derivative_cosine -0.00153
+wandb:        direction_change/second_derivative_euclidean -0.00013
+wandb:       direction_change/std_angle_difference_degrees 6.23632
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.11117
+wandb:              direction_change/std_cosine_similarity 0.10289
+wandb:             direction_change/std_euclidean_distance 0.00507
+wandb:                direction_change/std_norm_difference 0.01384
+wandb:              direction_change/std_percentage_change 2692.30048
+wandb:                       dispersion/angular_dispersion 6.80165
+wandb:                        dispersion/dispersion_single 6.31593
+wandb:                           dispersion/mean from mean 24.08612
+wandb:                   dispersion/std_angular_dispersion 0.55644
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.40135
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:19_landsat  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/88wwpg6m
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115233-88wwpg6m/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115645-bc71w61l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:1_ALOI 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/bc71w61l
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▅▄▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▅▄▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▂▂▁▁▁▁▁▁▁▁▂▂▂▃▂▃▂▃▃▃▃▄▄▄▅▄▅▅▅▅▄▅▄▅▅▂▅▅█
+wandb:                                             auc_roc ▂▄▃▃▂▂▃▁▃▂▃▂▂▃▅▆▅▅▆▅▅▆▆▆▇▆▆▇▇█▇▆▇▇█▄▅▅▃▂
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▅▅▆▇▇█
+wandb:              direction_change/max_cosine_similarity ███████████████████████████████████▇▅▄▁▄
+wandb:      direction_change/mean_angle_difference_degrees ▅▅▅▅▄▄▄▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▅▅▅▅▆▆█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▆▅▅▅▄▄▄▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▃▃▃▅▆▇████
+wandb:             direction_change/mean_cosine_similarity ▄▄▄▄▅▅▅▅▅▆▆▇▇▇▇█████████████▇▅▆▆▅▄▃▂▁▁▁▁
+wandb:            direction_change/mean_euclidean_distance ▁▂▂▂▃▃▄▆█▇▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▃▄▅▆▇█████▆▆▆▅▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▂▂▂▁▂▂▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▂▂▁▁▂▁▁▁▁█▂▂▁▁▂
+wandb:              direction_change/min_cosine_similarity ▁▂▂▄▄▅▆▆▆▆▆▇▆▅▆▅▅▇▆▅▆▄▇▇███▇▇▇▇▇▆▅▅▄▆▃▄▅
+wandb:           direction_change/second_derivative_cosine ▃▄▄▄▄▄▄▁▃▅▄▃▄▅▅▅▆▅▅▅▆▄▄▅▅▄▆▆▆▇▄▅█▇▃▄▅▄▄▄
+wandb:        direction_change/second_derivative_euclidean ██▇▅▃▃▄▅▂▂▁▁▃▂▃▃▄▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ██▇▇▇▆▆▆▅▄▄▄▃▃▃▃▃▃▃▂▂▂▁▂▂▂▂▂▃▃▃▃▄▃▃▂▂▁▁▁
+wandb:  direction_change/std_angular_velocity_rad_per_step ▇█▇█▇▇▆█▆▆▄▄▃▃▃▃▃▃▃▂▂▂▃▂▃▂▁▁▁▂▂▂▂▃▃▃▃▃▃▂
+wandb:              direction_change/std_cosine_similarity ███▇▆▆▅▅▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▁▁▂▂▂▃▄▄▄▃▂▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▂▅▇▇▇▇████▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▄▆███▇▅▆▆▄▄▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁
+wandb:                       dispersion/angular_dispersion █▇███▄▄▅▅▅▅▅▅▅▅▄▄▄▄▄▄▅▅▅▅▄▄▄▄▃▃▄▃▃▂▂▁▁▁▁
+wandb:                        dispersion/dispersion_single ▇▇█▅▆▆▆▆▅▄▄▅▅▅▅▄▅▄▅▄▄▄▄▄▅▄▅▅▅▄▅▅▄▄▃▃▆▃▃▁
+wandb:                           dispersion/mean from mean ▇█▇▇▇█▇███████▇▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▆▆▆▆▄▃▃▁▂▁
+wandb:                   dispersion/std_angular_dispersion ██▆▅▆▃▃▂▃▂▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▂▁▂▂▄▄▄▁▁▁▂▂▂
+wandb:                                               epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇████
+wandb:                                            f1_score ▁▂▂▁▁▁▁▁▁▂▂▂▁▂▂▃▃▃▄▅▅▅▄▆▆▆▆▇▇▆▆▆▅▇▆▇▇▅█▆
+wandb:                                       learning_rate ████████████████████████████████████▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 77.14157
+wandb:                                            Val Loss 10.77274
+wandb:                                              auc_pr 0.08432
+wandb:                                             auc_roc 0.5125
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.68371
+wandb:      direction_change/mean_angle_difference_degrees 75.22763
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.31297
+wandb:             direction_change/mean_cosine_similarity 0.24598
+wandb:            direction_change/mean_euclidean_distance 1.47697
+wandb:               direction_change/mean_norm_difference 0.21173
+wandb:             direction_change/mean_percentage_change 878.88137
+wandb:              direction_change/min_cosine_similarity 0.58499
+wandb:           direction_change/second_derivative_cosine -0.00143
+wandb:        direction_change/second_derivative_euclidean -0.00012
+wandb:       direction_change/std_angle_difference_degrees 2.64956
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.01695
+wandb:              direction_change/std_cosine_similarity 0.04435
+wandb:             direction_change/std_euclidean_distance 0.0062
+wandb:                direction_change/std_norm_difference 0.02526
+wandb:              direction_change/std_percentage_change 1112.62942
+wandb:                       dispersion/angular_dispersion 3.97194
+wandb:                        dispersion/dispersion_single 2.45641
+wandb:                           dispersion/mean from mean 6.85573
+wandb:                   dispersion/std_angular_dispersion 0.7861
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.09549
+wandb:                                       learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:1_ALOI  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/bc71w61l
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115645-bc71w61l/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_121455-x2phewhl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:20_letter 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/x2phewhl
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss ██▆▅▅▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▅▅▄▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▁▁█▇▆▄▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:                                             auc_roc ▁▂▂▁▃█▇▇▆▅▆▅▅▆▅▅▅▅▄▄▄▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▄▅▅▇▇█
+wandb:              direction_change/max_cosine_similarity ▇▇█▇█▇██▆▇█▇▇▇█▇▇▇█▇█▇▇▇█▇▇▇▇▇▇▇▇▇▆▇▄▃▁▁
+wandb:      direction_change/mean_angle_difference_degrees ▁▂▂▄▅▆▇███▆▆▅▅▅▄▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▃▃▄
+wandb: direction_change/mean_angular_velocity_rad_per_step ▃▂▁▂▆▅▆█▇▇▆▅▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▃▄▅▅▅
+wandb:             direction_change/mean_cosine_similarity ███▇▇▅▄▅▂▁▄▅▅▅▅▆▆▆▆▆▆▇▇▇▇██████████▇▇▇▇▆
+wandb:            direction_change/mean_euclidean_distance ▂▄▄▄▄▅▅▇█▇▇▇▇▆▆▄▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▁▁▁▁▁▂▃▄▄▆█▇▇▇▆▆▅▅▅▄▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▄▃▂█▃▃▃▂▂▁▂▂▂▁▁▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/min_cosine_similarity ████▇▆▃▄▃▂▃▁▂▄▁▂▃▄▅▅▆▅▆▇▇█▇▇▇███████▇▇▇▆
+wandb:           direction_change/second_derivative_cosine ▂▃▃▅▇▅▅▆█▄▂▁▃▁▁▂▁▄▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄▃▃▃
+wandb:        direction_change/second_derivative_euclidean ▅▅▅▆▇█▇█▁▂▅▇▂▄▄▃▄▃▅▄▄▄▄▄▄▅▄▄▄▅▅▅▄▄▅▄▄▄▄▅
+wandb:       direction_change/std_angle_difference_degrees ▁▁▃▃▄▅▅▆█▆▇▆▇▆▆▅▅▅▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▂▂▂▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▁▂▅▆▆▇█▇▇▅▇▆▅▄▅▅▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▃▂▄▃▂▂
+wandb:              direction_change/std_cosine_similarity ▁▁▁▂▃▄▅▆▆▇█▇▇▅▅▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂
+wandb:             direction_change/std_euclidean_distance ▁▁▁▄▅▆▆██▇▆▇▆▄▄▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▁▁▁▁▅▅▄▄▇▅▆█▅█▄▃▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▁█▂▂▃▁▂▂▄▂▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▂▁▁▁▁▁▁▃
+wandb:                       dispersion/angular_dispersion ▂▂▁▄▃▄▅▆█▇▆▆▇▆▆▆▆▇▆▇▅▅▄▄▄▄▁▂▂▂▂▁▁▁▁▂▂▁▁▂
+wandb:                        dispersion/dispersion_single ▂▂▂▂▃▇▄▄█▅█▇▆▂▄▄▄▅▃▂▂▂▁▁▁▁▂▁▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:                           dispersion/mean from mean ▄▄▅▅▆██▇▆▆██▇▇▇▅▅▆▇▇▇▇█▇▆▆▆▅▅▅▅▅▅▅▄▃▃▃▃▁
+wandb:                   dispersion/std_angular_dispersion ▂▂▁▂▂▂▅▆▆▆▆█▅▆▄▇▅▄▅▅▆▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:                                               epoch ▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇█████
+wandb:                                            f1_score ▁▁▁▁█▇▇▆▅▄▄▄▄▃▃▃▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▂▂▁▁▂
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 7.40242
+wandb:                                            Val Loss 2.17491
+wandb:                                              auc_pr 0.08385
+wandb:                                             auc_roc 0.34228
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.92638
+wandb:      direction_change/mean_angle_difference_degrees 27.13095
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.47352
+wandb:             direction_change/mean_cosine_similarity 0.88508
+wandb:            direction_change/mean_euclidean_distance 0.30278
+wandb:               direction_change/mean_norm_difference 0.03562
+wandb:             direction_change/mean_percentage_change 377.97829
+wandb:              direction_change/min_cosine_similarity 0.72504
+wandb:           direction_change/second_derivative_cosine 0.00073
+wandb:        direction_change/second_derivative_euclidean -0.00071
+wandb:       direction_change/std_angle_difference_degrees 4.95972
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.07815
+wandb:              direction_change/std_cosine_similarity 0.04156
+wandb:             direction_change/std_euclidean_distance 0.04337
+wandb:                direction_change/std_norm_difference 0.01608
+wandb:              direction_change/std_percentage_change 5805.95067
+wandb:                       dispersion/angular_dispersion 12.24886
+wandb:                        dispersion/dispersion_single 12.38464
+wandb:                           dispersion/mean from mean 49.97665
+wandb:                   dispersion/std_angular_dispersion 1.1093
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.03
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:20_letter  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/x2phewhl
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_121455-x2phewhl/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_121612-f4w3bd28
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:21_Lymphography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/f4w3bd28
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▅▅▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▂▁▅▄▆▆▆▆▆██████████████████████████████▇
+wandb:                                             auc_roc ▇▄▂▁▃▄▃▇▅▇█████████████████████████████▇
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▅▅▆▆▆█
+wandb:              direction_change/max_cosine_similarity ▆▇▆▇▆▅▅▇███████▄▂▄▅▃▆▅▅▆▇▆▇▇▆▆▆▆▇▄▆▄▂▄▅▁
+wandb:      direction_change/mean_angle_difference_degrees ▂▁▁▁▁▁▃▇▇█▇▇▅▅▅▄▄▄▅▅▅▄▄▄▃▁▁▁▁▁▁▁▁▁▂▂▂▂▂▄
+wandb: direction_change/mean_angular_velocity_rad_per_step ▂▁▁▂▂█▇██▇▇▇▆▆▆▆▆▅▅▅▅▆▅▄▄▃▂▁▂▁▁▁▁▂▂▂▂▂▂▄
+wandb:             direction_change/mean_cosine_similarity ████▃▂▂▁▃▄▄▄▅▅▅▅▇▇▇▇█████████████████▇▇▆
+wandb:            direction_change/mean_euclidean_distance ▁▁▁▅█▇▆▅▅▅▅▄▃▃▃▂▂▂▂▁▁▃▃▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▁▁▁▁▁▂▂▃▄▄█▇▇▅▅▂▂▂▂▂▂▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▁▁▁▁▁▂▂▂▂▂█▃▂▂▂▅▄▁▂▂▁▂▅▅▁▂▂▁▁▂▁▁▂▂▂▂▂
+wandb:              direction_change/min_cosine_similarity ████▇▁▃▂▃▄▄▅▅▇▄█▇██▇████████████████▇█▇▇
+wandb:           direction_change/second_derivative_cosine ▂▂▂▂▂▂██▃▁▂▂▂▃▁▂▁▂▂▂▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:        direction_change/second_derivative_euclidean ▂▂▂▂▂▂▃▆▇█▁▁▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:       direction_change/std_angle_difference_degrees ▁▁▁▁▃███▇▇▇▆▆▆▅▅▅▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▁▁▁▇▇▇█▇▆▇▇▆▅▅▄▃▃▂▂▂▂▂▁▁▁▁▁▁▂▂▁▂▂▁▂▁▄
+wandb:              direction_change/std_cosine_similarity ▁▁▁▁▁▃▄▇██▇▇▇▇▇▆▆▅▅▅▄▄▄▄▄▂▃▂▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:             direction_change/std_euclidean_distance ▁▁▁▂▂▂██▆▆▆▄▄▄▄▃▃▃▃▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▁▁▁▁▁▂▇█▅▃▄▃▂▃▃▃▃▂▄▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▂▂▂▁▃▁▂█▁▂▂▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▂
+wandb:                       dispersion/angular_dispersion ▁▁▁▂▆▇█▇▇▅▅▄▅▆▆▆▅▅▅▄▄▄▄▂▂▂▃▂▂▂▂▂▂▂▂▂▂▃▃▃
+wandb:                        dispersion/dispersion_single ▁▁▃▁▅▆█▅▆▆▃▃▅▅▅▆▅▄▄▄▃▄▂▂▂▂▂▂▃▃▂▂▃▂▂▂▃▂▃▃
+wandb:                           dispersion/mean from mean ▇▇▇▇▇██▅▅▄▄▄▃▃▂▁▂▂▄▄▃▄▄▆▅▇▇▇▆███▇▇▇██▇█▇
+wandb:                   dispersion/std_angular_dispersion ▂▂▁▁▂▆▅▅▅▇▇▇▅▅▅█▃▅▆▇▃▂▃▃▁▁▁▁▃▂▂▂▃▃▃▃▃▃▃▄
+wandb:                                               epoch ▁▁▁▁▁▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:                                            f1_score ▄▁▁▃▆▆▆▆▆▆███████████████████████████▆▆▆
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 3.00182
+wandb:                                            Val Loss 0.90834
+wandb:                                              auc_pr 0.93808
+wandb:                                             auc_roc 0.99292
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.98256
+wandb:      direction_change/mean_angle_difference_degrees 23.79017
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.41522
+wandb:             direction_change/mean_cosine_similarity 0.90071
+wandb:            direction_change/mean_euclidean_distance 0.20467
+wandb:               direction_change/mean_norm_difference 0.03143
+wandb:             direction_change/mean_percentage_change 359.59384
+wandb:              direction_change/min_cosine_similarity 0.67326
+wandb:           direction_change/second_derivative_cosine 0.00058
+wandb:        direction_change/second_derivative_euclidean -0.00256
+wandb:       direction_change/std_angle_difference_degrees 9.34785
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.16438
+wandb:              direction_change/std_cosine_similarity 0.07339
+wandb:             direction_change/std_euclidean_distance 0.07772
+wandb:                direction_change/std_norm_difference 0.03364
+wandb:              direction_change/std_percentage_change 361.29122
+wandb:                       dispersion/angular_dispersion 17.32219
+wandb:                        dispersion/dispersion_single 16.70076
+wandb:                           dispersion/mean from mean 72.88142
+wandb:                   dispersion/std_angular_dispersion 2.13995
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.81081
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:21_Lymphography  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/f4w3bd28
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_121612-f4w3bd28/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_121704-yx7dq5y6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:22_magic.gamma 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/yx7dq5y6
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▆▅▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▅▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▃▄▃▄▅▅▅▆▆▆▇██▇█▇█████▇▇██▇█▇▇▇▇▆▇▆▄▅▂▃▅▁
+wandb:                                             auc_roc ▅▅▅▅▆▆▇▇▇█████████▇▇▇▇▇█▇█▇▇█▇▇▇▇▇▇▄▆▁▆▃
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▅▆▆▇█
+wandb:              direction_change/max_cosine_similarity █████████████████████████████████▇█▆▃▇▁▄
+wandb:      direction_change/mean_angle_difference_degrees ▅▅▄▄▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▂▂▂▃▃▃▃▃▄▅▇▇▇▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▆▆▄▅▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▅▅█▇
+wandb:             direction_change/mean_cosine_similarity ▄▅▆▇▇▇███████████████████████▇▇▇▇▆▅▂▁▂▁▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▃▃▄▇▇███▇█▇▇▇▄▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▃▃▃▄▅███▇█▄▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▄▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▂▂█▂▁
+wandb:              direction_change/min_cosine_similarity ▁▂▁▁▁▂▃█▇█████████████████▇▄▇▇▆▆▅▅▄▆▃▅▃▆
+wandb:           direction_change/second_derivative_cosine ▅▆▃▁▅▂▄▃▄▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆█▃▆▆▇▇▅▁▇█▃▄▅
+wandb:        direction_change/second_derivative_euclidean ▇█▇▆█▅▄▁▆▄▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:       direction_change/std_angle_difference_degrees █▇▇▇▇▆▆▄▄▃▂▂▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▃▂▂▂▃▃▄▃▃▃
+wandb:  direction_change/std_angular_velocity_rad_per_step ██▆▅▇▅▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▂▃▃▄▄▄▂▃▃▃
+wandb:              direction_change/std_cosine_similarity ██▆▆▅▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▄▄▄▄▄▃▄
+wandb:             direction_change/std_euclidean_distance ▃▄▄▅▅█████▆▅▄▄▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▄▅▆▇█▅▄▅▄▄▄▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change █▂▂▂▃▂▁▃▁▁▁▁▂▁▁▃▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▂▁▅▃▂
+wandb:                       dispersion/angular_dispersion ▆▆█▇██▆▆▅▅▅▄▄▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▂▂▁▁
+wandb:                        dispersion/dispersion_single ▆▄▇▅▇▆▆▇▆█▇▅▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▃▃▂▂▂▂▂▃▁▂▂▂▂
+wandb:                           dispersion/mean from mean ██▇▇▇▇▇██▇▇▇▇▇▇▆▇▇▆▇▆▆▆▆▆▆▆▆▆▆▆▇▆▆▃▂▂▁▃▃
+wandb:                   dispersion/std_angular_dispersion ▆▆▅▆█▅▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▂▂▃▃▂▂▃▃▂▃▄▃▆▄
+wandb:                                               epoch ▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▇▇▇█████
+wandb:                                            f1_score ▂▂▁▁▂▃▃▅▅▅▆▅▅▇█▇████▇▆▅▆▆▅▅▆▆▆▇▇▇▇▆▆▃▄▁▃
+wandb:                                       learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 7.11453
+wandb:                                            Val Loss 36.80071
+wandb:                                              auc_pr 0.64846
+wandb:                                             auc_roc 0.54356
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.92674
+wandb:      direction_change/mean_angle_difference_degrees 54.14043
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.94493
+wandb:             direction_change/mean_cosine_similarity 0.56764
+wandb:            direction_change/mean_euclidean_distance 0.22897
+wandb:               direction_change/mean_norm_difference 0.07323
+wandb:             direction_change/mean_percentage_change 477.71626
+wandb:              direction_change/min_cosine_similarity 0.69521
+wandb:           direction_change/second_derivative_cosine 0.00216
+wandb:        direction_change/second_derivative_euclidean -0.00027
+wandb:       direction_change/std_angle_difference_degrees 9.5248
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.06719
+wandb:              direction_change/std_cosine_similarity 0.13636
+wandb:             direction_change/std_euclidean_distance 0.00654
+wandb:                direction_change/std_norm_difference 0.02126
+wandb:              direction_change/std_percentage_change 1601.93377
+wandb:                       dispersion/angular_dispersion 14.53402
+wandb:                        dispersion/dispersion_single 10.82475
+wandb:                           dispersion/mean from mean 29.82099
+wandb:                   dispersion/std_angular_dispersion 4.02171
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.52362
+wandb:                                       learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:22_magic.gamma  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/yx7dq5y6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_121704-yx7dq5y6/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122342-3wgk47ly
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:23_mammography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/3wgk47ly
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▅▅▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss ██▇▆▆▅▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▂▁▄▁▂▁▃▃▄▃▂▃▃▃▃▅▅▇▇▇▇▇▇███▇▇▇▇▆▆▆▆▆▆▆▆▄▇
+wandb:                                             auc_roc ▁▆▂▅▄▅▆▅▅▅▅▆▆▆▅▆▇█████████████████▇▇▇█▇█
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▆▆▆▇▇▇▇▇██
+wandb:              direction_change/max_cosine_similarity █████████████████████████████████▅▁▇█▆▆▁
+wandb:      direction_change/mean_angle_difference_degrees ▆▅▅▅▅▄▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▁▂▂▂▆██
+wandb: direction_change/mean_angular_velocity_rad_per_step ▄▄▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▅▇██▆
+wandb:             direction_change/mean_cosine_similarity ▄▄▄▄▆▇▇▇█████████████████████▇▇▇▅▅▆▅▁▂▂▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▄▅▅▇███▆▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▄▄▄▄▅▇██▅▅▅▅▄▄▄▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▅▅▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂██▁▁▁
+wandb:              direction_change/min_cosine_similarity ▁▂▁▂▂▂▃▃▅▃▃▃▄▃▃▅▇▄▅▆▇███▇▇▆▄▄▄▆▄▃▄▅▄▇▃▅▅
+wandb:           direction_change/second_derivative_cosine ▄▅▆▂▃▃▃▄▄▅▄▄▄▄▄▄▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▆▄█▁▇▂▂▁▅
+wandb:        direction_change/second_derivative_euclidean ▅▆▄▅▇▇▂▄█▃▁▁▂▃▄▃▃▃▃▃▃▃▃▃▃▃▄▄▃▃▃▃▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees █▇▇▆▆▅▅▅▄▄▃▃▃▃▃▂▁▁▁▁▁▁▁▂▂▁▂▁▁▂▃▃▂▃▃▄▃▃▄▃
+wandb:  direction_change/std_angular_velocity_rad_per_step ███▇▆▇▅▅▅▄▃▃▂▂▃▂▂▁▂▂▁▁▁▁▁▁▂▂▂▁▂▁▂▃▂▃▂▃▂▃
+wandb:              direction_change/std_cosine_similarity █▆▆▅▅▄▄▃▃▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▃▂▄▅▄
+wandb:             direction_change/std_euclidean_distance ▂▃▃▃▄▆▇▇▇▇█▇▆▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▃▃▄▄▅▇▆▇▇█▆▇▄▄▃▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▃▄▂█▂▁▂▁▁▁▁▆▁▂▁▂▃▂▁▁▁▁▁▁▁▂▁▂▁▁▁▁▁▁▂▄▂▁▁▂
+wandb:                       dispersion/angular_dispersion ▇█▇▆▆▅▅▅▄▄▅▅▅▄▄▄▄▄▄▅▆▆▅▅▅▃▂▂▂▂▂▂▂▁▂▂▂▁▁▂
+wandb:                        dispersion/dispersion_single ▂▅▆▄▅▂▅▅▅▆▅▆▅▅▅▄▅▅▅▅▆▇▆▆█▆▃▅▂▂▂▂▃▂▃▂▂▂▁▃
+wandb:                           dispersion/mean from mean █▇▇█▇▇▇▇▆▇▇▇▇▇▇▆▆▆▆▆▇▇▆▆▆▆▆▆▆▆▆▆▆▄▅▃▂▁▁▁
+wandb:                   dispersion/std_angular_dispersion ▆██▆▅▄▄▆▆▄▄▄▃▃▃▁▂▂▂▁▂▂▁▁▂▃▂▂▁▁▁▂▂▃▃▃▃▂▃▄
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇█
+wandb:                                            f1_score ▁▃▂▂▃▁▂▃▄▃▂▂▃▄▃▃▄▄▄▅▇▇▇█▇▇▇▅▅▅▄▅▅▅▄▇▃▇▅▆
+wandb:                                       learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 3.09838
+wandb:                                            Val Loss 3.15349
+wandb:                                              auc_pr 0.49377
+wandb:                                             auc_roc 0.89802
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.93473
+wandb:      direction_change/mean_angle_difference_degrees 55.43285
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.96749
+wandb:             direction_change/mean_cosine_similarity 0.54432
+wandb:            direction_change/mean_euclidean_distance 0.17765
+wandb:               direction_change/mean_norm_difference 0.04457
+wandb:             direction_change/mean_percentage_change 540.88297
+wandb:              direction_change/min_cosine_similarity 0.25316
+wandb:           direction_change/second_derivative_cosine 0.00099
+wandb:        direction_change/second_derivative_euclidean -0.00014
+wandb:       direction_change/std_angle_difference_degrees 12.03747
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.15412
+wandb:              direction_change/std_cosine_similarity 0.16737
+wandb:             direction_change/std_euclidean_distance 0.00469
+wandb:                direction_change/std_norm_difference 0.02082
+wandb:              direction_change/std_percentage_change 2662.09303
+wandb:                       dispersion/angular_dispersion 15.27038
+wandb:                        dispersion/dispersion_single 12.40256
+wandb:                           dispersion/mean from mean 23.99095
+wandb:                   dispersion/std_angular_dispersion 3.9365
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.43846
+wandb:                                       learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:23_mammography  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/3wgk47ly
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122342-3wgk47ly/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122949-p2tvej6v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:24_mnist 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/p2tvej6v
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/_core/_methods.py:194: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▅▅▄▄▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▅▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▃▃▂▃▃▂▂▂▂▄▄▃▅▄▃▅▃▃▄▅▅▅▅▅▅▅▆▇▇▇▇▇████▇▆
+wandb:                                             auc_roc ▂▂▃▂▃▂▁▁▄▅▃▆▅▆▄▅▆▆▆▇▆▆▇▇▇▇▇▇██▇██████▇█▆
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▆█
+wandb:              direction_change/max_cosine_similarity ▇▇▇█████████▇▇████▇█████████████▇█▇▆▆▁▃▄
+wandb:      direction_change/mean_angle_difference_degrees ▃▆▇▂▁▁▁▃▄▆▆▆▇███▇▇▆▆▆▆▅▅▅▄▃▃▃▂▃▃▂▂▂▂▃▃▄▆
+wandb: direction_change/mean_angular_velocity_rad_per_step ▄▆▇▆▂▁▁▁▁▃▆▆▅▅▇▇▆▇▇▇▇▆▆▆▅▅▅▄▄▂▂▃▃▃▃▄▅▅▅█
+wandb:             direction_change/mean_cosine_similarity █▅▃▃▄█▇▅▅▄▄▄▅▅▄▃▂▁▂▂▆▇▇▇▇██████████▇▇▅▆▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▃▁▁▁▂▃▃▄▄▅▇▇▇███▇▇▇▆▆▆▅▄▃▃▃▃▂▂▂▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▆▆▄▃▂▂▂▂▂▃▆████▆▆▆▆▆▄▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▃▄▁▁▃██▄▄▄▆▆▅▄▃▃▃▄▂▄▄▂▂▃▃▂▃▃▂▂▂▂▂▂▃▃▃  
+wandb:              direction_change/min_cosine_similarity ▇▆▁▃▂▄▄▄▂▁▁▂▃▃▅▅▅▅▆▅▅▆▆▆▇▆▇██▇█▇▇████▄▆▅
+wandb:           direction_change/second_derivative_cosine ▃█▇▁▄▄▃▄▃▃▄▂▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄
+wandb:        direction_change/second_derivative_euclidean ▇█▇▇█▅▇▁▆▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▆▇▇▆▆▆▆▇▇▇▇▇▇
+wandb:       direction_change/std_angle_difference_degrees ▁█▇▅▄▄▄███▇▇▇▆▆▆▅▅▄▄▃▃▃▃▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:  direction_change/std_angular_velocity_rad_per_step ▂██▇▆▆██▆▆▃▅▄▃▃▄▃▂▃▂▂▂▁▂▂▂▂▂▂▂▁▁▁▂▂▁▁▂▁▁
+wandb:              direction_change/std_cosine_similarity ▁▁█▇▇▃▃▄▄▇▇▆▆▆▆▆▅▄▃▃▃▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:             direction_change/std_euclidean_distance ▁▃▄▅▅██▇█▆▆▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▂▄▅▄▆▇█▆▅▆▅▄▄▅▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▂▁▁▁▁▁▅▁▁▄▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▁▁█▆▅▅▆▇▆▆▅▅▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:                        dispersion/dispersion_single ▄▆██▇▅▅▅▅█▇▆▆▄▄▄▄▄▄▄▄▄▃▃▃▃▂▃▂▃▂▂▂▂▂▂▂▂▁▂
+wandb:                           dispersion/mean from mean ▆▆▇▇▅▂▂▁▁▁▁▁▆▄▅▆▆▇███████▇▇▇▇▇▇▆▆▄▅▃▄▄▄▄
+wandb:                   dispersion/std_angular_dispersion ▂▂▅▅█▅▃▄██▅▄▃▂▂▂▃▂▂▂▂▁▂▂▂▁▁▂▂▂▂▃▃▁▁▁▁▂▂▁
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▆▆▇▇▇▇▇▇████
+wandb:                                            f1_score ▁▃▃▃▂▃▃▃▃▃▃▄▆▅▄▆▄▅▅▅▅▅▆▆▆▇██▇███████▇▇▆▅
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 48.51658
+wandb:                                            Val Loss 96.48374
+wandb:                                              auc_pr 0.57387
+wandb:                                             auc_roc 0.83684
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.59085
+wandb:      direction_change/mean_angle_difference_degrees 75.90193
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.32474
+wandb:             direction_change/mean_cosine_similarity 0.23432
+wandb:            direction_change/mean_euclidean_distance 1.57568
+wandb:               direction_change/mean_norm_difference 0.27238
+wandb:             direction_change/mean_percentage_change inf
+wandb:              direction_change/min_cosine_similarity 0.29023
+wandb:           direction_change/second_derivative_cosine -0.00057
+wandb:        direction_change/second_derivative_euclidean -0.00031
+wandb:       direction_change/std_angle_difference_degrees 2.76152
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.05487
+wandb:              direction_change/std_cosine_similarity 0.04417
+wandb:             direction_change/std_euclidean_distance 0.02351
+wandb:                direction_change/std_norm_difference 0.02082
+wandb:              direction_change/std_percentage_change 568.92145
+wandb:                       dispersion/angular_dispersion 2.95494
+wandb:                        dispersion/dispersion_single 4.0431
+wandb:                           dispersion/mean from mean 32.9384
+wandb:                   dispersion/std_angular_dispersion 0.71615
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.51429
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:24_mnist  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/p2tvej6v
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122949-p2tvej6v/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_123438-21defz2s
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:25_musk 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/21defz2s
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▆▅▄▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▅▄▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▃▂▁▂█▆▆▆▆▆▇▇▇▇▇█████████████████████████
+wandb:                                             auc_roc ▁██▇▇███████████████████████████████████
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▅▅▅▆▆█
+wandb:              direction_change/max_cosine_similarity ████████████▇███████▇▇▇█▇████▇▇▇▇▆▅▃▅▃▄▁
+wandb:      direction_change/mean_angle_difference_degrees ▂▂▁▁▁▃▇██▇███▇▅▄▄▄▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▄▅▅▅▆
+wandb: direction_change/mean_angular_velocity_rad_per_step ▂▂▁▁▁▂▂▃▅▆▇█████▇▆▆▆▅▄▄▄▃▂▂▂▂▂▂▂▂▃▃▅▅▆▆▇
+wandb:             direction_change/mean_cosine_similarity ██████▇▆▅▅▂▁▁▁▁▅▆▆▆▆▆▆▆▆▇▇▇▇██▇▇▇█▇▆▅▄▄▃
+wandb:            direction_change/mean_euclidean_distance ▂▂▂▂▂▂▃▅▇█▇▇▆▅▅▅▅▅▅▄▅▅▄▄▄▄▃▃▃▃▃▂▂▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▁▁▁▁▁▁▂▂▄▆██▇▇▆▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▁▃▆▁▂▂██▂▂▂▂▃▅▄▄▄▂▅▅▅▄▂▁▁▁▁▁▂▁▁▁▂▁▁▁▁▂
+wandb:              direction_change/min_cosine_similarity ███████▄▂▂▂▁▁▁▁▁▁▃▃▄▄▇▇▇▇▇███▇▇▇▇▇▇▇▇▆▆▆
+wandb:           direction_change/second_derivative_cosine ▃▃▃▃▃█▇▄▂▂▁▁▃▃▂▂▁▃▃▁▂▃▃▂▃▃▃▃▃▃▃▄▃▃▃▄▄▃▄▄
+wandb:        direction_change/second_derivative_euclidean ▃▃▄▄▄▃▄▆▇█▇▄▂▁▃▃▃▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ▁▁▁▁▁▂▂▆█▇██▇▇▇▆▆▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:  direction_change/std_angular_velocity_rad_per_step ▁▁▁▁▁▂▄▅▇▇██▇▇██▇█▇█▆▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_cosine_similarity ▁▁▁▁▁▃▆▆▇▇███▇▇▆▆▅▅▅▄▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:             direction_change/std_euclidean_distance ▁▁▁▁▁████▇▆▆▆▆▅▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▁▁▁▂▂▄▇██▇▆▅▅▇▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁█▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▂▂▁▁▁▁▁▂▂▃▆▇▇▇▆█▇▇▇█▆▅▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:                        dispersion/dispersion_single ▁▂▁▁▂▆▇▇█▇█▆▆▅▆▆▆▇▆▇▅▅▅▄▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▁
+wandb:                           dispersion/mean from mean ▄▃▃▃▃▅▇███▇▆▆▆▅▅▆▆▆▇▇▇▇███▇█▇▇▇▅▃▂▂▁▃▃▃▂
+wandb:                   dispersion/std_angular_dispersion ▁▁▁▁▁▂▅█▅█▅▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:                                            f1_score ▃▁▂▁▅███▆▆▆▆▇▇▇▇████████████████████████
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 23.8632
+wandb:                                            Val Loss 16.7019
+wandb:                                              auc_pr 1.0
+wandb:                                             auc_roc 1
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.67769
+wandb:      direction_change/mean_angle_difference_degrees 55.79216
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.97376
+wandb:             direction_change/mean_cosine_similarity 0.56084
+wandb:            direction_change/mean_euclidean_distance 0.63134
+wandb:               direction_change/mean_norm_difference 0.04537
+wandb:             direction_change/mean_percentage_change 766.25888
+wandb:              direction_change/min_cosine_similarity 0.46025
+wandb:           direction_change/second_derivative_cosine 0.00012
+wandb:        direction_change/second_derivative_euclidean -0.00014
+wandb:       direction_change/std_angle_difference_degrees 2.67705
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.03809
+wandb:              direction_change/std_cosine_similarity 0.03853
+wandb:             direction_change/std_euclidean_distance 0.00512
+wandb:                direction_change/std_norm_difference 0.01758
+wandb:              direction_change/std_percentage_change 5108.84004
+wandb:                       dispersion/angular_dispersion 2.99366
+wandb:                        dispersion/dispersion_single 2.88935
+wandb:                           dispersion/mean from mean 36.61183
+wandb:                   dispersion/std_angular_dispersion 0.21665
+wandb:                                               epoch 500
+wandb:                                            f1_score 1
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:25_musk  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/21defz2s
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_123438-21defz2s/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_123711-atf1fzxw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:26_optdigits 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/atf1fzxw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▅▄▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▇▆▅▅▄▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▁▁▂▁▁▂▂▃▄▅▄▅▆███▇▆▅▆▃▄▂
+wandb:                                             auc_roc ▂▄▃▅▁▂▂▂▂▃▅▂▃▃▃▃▃▃▄▅▆▆▆▆▇▇██████▇█▇▇▇▆▄▅
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▆▆▆▆█
+wandb:              direction_change/max_cosine_similarity ▇▇██████████████▇▇█▇▇▇▇▇▇▇▇▇▇▇▇██▇▇▇▇▆▆▁
+wandb:      direction_change/mean_angle_difference_degrees ▂██▇▄▁▁▂▂▄▇▇▆▆▆▇▇▆▆▅▃▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▄▅▇
+wandb: direction_change/mean_angular_velocity_rad_per_step ▄▄██▅▂▂▂▁▃▄▆▆▇▇▇▇▆▆▅▅▄▄▃▂▂▁▁▁▁▁▁▁▂▂▂▂▃▃▆
+wandb:             direction_change/mean_cosine_similarity ▇▅▃▂▃▆▄▃▁▁▁▁▂▃▃▄▅▅▅▆▇▇▇████████████▇▇▇▇▄
+wandb:            direction_change/mean_euclidean_distance ▂▂▆▃▂▂▂▂▂▃▃▄▄▄▄▅▆▆▇▇████▇▄▄▃▃▃▂▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▅█▇▃▄▄▄▅▆▆▇██▆▆▆▆▄▄▄▄▃▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change █▂▂▂█▅▃▁▁▆▄▅▅▆▅▆▅▅▄▄▅▇▂▂▁▂▂▁▁▁▃▂▁▂▂▂▄▄▅▆
+wandb:              direction_change/min_cosine_similarity █▇▇▂▁▁▁▂▁▂▁▂▂▂▂▁▃▂▄▄▅▄▇▇▇█▇████████▇▇▇█▅
+wandb:           direction_change/second_derivative_cosine ▂█▂▂▃▃▃▃▂▂▂▂▁▂▁▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▂▂
+wandb:        direction_change/second_derivative_euclidean ▃▃▄▅▄▂▂▃▇█▂▃▂▁▂▂▂▃▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ▂███▆▆▆▇██▇▅▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▃▇▇▆▆▇▆▇█▇█▇▄▅▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▂
+wandb:              direction_change/std_cosine_similarity ▁▂▃▆▇██▇▇▆▅█▇▇▇▅▅▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/std_euclidean_distance ▁▁▁▁▂▄▄▄▆▅▆█▇▆▅▅▅▅▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▃▃▃▃▇▅█▅▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▂▂▂▁▁▂▄▇▁▃█▄▂▂▁▃▁▂▇▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁
+wandb:                       dispersion/angular_dispersion ▁▂▃▅▅▆▆▆▆▆▇█▇▇▇██▇▆▅▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                        dispersion/dispersion_single ▅▆▄▇▇▆▆▇▇▆█▆▆▆▆▄▄▃▃▂▂▂▂▁▂▂▂▂▁▂▁▂▂▁▂▁▂▁▂▁
+wandb:                           dispersion/mean from mean ▆▆▆▆▇▅▄▂▁▁▂▂▂▃▄▅▇▇▅▅▅▅▇▆▇▆▆▅▇▇▇████████▄
+wandb:                   dispersion/std_angular_dispersion ▁▁▃▅▇▆▆▆▃▄▆▆█▇█▅▃▃▃▂▂▃▂▂▂▂▁▂▁▁▃▂▂▂▂▂▂▂▂▃
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▆▆▆▆▇▇▇▇▇▇▇█
+wandb:                                            f1_score ▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▅▄▅▆█▇██▇▇▇▆▆▃▂▂▂▂
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 17.26147
+wandb:                                            Val Loss 5.57064
+wandb:                                              auc_pr 0.08524
+wandb:                                             auc_roc 0.69693
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.74485
+wandb:      direction_change/mean_angle_difference_degrees 52.25669
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.91205
+wandb:             direction_change/mean_cosine_similarity 0.60241
+wandb:            direction_change/mean_euclidean_distance 0.59171
+wandb:               direction_change/mean_norm_difference 0.06175
+wandb:             direction_change/mean_percentage_change 781.62627
+wandb:              direction_change/min_cosine_similarity 0.1265
+wandb:           direction_change/second_derivative_cosine 0.00224
+wandb:        direction_change/second_derivative_euclidean -0.00185
+wandb:       direction_change/std_angle_difference_degrees 6.08081
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.10054
+wandb:              direction_change/std_cosine_similarity 0.08326
+wandb:             direction_change/std_euclidean_distance 0.03808
+wandb:                direction_change/std_norm_difference 0.04828
+wandb:              direction_change/std_percentage_change 1732.05523
+wandb:                       dispersion/angular_dispersion 6.07776
+wandb:                        dispersion/dispersion_single 5.00687
+wandb:                           dispersion/mean from mean 39.2858
+wandb:                   dispersion/std_angular_dispersion 0.81602
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.03333
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:26_optdigits  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/atf1fzxw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_123711-atf1fzxw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_124129-8ifpe6f6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:27_PageBlocks 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/8ifpe6f6
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▆▅▅▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss ██▆▆▆▄▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▄▃▂▂▁▂▁▂▂▂▃▃▄▃▃▃▃▄▄▅▆▆▇██▇█▇▇▇▆▆▆▆▆▅▄▄▄▅
+wandb:                                             auc_roc ▄▃▁▁▄▂▁▂▂▂▂▄▂▃▄▅▄▄▅▆▆▇▇██▇▇▇▆▆▅▅▄▅▅▂▂▄▂▅
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▅▅▅▆▆▇▇█
+wandb:              direction_change/max_cosine_similarity ██████████████████████████████████████▆▁
+wandb:      direction_change/mean_angle_difference_degrees ▄▃▂▂▂▂▂▃▄▄▅▄▄▄▃▂▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▂▂▂▃▅▇▇▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step █▅▅▃▃▂▃▃▃▂▃▄▄▅▅▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▃▃▃▄▄▇▆▆█
+wandb:             direction_change/mean_cosine_similarity ▅▆▆▇▇▇▇▇▇▇▆▆▆▆▆████████████████▇▇▇▇▇▆▅▄▁
+wandb:            direction_change/mean_euclidean_distance ▁▁▂▂▂▂▂▂▂▃▄▇███▆▅▅▅▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▂▂▂▂▃▃▄▄▄▅▅▆▆▆██▇▇▇▆▆▆▆▆▄▄▃▃▂▂▂▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▄▂▂▂▂▇█▆▃▃▃▃▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▄▃▂▂▃
+wandb:              direction_change/min_cosine_similarity ▃▃▂▂▁▂▁▁▁▁▁▁▁▂▁▄▆▆██▇▇▆▆▇▆▅▇▇▆▇▇▆▅▅▇▃▆▃▄
+wandb:           direction_change/second_derivative_cosine ▄▄▅▄▄▆▅▃▆▄▄▆▅▅▂▅▂▁▄▄▄▅▅▅▅▅▅▅▆▄▅▅▄▅▆▅█▆▄▄
+wandb:        direction_change/second_derivative_euclidean ▆▅▅▄▄▄▆▄▃▆▂▃█▇▆▃▂▃▄▂▁▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ███▇█▇████▇▇▇▆▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂▂▃▄▄▃▃▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▅▇█▇▇▇▇▇▆█▇▇▇▆▆▄▅▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▂▂▂
+wandb:              direction_change/std_cosine_similarity ▇█▇▇▇▇▇▆▇▇▇█▇▆▄▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▄▄▄▃▃
+wandb:             direction_change/std_euclidean_distance ▃▄▅▅▅▆▇▇█▇▄▄▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▅▃▄▄▃▄▄▄▆▆▆█▅▇▅▇▄▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change █▂▅▁▂▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▂▁▁▁▁▃▁▁▄▁▂▁▁
+wandb:                       dispersion/angular_dispersion ▇▇▇▇▇███▇▅▅▆▅▅▆▆▆▅▅▅▅▅▆▆▆▆▆▆▆▆▄▄▄▃▃▂▂▂▂▁
+wandb:                        dispersion/dispersion_single ▆▇█▆▅▆█▃▆▅▅▂▄▃▄▄▅▆▅▆▅▅▅▅▆▆▆▇▆▆▆▅▅▅▄▅▃▃▁▁
+wandb:                           dispersion/mean from mean ▂▂▂▂▁▁▄▂▃▅▇▇▇▇▆▇█▇█▇█▇▇▇▇▇▇▆▆▅▅▅▅▄▅▃▁▂▁▁
+wandb:                   dispersion/std_angular_dispersion ▅▄▄▄▃▄▇▇▇█▄▂▃▂▂▂▂▂▂▂▃▃▃▃▃▅▅▅▅▃▃▃▁▂▃▃▃▂▂▃
+wandb:                                               epoch ▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇█████
+wandb:                                            f1_score ▂▃▄▁▂▂▂▄▃▃▃▃▃▃▄▅▄▅▆▇█████▇▇▆▅▅▅▅▅▅▅▅▄▃▄▅
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 4.1625
+wandb:                                            Val Loss 1.91121
+wandb:                                              auc_pr 0.65462
+wandb:                                             auc_roc 0.87832
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.91563
+wandb:      direction_change/mean_angle_difference_degrees 77.15159
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.34655
+wandb:             direction_change/mean_cosine_similarity 0.2083
+wandb:            direction_change/mean_euclidean_distance 0.44682
+wandb:               direction_change/mean_norm_difference 0.12623
+wandb:             direction_change/mean_percentage_change 647.19648
+wandb:              direction_change/min_cosine_similarity 0.46758
+wandb:           direction_change/second_derivative_cosine -0.00501
+wandb:        direction_change/second_derivative_euclidean -0.0003
+wandb:       direction_change/std_angle_difference_degrees 6.59869
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.07911
+wandb:              direction_change/std_cosine_similarity 0.10422
+wandb:             direction_change/std_euclidean_distance 0.01177
+wandb:                direction_change/std_norm_difference 0.01772
+wandb:              direction_change/std_percentage_change 6556.71407
+wandb:                       dispersion/angular_dispersion 8.20564
+wandb:                        dispersion/dispersion_single 6.38154
+wandb:                           dispersion/mean from mean 10.67799
+wandb:                   dispersion/std_angular_dispersion 1.59829
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.55686
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:27_PageBlocks  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/8ifpe6f6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_124129-8ifpe6f6/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_124537-mmghar23
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:28_pendigits 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/mmghar23
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▅▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▃▅▆▇█████▇▇▇█▆▇▆▅▆▆▆▃▂▂▂▃
+wandb:                                             auc_roc ▂▄▁▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇████████████████▇▇▇▆█
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▇▇▇█
+wandb:              direction_change/max_cosine_similarity ██████████████████████████████████▇▅▄▃▂▁
+wandb:      direction_change/mean_angle_difference_degrees █▇▇▇▇▆▆▆▆▆▆▅▃▄▄▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▂▂▂▂▂▃▄▄▆▇
+wandb: direction_change/mean_angular_velocity_rad_per_step █▇▇▆▆▆▅▅▅▅▄▄▃▃▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂▂▄▅▆▇▆
+wandb:             direction_change/mean_cosine_similarity ▃▂▁▁▂▂▃▃▃▃▄▆▆▇▇▇▇███████████████▇▆▆▅▅▃▄▁
+wandb:            direction_change/mean_euclidean_distance ▃▅▆▆▇████▆▅▅▄▄▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▃▃▄▄█████▆▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▄████▄▄▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/min_cosine_similarity ▁▁▁▁▁▁▁▁▁▁▁▁▄▃▄▃▆▇▇▇██████▇██▇█▆██▇▆▇▇▇▄
+wandb:           direction_change/second_derivative_cosine █▁▄▄▃▄▃▃▄▄▃▂▃▂▅▂▄▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▅▅▅▆▅▄▇▄
+wandb:        direction_change/second_derivative_euclidean ▄▅▅▆▆██▅▄▆▁▂▂▁▃▂▂▂▂▂▃▃▂▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees █████▇▇▆▆▅▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▆▇▇█▇▇▆▆▅▄▄▃▃▃▄▂▂▃▂▂▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▂
+wandb:              direction_change/std_cosine_similarity █▇▇███▇▇▇▇▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▂▂
+wandb:             direction_change/std_euclidean_distance ▃▅▆▆▇███▇▇▆▅▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▂▂▄▄▄█▆▆▅▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▂▄▄█▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▂▁▁
+wandb:                       dispersion/angular_dispersion ▅▆▆▆▇▆▇███▅▅▄▄▃▂▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▂▁▁
+wandb:                        dispersion/dispersion_single ▄▆▄▇▅▄▂█▆█▇▇▄▆▅▅▅▅▄▄▄▂▂▃▂▂▂▂▂▂▂▂▁▂▂▁▂▁▁▁
+wandb:                           dispersion/mean from mean ▇▆▇▇▆▆█▆█▇█▇█▇▇▇▇█▆▇▇▆▆▇▆▆▆▆▆▆▆▅▆▅▅▄▂▃▂▁
+wandb:                   dispersion/std_angular_dispersion ▆▇▇▆▆█▆█▆█▃▃▂▃▂▂▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂
+wandb:                                               epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇████
+wandb:                                            f1_score ▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▂▃▃▃▄▇████▇▇▇▇▆▆▆▅▆▄▄▁▁▄
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 6.87715
+wandb:                                            Val Loss 3.10657
+wandb:                                              auc_pr 0.29814
+wandb:                                             auc_roc 0.94592
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.85247
+wandb:      direction_change/mean_angle_difference_degrees 58.29765
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.01749
+wandb:             direction_change/mean_cosine_similarity 0.49678
+wandb:            direction_change/mean_euclidean_distance 0.35054
+wandb:               direction_change/mean_norm_difference 0.06283
+wandb:             direction_change/mean_percentage_change 622.53698
+wandb:              direction_change/min_cosine_similarity -0.499
+wandb:           direction_change/second_derivative_cosine 0.00664
+wandb:        direction_change/second_derivative_euclidean -0.00396
+wandb:       direction_change/std_angle_difference_degrees 10.84384
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.23161
+wandb:              direction_change/std_cosine_similarity 0.15593
+wandb:             direction_change/std_euclidean_distance 0.04045
+wandb:                direction_change/std_norm_difference 0.04451
+wandb:              direction_change/std_percentage_change 2242.07142
+wandb:                       dispersion/angular_dispersion 10.66064
+wandb:                        dispersion/dispersion_single 7.55442
+wandb:                           dispersion/mean from mean 40.46836
+wandb:                   dispersion/std_angular_dispersion 1.73909
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.32051
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:28_pendigits  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/mmghar23
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_124537-mmghar23/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_125023-5ed2vv4n
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:29_Pima 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/5ed2vv4n
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▇▅▅▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▅▆▇▅▄▁▂▂▂▂▃▄▄▄▄▄▅▄▅▅▆▆▆▆▆▇▇▇██▇▆▇▇▇███▇▇
+wandb:                                             auc_roc ▁▅▆▅▄▁▁▃▃▂▃▃▅▄▅▅▅▅▆▆▆▆▇▇▇▇████▇▇▇▇▇▇█▇█▇
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▄▆█
+wandb:              direction_change/max_cosine_similarity ▇▇█▇▇▇███▇▇█▇██▇██▇█▇█▇▆█▅▆█▇▄▅▅▆▂▂▃▁▄▂▆
+wandb:      direction_change/mean_angle_difference_degrees ▃▃▃▃▃▄▄▄▆▆▆▆▆▅▅▆▆▅▄▄▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▂▂▅▅█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▃▂▂▃▃▄▅▅▆▅▆▇▅▄▅▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂▂▂▃█
+wandb:             direction_change/mean_cosine_similarity ▆██▇▇▁▃▁▃▃▄▄▄▅▅▆▅▅▆▆▇▇▇▇▇█▇████▇███▇▇▆▅▄
+wandb:            direction_change/mean_euclidean_distance ▂▂▂▂▃▄▅▇██▇▇█▆▇▇▆▆▆▇▆▆▆▆▆▆▅▅▄▄▃▃▃▃▃▂▂▂▁▁
+wandb:               direction_change/mean_norm_difference ▂▂▂▄▄▅██▇▆▇▇▆▆▆▅▆▆▅▆▅▅▄▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▁▁▂▃▂▆▃▂▂▂▂▃▂▂▂▃▃▅▃▁▃▂▃▃█▂▂▁▁▁▂▁▂▂▂▂▂▃▃▃
+wandb:              direction_change/min_cosine_similarity ██▇▇▇▁▄▆▄▆▇██████████████████████████▇▇▇
+wandb:           direction_change/second_derivative_cosine ▁▃▄▄▅█▅▄▂▃▁▂▆▇▇▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▅▄▅▅▅▅
+wandb:        direction_change/second_derivative_euclidean ▄▄▄▃▄▅▄▃▇█▄▁▁▂▅▁▁▁▂▃▂▂▂▃▁▂▃▂▃▃▂▂▂▃▂▂▃▃▃▃
+wandb:       direction_change/std_angle_difference_degrees ▂▃▄▄▄▇▇███▆▅▅▅▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▂▂▂▂▂▄
+wandb:  direction_change/std_angular_velocity_rad_per_step ▂▁▂▅▄▆▃▇▄▆▄▅▄█▃▃▄▄▄▂▃▂▂▃▃▂▂▁▁▁▁▁▁▁▂▁▁▂▁▂
+wandb:              direction_change/std_cosine_similarity ▁▁▂▃▃█▆▇▆▇▅▆▄▄▃▃▂▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃
+wandb:             direction_change/std_euclidean_distance ▁▂▂▂▂▂▂▃▄▆▆███▆▅▅▄▄▄▄▄▄▄▄▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁
+wandb:                direction_change/std_norm_difference ▂▂▃▂▄█▅▅▆▅█▅▅▅▅▃▅▄▃▃▃▃▂▃▃▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▁▁▆▃▂▁█▁▁▃▁▂▁▁▇▁▁▄▂▁▁▁▁▆▃▁▁▂▁▁▁▁▁▁▁▂
+wandb:                       dispersion/angular_dispersion ▄▃▅▇▆▆▅▆▆▅▆▅▅▃▅▅▅▄▅▅▄▄▄▃▁▂▆▆▇▇▇▆▆▅▅▇██▆▄
+wandb:                        dispersion/dispersion_single ▃▃▄▂▄▄▅▆▅▄▄▅▄▄▄▄▄▅▄▃▅▄▄▅▃▁▁▅▅▆█▄▆▅▅█▂▂▄▅
+wandb:                           dispersion/mean from mean ▆▇▆▇▇▆▇█▄▄▄▅▅▅▅█▇█▇▇▇▇▆██▅▆▅▅▃▄▄▅▆▅▆▅▄▅▁
+wandb:                   dispersion/std_angular_dispersion ▂▂▅▅▂▄▃▂▃▄▃▄▄▄▇▇▅▃▃▂▂▇▆▂▂▁▂▃▁▃▃▄▄▃▄██▅▆▆
+wandb:                                               epoch ▁▁▁▁▂▂▂▂▂▃▃▃▄▄▄▄▄▄▄▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇▇█████
+wandb:                                            f1_score ▄▆▆▃▄▁▁▄▃▃▄▅▄▅▃▅▅▆▇▆▅▆▆▅▆▇▇▇▇█▆▇▇▇███▇▇█
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 0.97767
+wandb:                                            Val Loss 0.17729
+wandb:                                              auc_pr 0.74924
+wandb:                                             auc_roc 0.71912
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.99706
+wandb:      direction_change/mean_angle_difference_degrees 13.82567
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.2413
+wandb:             direction_change/mean_cosine_similarity 0.96614
+wandb:            direction_change/mean_euclidean_distance 0.06319
+wandb:               direction_change/mean_norm_difference 0.01708
+wandb:             direction_change/mean_percentage_change 153.24098
+wandb:              direction_change/min_cosine_similarity 0.82125
+wandb:           direction_change/second_derivative_cosine 0.00014
+wandb:        direction_change/second_derivative_euclidean 8e-05
+wandb:       direction_change/std_angle_difference_degrees 4.59791
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.10006
+wandb:              direction_change/std_cosine_similarity 0.02244
+wandb:             direction_change/std_euclidean_distance 0.01473
+wandb:                direction_change/std_norm_difference 0.01167
+wandb:              direction_change/std_percentage_change 1901.42133
+wandb:                       dispersion/angular_dispersion 19.98587
+wandb:                        dispersion/dispersion_single 19.21385
+wandb:                           dispersion/mean from mean 63.50625
+wandb:                   dispersion/std_angular_dispersion 2.23746
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.67473
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:29_Pima  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/5ed2vv4n
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_125023-5ed2vv4n/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_125055-jbjbzu97
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:2_annthyroid 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/jbjbzu97
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▆▅▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▆▅▅▄▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▆▇▇▇▆▇▇████▇▆▅▄▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▁▂▂▁
+wandb:                                             auc_roc █▇▆▇▇██████▇▇▇▆▅▅▄▄▃▃▄▃▃▃▃▃▃▃▂▂▂▁▂▁▁▂▁▁▁
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▅▅▅▅█
+wandb:              direction_change/max_cosine_similarity ███████████████████████████████▇█▇▇▇▇█▃▁
+wandb:      direction_change/mean_angle_difference_degrees ▄▃▃▂▂▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▄▄▆▆▆▆▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▅▃▃▂▂▂▂▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▃▃▃▄▆█
+wandb:             direction_change/mean_cosine_similarity ▄▆▆▆▆▇▇▇▇███████████████████████▇▇▇▇▆▄▄▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▃▃▄▄▄▅▆█▇▇▇▇▇▇▆▅▅▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▂▂▃▃▄▅▆▆█▅▅▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▂▃▃▂██▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/min_cosine_similarity ▃▃▃▃▃▂▁▁▁▂▃▅▅▇▆▇▆▄▇████████▇▇▇▅▄▇▆▇▂▅▄▃▃
+wandb:           direction_change/second_derivative_cosine █▃▅▄▄▄▅▃▄▅▃▃▁▁▂▂▄▄▄▄▄▄▄▄▄▄▅▄▄▅▄▄▅▅▅▆▆▅▇▄
+wandb:        direction_change/second_derivative_euclidean ▇▅▇▆▅█▅▆▆▅▅▅▅▁▃▄▅▄▅▅▅▅▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:       direction_change/std_angle_difference_degrees ██▇██████▇▇▄▄▃▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▅▄▅▅
+wandb:  direction_change/std_angular_velocity_rad_per_step ▇█▇▇▇▆▆█▇▆▇▇█▄▄▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▃▄▄▃▄▄▂
+wandb:              direction_change/std_cosine_similarity █▇▇▇▇▇████▇▆▄▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▄▃▄▅▆▄▅▇▆
+wandb:             direction_change/std_euclidean_distance ▃▃▅▆▆▇████▇▇▇▇▇█▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▄▃▃█▄▇▇▆█▅▅▇▆▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▂▂█▂▃▃▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁
+wandb:                       dispersion/angular_dispersion ▅▅▅▅▆▆▆▆▄█▆▅▄▃▃▆▆▆▆▄▅▅▄▅▄▄▄▃▃▃▃▃▃▃▃▂▂▂▂▁
+wandb:                        dispersion/dispersion_single ▇▇▆▆▆▆▇▅▅▇▆▇▂█▆▅▇█▅▇▄▆▆▆▆▆▄▅▇▂▄▆▃▄▂▁▃▇▂▁
+wandb:                           dispersion/mean from mean ▄▃▂▁▂▂▂▃▃▅▇█▆▇▇███▇▇▇▇▇▇▇█▇▇▇▇▇▆▇▆▆▆▃▃▄▁
+wandb:                   dispersion/std_angular_dispersion ▁▁▃▂▂▂▂▃█▆▅▂▅▄▂▂▃▄▄▂▃▃▂▄▄▃▄▆▆▅▄▄▄▃▄▃▂▂▅▄
+wandb:                                               epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇█
+wandb:                                            f1_score ▄▇▆▇▇▆▇▇█▇█████▇▅▄▄▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▂
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 2.06419
+wandb:                                            Val Loss 0.50168
+wandb:                                              auc_pr 0.29649
+wandb:                                             auc_roc 0.59989
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.79934
+wandb:      direction_change/mean_angle_difference_degrees 69.95871
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.22101
+wandb:             direction_change/mean_cosine_similarity 0.31468
+wandb:            direction_change/mean_euclidean_distance 0.27106
+wandb:               direction_change/mean_norm_difference 0.07636
+wandb:             direction_change/mean_percentage_change 488.47101
+wandb:              direction_change/min_cosine_similarity 0.22965
+wandb:           direction_change/second_derivative_cosine -0.0081
+wandb:        direction_change/second_derivative_euclidean -0.00465
+wandb:       direction_change/std_angle_difference_degrees 16.4419
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.09749
+wandb:              direction_change/std_cosine_similarity 0.25174
+wandb:             direction_change/std_euclidean_distance 0.08627
+wandb:                direction_change/std_norm_difference 0.0331
+wandb:              direction_change/std_percentage_change 670.77377
+wandb:                       dispersion/angular_dispersion 16.90568
+wandb:                        dispersion/dispersion_single 7.66109
+wandb:                           dispersion/mean from mean 18.85821
+wandb:                   dispersion/std_angular_dispersion 6.34091
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.28652
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:2_annthyroid  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/jbjbzu97
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_125055-jbjbzu97/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_125538-if5nhdai
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:30_satellite 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/if5nhdai
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▇▅▅▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▅▅▅▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▇█▄▃▁▄▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇████████▇▇▇▇▇▇▇▇▇▆▇
+wandb:                                             auc_roc ▆▅▄▄▁▆▅▅▆▆▆▆▆▆▆▆▆▆▇███████▇▇▇▇█▇▇▇▇▇▅▆█▆
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▆▇▇█
+wandb:              direction_change/max_cosine_similarity ███████████████████████▇██████████▇▅▄▃▂▁
+wandb:      direction_change/mean_angle_difference_degrees ▄▃▃▄▄▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▂▂▃▃▅▆▇▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▄▃▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▃▃▃▄▆▇▆▆▇▇█
+wandb:             direction_change/mean_cosine_similarity ▅▅▆▅▅▅▆▆▆▇▇▇█████████████▇▇▇▇▇▇▇▆▆▅▄▃▃▃▁
+wandb:            direction_change/mean_euclidean_distance ▂▂▄▅▇▇██▇▇▇▇▆▆▆▆▄▄▄▄▃▃▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▄█▇████▇▅▄▄▄▃▃▂▂▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▃▃▃▃▂▂▂▂▂▂▁▁▁▂▁▂▂▁▁▁▂▂▁▂▂▂▂▁▂▂▁▃▃▂▄▄▄██▆
+wandb:              direction_change/min_cosine_similarity ▃▃▄▃▂▁▂▃▅▆▆▄▅▁▅▇▆▆▇████▇██▇▇▇█▇▇▇▇▇▅▆▆▆▅
+wandb:           direction_change/second_derivative_cosine ▇█▆▅▄▃▆▂▁▃▅▄▃▄▄▄▄▄▄▄▄▄▄▄▄▅▄▄▄▅▄▄▅▅▅▄▄▆▅▄
+wandb:        direction_change/second_derivative_euclidean ▆█▅▇█▂▆▁▁▁▃▁▁▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+wandb:       direction_change/std_angle_difference_degrees ▆▆▆▆▇█▇▇▆▆▅▄▄▂▂▂▂▂▂▁▁▁▂▁▁▂▂▃▃▃▃▃▃▃▃▃▃▃▃▂
+wandb:  direction_change/std_angular_velocity_rad_per_step ▄▆▅▇▆▆█▆▆▄▃▃▄▃▃▂▂▂▂▂▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▂▂▁
+wandb:              direction_change/std_cosine_similarity ▆▆▆▆██▆▆▅▅▄▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▄▄▃
+wandb:             direction_change/std_euclidean_distance ▂▂▃▃▅▆▇███▇▆▅▄▄▄▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▁▂▃▄▇▅▆▆█▄▃▃▄▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁█▁▁▁▁
+wandb:                       dispersion/angular_dispersion ▅▅▅▅▆▇██▇▇▆▆▆▆▅▅▅▄▄▃▃▃▃▃▃▂▂▃▄▄▄▄▄▄▄▃▂▂▂▁
+wandb:                        dispersion/dispersion_single ▄▆▄▄▆█▃▃█▆▆▅▄▄▃▃▂▃▃▃▃▃▂▂▂▃▃▃▄▃▃▃▃▃▂▁▁▁▁▁
+wandb:                           dispersion/mean from mean ▇▇█▇▇▆▇█▇▆▇█▇▇▇▇████▇▇▇▇▇▇▇▇▇▇▇▇▇▄▄▃▃▂▁▁
+wandb:                   dispersion/std_angular_dispersion ▄▅▅▄▆▆█▆▆▇▄▃▃▂▂▂▂▂▂▁▂▁▁▁▁▂▂▂▂▂▂▁▂▂▁▁▁▁▁▁
+wandb:                                               epoch ▁▁▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇▇████████
+wandb:                                            f1_score ▃▃▄▁▂▄▅▄▅▅▅▄▄▄▅▆▆▇▇▇██████████▇▇▇▇▆▆▇▅▅▄
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 12.732
+wandb:                                            Val Loss 2.74868
+wandb:                                              auc_pr 0.79426
+wandb:                                             auc_roc 0.717
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.81601
+wandb:      direction_change/mean_angle_difference_degrees 56.2054
+wandb: direction_change/mean_angular_velocity_rad_per_step 0.98097
+wandb:             direction_change/mean_cosine_similarity 0.553
+wandb:            direction_change/mean_euclidean_distance 0.40036
+wandb:               direction_change/mean_norm_difference 0.04545
+wandb:             direction_change/mean_percentage_change 559.16523
+wandb:              direction_change/min_cosine_similarity 0.44873
+wandb:           direction_change/second_derivative_cosine 9e-05
+wandb:        direction_change/second_derivative_euclidean 8e-05
+wandb:       direction_change/std_angle_difference_degrees 4.04383
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.0669
+wandb:              direction_change/std_cosine_similarity 0.05752
+wandb:             direction_change/std_euclidean_distance 0.00715
+wandb:                direction_change/std_norm_difference 0.01649
+wandb:              direction_change/std_percentage_change 2318.12382
+wandb:                       dispersion/angular_dispersion 6.62327
+wandb:                        dispersion/dispersion_single 6.94832
+wandb:                           dispersion/mean from mean 26.19089
+wandb:                   dispersion/std_angular_dispersion 0.64788
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.65029
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:30_satellite  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/if5nhdai
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_125538-if5nhdai/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_125920-ncsvb0th
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:31_satimage-2 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/ncsvb0th
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                          Train Loss █▆▅▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                            Val Loss █▇▆▅▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              auc_pr ▁▁▁▁▁▁▁▁▂▃▄▂▄▄▃▅▄▄▅▄▄▅▅▅████████████████
+wandb:                                             auc_roc ▄▁▁▅▂▃▆▅▆▆▇▇▇▇▇▇▇▇██████████████████████
+wandb:                                       current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▅▆▇▇▇█
+wandb:              direction_change/max_cosine_similarity ███████████████████████████████████▇▇▆▄▁
+wandb:      direction_change/mean_angle_difference_degrees ▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▃▄▅▇▇█
+wandb: direction_change/mean_angular_velocity_rad_per_step ▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▃▃▄▇█
+wandb:             direction_change/mean_cosine_similarity ▆▆▇▇▇▇▇▇▇▇███████████████████████▇▇▆▆▆▃▁
+wandb:            direction_change/mean_euclidean_distance ▁▂▅▆▇█▇▇▇▆▅▅▅▅▄▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:               direction_change/mean_norm_difference ▂▄▄▄▆▆▆▇▇▇██▇▆▆▆▄▄▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:             direction_change/mean_percentage_change ▆▅▅▅▄▄▃▂▃▅▃▃▃▁▁▁▁▂▂▂▁▂▂▄▃▃▂▆▇▃▆▄▅▅█▇▇▆██
+wandb:              direction_change/min_cosine_similarity ▂▁▁▁▁▂▅▇▅▄▇▇██████████▇██▇▇▇▇▇▇▇▇▆▅▅▃▄▄▂
+wandb:           direction_change/second_derivative_cosine ▄▆▁▄▃▄▄▄▄▂▁▆▂▅▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆▅▅▅▆▅▇█▅▃▆▆
+wandb:        direction_change/second_derivative_euclidean ▆▇███▅▆▁▂▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:       direction_change/std_angle_difference_degrees ██▇▇▇▆▅▅▄▄▄▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃
+wandb:  direction_change/std_angular_velocity_rad_per_step ▇▄█▄▆▅▅▅▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▂▂▂▂▁
+wandb:              direction_change/std_cosine_similarity ▇█▇▆▆▅▆▅▄▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▂▂▂▂▂▃▃▄▃▄▄▃▄▄
+wandb:             direction_change/std_euclidean_distance ▂▂▃▄▅▅▅▇███▆▆▅▅▄▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                direction_change/std_norm_difference ▃▄▃▅▅▆▅▇▅▇▅▆▇▆▆▅▅█▄▄▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:              direction_change/std_percentage_change ▂▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁█▁▂▁▂▁▁▂▁
+wandb:                       dispersion/angular_dispersion ▇█▇▇█▇▇▇██▆▇▆▆▆▆▆▅▅▅▄▃▃▃▂▂▂▂▂▃▂▂▂▂▁▁▁▂▁▁
+wandb:                        dispersion/dispersion_single ▆▄▇▅▆▇█▅▄▄▅▅▅▄▅▄▄▃▃▂▃▂▂▂▂▂▃▂▂▂▂▂▁▂▁▁▁▂▂▂
+wandb:                           dispersion/mean from mean ▇▇▇▇▇█▇██▇██▇▇███████▇██▇███▇▇▇▇▇▇▇▄▃▃▁▁
+wandb:                   dispersion/std_angular_dispersion ▇▇▆▄▇▆██▃▂▁▁▂▂▂▂▁▁▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▂▂▄▅
+wandb:                                               epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇████
+wandb:                                            f1_score ▇▂▁▂▁▂▂▃▂▂▃▃▄▄▃▄▅▅▅▅▅▅▄▇▇▇▇▇▇▇██████▇▇▇▇
+wandb:                                       learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                          Train Loss 14.3703
+wandb:                                            Val Loss 3.25268
+wandb:                                              auc_pr 0.9201
+wandb:                                             auc_roc 0.97923
+wandb:                                       current_sigma 1.48625
+wandb:              direction_change/max_cosine_similarity 0.36614
+wandb:      direction_change/mean_angle_difference_degrees 85.77369
+wandb: direction_change/mean_angular_velocity_rad_per_step 1.49703
+wandb:             direction_change/mean_cosine_similarity 0.07246
+wandb:            direction_change/mean_euclidean_distance 1.14465
+wandb:               direction_change/mean_norm_difference 0.16044
+wandb:             direction_change/mean_percentage_change 907.43528
+wandb:              direction_change/min_cosine_similarity -0.47707
+wandb:           direction_change/second_derivative_cosine 0.0007
+wandb:        direction_change/second_derivative_euclidean 0.00243
+wandb:       direction_change/std_angle_difference_degrees 5.13988
+wandb:  direction_change/std_angular_velocity_rad_per_step 0.15386
+wandb:              direction_change/std_cosine_similarity 0.08731
+wandb:             direction_change/std_euclidean_distance 0.10042
+wandb:                direction_change/std_norm_difference 0.04761
+wandb:              direction_change/std_percentage_change 3177.18119
+wandb:                       dispersion/angular_dispersion 7.28413
+wandb:                        dispersion/dispersion_single 11.51243
+wandb:                           dispersion/mean from mean 22.1051
+wandb:                   dispersion/std_angular_dispersion 2.99104
+wandb:                                               epoch 500
+wandb:                                            f1_score 0.87324
+wandb:                                       learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_target--dataset:31_satimage-2  at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/ncsvb0th
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_125920-ncsvb0th/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_130344-zewpd60w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_target--dataset:32_shuttle 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Annealing%20with%20bigger%20model/runs/zewpd60w
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 7399476.0 ON cn-l001 CANCELLED AT 2025-08-04T13:15:25 ***
+slurmstepd: error: *** JOB 7399476 ON cn-l001 CANCELLED AT 2025-08-04T13:15:25 ***
+slurmstepd: error: container_p_join: open failed for /var/opt/slurm/localstorage/7399476/.ns: No such file or directory
+slurmstepd: error: container_g_join(7399476): No such file or directory

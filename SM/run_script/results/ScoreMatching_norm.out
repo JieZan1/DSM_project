@@ -1,0 +1,666 @@
+Dataset: 10_cover
+Best f1: 0.7219827586206896
+Best auc: 0.9484643352379043
+Annealing type  : ['exponential']
+f1_list : [0.7219827586206896]
+auc_list: [0.9484643352379043]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 10_cover
+Best f1: 0.22844827586206898
+Best auc: 0.790150092861757
+Annealing type  : ['exponential']
+f1_list : [0.22844827586206898]
+auc_list: [0.790150092861757]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 10_cover
+Best f1: 0.0625
+Best auc: 0.7766006906158112
+Annealing type  : ['exponential']
+f1_list : [0.0625]
+auc_list: [0.7766006906158112]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 11_donors
+Best f1: 0.7857634112792297
+Best auc: 0.9667700051209426
+Annealing type  : ['exponential']
+f1_list : [0.7857634112792297]
+auc_list: [0.9667700051209426]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 12_fault
+Best f1: 0.524517087667162
+Best auc: 0.532265246717696
+Annealing type  : ['exponential']
+f1_list : [0.524517087667162]
+auc_list: [0.532265246717696]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 13_fraud
+Best f1: 0.2391304347826087
+Best auc: 0.5175008973032118
+Annealing type  : ['exponential']
+f1_list : [0.2391304347826087]
+auc_list: [0.5175008973032118]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 14_glass
+Best f1: 0.34
+Best auc: 0.8908631578947368
+Annealing type  : ['exponential']
+f1_list : [0.34]
+auc_list: [0.8908631578947368]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 15_Hepatitis
+Best f1: 0.18518518518518517
+Best auc: 0.28921005333097616
+Annealing type  : ['exponential']
+f1_list : [0.18518518518518517]
+auc_list: [0.28921005333097616]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 16_http
+Best f1: 0.9591836734693877
+Best auc: 0.9999770529045285
+Annealing type  : ['exponential']
+f1_list : [0.9591836734693877]
+auc_list: [0.9999770529045285]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 17_InternetAds
+Best f1: 0.296195652173913
+Best auc: 0.48056674103498936
+Annealing type  : ['exponential']
+f1_list : [0.296195652173913]
+auc_list: [0.48056674103498936]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 18_Ionosphere
+Best f1: 0.4896755162241888
+Best auc: 0.5683412204012156
+Annealing type  : ['exponential']
+f1_list : [0.4896755162241888]
+auc_list: [0.5683412204012156]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 19_landsat
+Best f1: 0.25131282820705175
+Best auc: 0.41420027684302496
+Annealing type  : ['exponential']
+f1_list : [0.25131282820705175]
+auc_list: [0.41420027684302496]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 1_ALOI
+Best f1: 0.055039787798408485
+Best auc: 0.48719675604538254
+Annealing type  : ['exponential']
+f1_list : [0.055039787798408485]
+auc_list: [0.48719675604538254]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 20_letter
+Best f1: 0.13
+Best auc: 0.48912
+Annealing type  : ['exponential']
+f1_list : [0.13]
+auc_list: [0.48912]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 21_Lymphography
+Best f1: 0.0
+Best auc: 0.11709838736865762
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.11709838736865762]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 22_magic.gamma
+Best f1: 0.5841806220095693
+Best auc: 0.5950527239204962
+Annealing type  : ['exponential']
+f1_list : [0.5841806220095693]
+auc_list: [0.5950527239204962]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 23_mammography
+Best f1: 0.057692307692307696
+Best auc: 0.28769139210908123
+Annealing type  : ['exponential']
+f1_list : [0.057692307692307696]
+auc_list: [0.28769139210908123]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 24_mnist
+Best f1: 0.24714285714285714
+Best auc: 0.6368056877923584
+Annealing type  : ['exponential']
+f1_list : [0.24714285714285714]
+auc_list: [0.6368056877923584]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 25_musk
+Best f1: 0.5567010309278351
+Best auc: 0.7026367560878966
+Annealing type  : ['exponential']
+f1_list : [0.5567010309278351]
+auc_list: [0.7026367560878966]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 26_optdigits
+Best f1: 0.2866666666666667
+Best auc: 0.7229898670877746
+Annealing type  : ['exponential']
+f1_list : [0.2866666666666667]
+auc_list: [0.7229898670877746]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 27_PageBlocks
+Best f1: 0.41568627450980394
+Best auc: 0.5905149769862881
+Annealing type  : ['exponential']
+f1_list : [0.41568627450980394]
+auc_list: [0.5905149769862881]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 28_pendigits
+Best f1: 0.00641025641025641
+Best auc: 0.189426227629981
+Annealing type  : ['exponential']
+f1_list : [0.00641025641025641]
+auc_list: [0.189426227629981]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 29_Pima
+Best f1: 0.5806451612903226
+Best auc: 0.5348691870419834
+Annealing type  : ['exponential']
+f1_list : [0.5806451612903226]
+auc_list: [0.5348691870419834]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 2_annthyroid
+Best f1: 0.21348314606741572
+Best auc: 0.5523007356915467
+Annealing type  : ['exponential']
+f1_list : [0.21348314606741572]
+auc_list: [0.5523007356915467]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 30_satellite
+Best f1: 0.5456777996070727
+Best auc: 0.6615224503726019
+Annealing type  : ['exponential']
+f1_list : [0.5456777996070727]
+auc_list: [0.6615224503726019]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 31_satimage-2
+Best f1: 0.676056338028169
+Best auc: 0.9354501046755059
+Annealing type  : ['exponential']
+f1_list : [0.676056338028169]
+auc_list: [0.9354501046755059]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 32_shuttle
+Best f1: 0.876103674166904
+Best auc: 0.9464727080772011
+Annealing type  : ['exponential']
+f1_list : [0.876103674166904]
+auc_list: [0.9464727080772011]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 33_skin
+Best f1: 0.4005212858384014
+Best auc: 0.6944614138220635
+Annealing type  : ['exponential']
+f1_list : [0.4005212858384014]
+auc_list: [0.6944614138220635]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 34_smtp
+Best f1: 0.0
+Best auc: 0.3268390472760395
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.3268390472760395]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 35_SpamBase
+Best f1: 0.5229303156640858
+Best auc: 0.43479344621949473
+Annealing type  : ['exponential']
+f1_list : [0.5229303156640858]
+auc_list: [0.43479344621949473]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 36_speech
+Best f1: 0.03278688524590164
+Best auc: 0.48122394726610185
+Annealing type  : ['exponential']
+f1_list : [0.03278688524590164]
+auc_list: [0.48122394726610185]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 37_Stamps
+Best f1: 0.06329113924050633
+Best auc: 0.4678327246766798
+Annealing type  : ['exponential']
+f1_list : [0.06329113924050633]
+auc_list: [0.4678327246766798]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 38_thyroid
+Best f1: 0.23655913978494625
+Best auc: 0.5846094476310757
+Annealing type  : ['exponential']
+f1_list : [0.23655913978494625]
+auc_list: [0.5846094476310757]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 39_vertebral
+Best f1: 0.0
+Best auc: 0.20139363602284505
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.20139363602284505]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 3_backdoor
+Best f1: 0.8640065146579805
+Best auc: 0.9705394288280427
+Annealing type  : ['exponential']
+f1_list : [0.8640065146579805]
+auc_list: [0.9705394288280427]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 40_vowels
+Best f1: 0.12
+Best auc: 0.3607112375533428
+Annealing type  : ['exponential']
+f1_list : [0.12]
+auc_list: [0.3607112375533428]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 41_Waveform
+Best f1: 0.03
+Best auc: 0.39345302214242966
+Annealing type  : ['exponential']
+f1_list : [0.03]
+auc_list: [0.39345302214242966]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 42_WBC
+Best f1: 0.8260869565217391
+Best auc: 0.9898368425849968
+Annealing type  : ['exponential']
+f1_list : [0.8260869565217391]
+auc_list: [0.9898368425849968]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 43_WDBC
+Best f1: 0.0
+Best auc: 0.03636525295634392
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.03636525295634392]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 44_Wilt
+Best f1: 0.23735408560311283
+Best auc: 0.7706548940068267
+Annealing type  : ['exponential']
+f1_list : [0.23735408560311283]
+auc_list: [0.7706548940068267]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 45_wine
+Best f1: 0.0
+Best auc: 0.09781354477943133
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.09781354477943133]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 46_WPBC
+Best f1: 0.3983050847457627
+Best auc: 0.49873546898571297
+Annealing type  : ['exponential']
+f1_list : [0.3983050847457627]
+auc_list: [0.49873546898571297]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 47_yeast
+Best f1: 0.5739644970414202
+Best auc: 0.590800369469553
+Annealing type  : ['exponential']
+f1_list : [0.5739644970414202]
+auc_list: [0.590800369469553]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 4_breastw
+Best f1: 0.4789156626506024
+Best auc: 0.4895119399754707
+Annealing type  : ['exponential']
+f1_list : [0.4789156626506024]
+auc_list: [0.4895119399754707]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 5_campaign
+Best f1: 0.453448275862069
+Best auc: 0.7076658518037687
+Annealing type  : ['exponential']
+f1_list : [0.453448275862069]
+auc_list: [0.7076658518037687]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 6_cardio
+Best f1: 0.14772727272727273
+Best auc: 0.6089576233923271
+Annealing type  : ['exponential']
+f1_list : [0.14772727272727273]
+auc_list: [0.6089576233923271]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 7_Cardiotocography
+Best f1: 0.6201716738197425
+Best auc: 0.7572711362973458
+Annealing type  : ['exponential']
+f1_list : [0.6201716738197425]
+auc_list: [0.7572711362973458]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 8_celeba
+Best f1: 0.1875589066918002
+Best auc: 0.6595143428899187
+Annealing type  : ['exponential']
+f1_list : [0.1875589066918002]
+auc_list: [0.6595143428899187]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 9_census
+Best f1: 0.014511447920025799
+Best auc: 0.4142809174992752
+Annealing type  : ['exponential']
+f1_list : [0.014511447920025799]
+auc_list: [0.4142809174992752]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 10_cover
+Best f1: 0.04956896551724138
+Best auc: 0.595784657483516
+Annealing type  : ['exponential']
+f1_list : [0.04956896551724138]
+auc_list: [0.595784657483516]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 11_donors
+Best f1: 0.0202888583218707
+Best auc: 0.5020616964352373
+Annealing type  : ['exponential']
+f1_list : [0.0202888583218707]
+auc_list: [0.5020616964352373]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 12_fault
+Best f1: 0.6225854383358098
+Best auc: 0.5924201161520758
+Annealing type  : ['exponential']
+f1_list : [0.6225854383358098]
+auc_list: [0.5924201161520758]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 13_fraud
+Best f1: 0.11956521739130435
+Best auc: 0.7283993853037414
+Annealing type  : ['exponential']
+f1_list : [0.11956521739130435]
+auc_list: [0.7283993853037414]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 14_glass
+Best f1: 0.2
+Best auc: 0.6989473684210527
+Annealing type  : ['exponential']
+f1_list : [0.2]
+auc_list: [0.6989473684210527]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 15_Hepatitis
+Best f1: 0.30246913580246915
+Best auc: 0.4826600665900586
+Annealing type  : ['exponential']
+f1_list : [0.30246913580246915]
+auc_list: [0.4826600665900586]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 16_http
+Best f1: 0.0
+Best auc: 0.43615769735731413
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.43615769735731413]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 17_InternetAds
+Best f1: 0.33152173913043476
+Best auc: 0.5280445665777875
+Annealing type  : ['exponential']
+f1_list : [0.33152173913043476]
+auc_list: [0.5280445665777875]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 18_Ionosphere
+Best f1: 0.415929203539823
+Best auc: 0.410840485166074
+Annealing type  : ['exponential']
+f1_list : [0.415929203539823]
+auc_list: [0.410840485166074]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 19_landsat
+Best f1: 0.20705176294073518
+Best auc: 0.3982459256523264
+Annealing type  : ['exponential']
+f1_list : [0.20705176294073518]
+auc_list: [0.3982459256523264]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 1_ALOI
+Best f1: 0.0610079575596817
+Best auc: 0.47068300260877705
+Annealing type  : ['exponential']
+f1_list : [0.0610079575596817]
+auc_list: [0.47068300260877705]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 20_letter
+Best f1: 0.06
+Best auc: 0.52012
+Annealing type  : ['exponential']
+f1_list : [0.06]
+auc_list: [0.52012]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 21_Lymphography
+Best f1: 0.0
+Best auc: 0.5111535652076192
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.5111535652076192]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 22_magic.gamma
+Best f1: 0.4173145933014354
+Best auc: 0.44419274959765465
+Annealing type  : ['exponential']
+f1_list : [0.4173145933014354]
+auc_list: [0.44419274959765465]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 23_mammography
+Best f1: 0.015384615384615385
+Best auc: 0.5712573774879213
+Annealing type  : ['exponential']
+f1_list : [0.015384615384615385]
+auc_list: [0.5712573774879213]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 24_mnist
+Best f1: 0.32285714285714284
+Best auc: 0.6211290723185826
+Annealing type  : ['exponential']
+f1_list : [0.32285714285714284]
+auc_list: [0.6211290723185826]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 25_musk
+Best f1: 0.0
+Best auc: 0.5655991268743352
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.5655991268743352]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 26_optdigits
+Best f1: 0.013333333333333334
+Best auc: 0.6088669561784446
+Annealing type  : ['exponential']
+f1_list : [0.013333333333333334]
+auc_list: [0.6088669561784446]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 27_PageBlocks
+Best f1: 0.30196078431372547
+Best auc: 0.6098894699215205
+Annealing type  : ['exponential']
+f1_list : [0.30196078431372547]
+auc_list: [0.6098894699215205]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 28_pendigits
+Best f1: 0.02564102564102564
+Best auc: 0.27405135079397813
+Annealing type  : ['exponential']
+f1_list : [0.02564102564102564]
+auc_list: [0.27405135079397813]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 29_Pima
+Best f1: 0.5564516129032258
+Best auc: 0.5234701390315731
+Annealing type  : ['exponential']
+f1_list : [0.5564516129032258]
+auc_list: [0.5234701390315731]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 2_annthyroid
+Best f1: 0.20411985018726592
+Best auc: 0.5974653645139795
+Annealing type  : ['exponential']
+f1_list : [0.20411985018726592]
+auc_list: [0.5974653645139795]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 30_satellite
+Best f1: 0.5235756385068763
+Best auc: 0.6128668728686284
+Annealing type  : ['exponential']
+f1_list : [0.5235756385068763]
+auc_list: [0.6128668728686284]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 31_satimage-2
+Best f1: 0.0
+Best auc: 0.42005592522335683
+Annealing type  : ['exponential']
+f1_list : [0.0]
+auc_list: [0.42005592522335683]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+
+Dataset: 10_cover
+Best f1: 0.010775862068965518
+Best auc: 0.506743919782478
+Annealing type  : ['exponential']
+f1_list : [0.010775862068965518]
+auc_list: [0.506743919782478]
+best_sigma_f1 : exponential
+best_sigma_auc: exponential
+

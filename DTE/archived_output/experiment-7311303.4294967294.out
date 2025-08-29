@@ -1,0 +1,189 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+subsampling for dataset 10_cover...
+{'Samples': 200000, 'Features': 10, 'Anomalies': np.int64(1930), 'Anomalies Ratio(%)': np.float64(0.97)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 38.605974168091315, Val Loss: 34.235488940823465
+Epoch 5, Fold 0, Train Loss: 33.54657351093709, Val Loss: 31.563634835520098
+Epoch 10, Fold 0, Train Loss: 32.90393171410649, Val Loss: 31.397936261084773
+Epoch 15, Fold 0, Train Loss: 32.48572545525713, Val Loss: 30.889870637462984
+Epoch 20, Fold 0, Train Loss: 32.3197182537378, Val Loss: 30.583235008485854
+Epoch 25, Fold 0, Train Loss: 32.085704169739806, Val Loss: 30.88199136795536
+Epoch 30, Fold 0, Train Loss: 31.910607804380895, Val Loss: 30.284093087719334
+Epoch 35, Fold 0, Train Loss: 31.797995970532504, Val Loss: 30.228109876571164
+Epoch 40, Fold 0, Train Loss: 31.820444628222873, Val Loss: 30.456397142717915
+Epoch 45, Fold 0, Train Loss: 31.612793628689545, Val Loss: 30.304359485257056
+Epoch 50, Fold 0, Train Loss: 31.659079455327102, Val Loss: 30.281789767357612
+Epoch 55, Fold 0, Train Loss: 31.582396611342435, Val Loss: 30.224266144537157
+Epoch 60, Fold 0, Train Loss: 31.453358894601017, Val Loss: 30.412378317309965
+Epoch 65, Fold 0, Train Loss: 31.463749551734523, Val Loss: 30.039497320113643
+Epoch 70, Fold 0, Train Loss: 31.46465385702221, Val Loss: 30.163599211169828
+Epoch 75, Fold 0, Train Loss: 31.369122797380847, Val Loss: 29.820801015054027
+Epoch 80, Fold 0, Train Loss: 31.256410133096608, Val Loss: 29.950389720547584
+Epoch 85, Fold 0, Train Loss: 31.178334924609988, Val Loss: 29.805861054697345
+Epoch 90, Fold 0, Train Loss: 31.209328673785986, Val Loss: 29.783631780070642
+Epoch 95, Fold 0, Train Loss: 31.13995701937109, Val Loss: 29.774920832726263
+Epoch 100, Fold 0, Train Loss: 30.9943854317322, Val Loss: 30.0413425507084
+Epoch 105, Fold 0, Train Loss: 31.19957496161989, Val Loss: 29.708425306504772
+Epoch 110, Fold 0, Train Loss: 31.033783589627536, Val Loss: 29.778516461772302
+The model output: [100955 100939 100901 100902 100909 100913 100883  99314  99289  99290]
+Sigma: 0.01
+F1 score: 0.8875647668393782
+AUCROC: 0.9962398597240574
+11_donors
+subsampling for dataset 11_donors...
+{'Samples': 200000, 'Features': 10, 'Anomalies': np.int64(11895), 'Anomalies Ratio(%)': np.float64(5.95)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 21606002.978856385, Val Loss: 23863468.153061226
+Epoch 5, Fold 0, Train Loss: 21545710.694945343, Val Loss: 25201343.227040816
+Epoch 10, Fold 0, Train Loss: 21200128.665212765, Val Loss: 22848435.80952381
+Epoch 15, Fold 0, Train Loss: 21549788.346108668, Val Loss: 22367326.3210034
+Epoch 20, Fold 0, Train Loss: 21561396.91143617, Val Loss: 25086234.399659865
+Epoch 25, Fold 0, Train Loss: 21970225.695567388, Val Loss: 25094908.22215136
+Epoch 30, Fold 0, Train Loss: 21130444.85, Val Loss: 22386419.945578232
+Epoch 35, Fold 0, Train Loss: 21267886.410627883, Val Loss: 24235706.58737245
+Epoch 40, Fold 0, Train Loss: 21733337.59606383, Val Loss: 22722738.12414966
+Epoch 45, Fold 0, Train Loss: 21896054.88473177, Val Loss: 22601950.48809524
+Epoch 50, Fold 0, Train Loss: 21779372.17611702, Val Loss: 24189045.905187074
+Epoch 55, Fold 0, Train Loss: 21256298.66398936, Val Loss: 23929898.216411564
+Epoch 60, Fold 0, Train Loss: 21560790.572978724, Val Loss: 24907905.5397534
+Epoch 65, Fold 0, Train Loss: 21342772.890186172, Val Loss: 24755436.49277211
+Epoch 70, Fold 0, Train Loss: 22169119.705531914, Val Loss: 23431314.61862245
+Epoch 75, Fold 0, Train Loss: 21789027.945453607, Val Loss: 24559129.234693877
+Epoch 80, Fold 0, Train Loss: 21180430.770159576, Val Loss: 24229473.92559524
+Epoch 85, Fold 0, Train Loss: 21852175.842395213, Val Loss: 23462339.591836736
+Epoch 90, Fold 0, Train Loss: 21442098.791236702, Val Loss: 23274722.34842687
+Epoch 95, Fold 0, Train Loss: 21526663.71605053, Val Loss: 24996101.00127551
+Epoch 100, Fold 0, Train Loss: 22118750.083723404, Val Loss: 22942521.69770408
+Epoch 105, Fold 0, Train Loss: 21621964.996848404, Val Loss: 24553879.42857143
+The model output: [    27 105924 105926 105923  92696  76822  14221  14226  14232  76845]
+Sigma: 0.01
+F1 score: 0.3514081546868432
+AUCROC: 0.8990575180646247
+12_fault
+{'Samples': 1941, 'Features': 27, 'Anomalies': np.int32(673), 'Anomalies Ratio(%)': np.float64(34.67)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 204.87044416155135, Val Loss: 203.85354614257812
+Epoch 5, Fold 0, Train Loss: 189.9759477887835, Val Loss: 188.36823272705078
+Epoch 10, Fold 0, Train Loss: 199.56527491978235, Val Loss: 185.60593795776367
+Epoch 15, Fold 0, Train Loss: 196.8771732875279, Val Loss: 186.7377815246582
+Epoch 20, Fold 0, Train Loss: 173.7353755405971, Val Loss: 181.5311164855957
+Epoch 25, Fold 0, Train Loss: 180.05838012695312, Val Loss: 163.14965438842773
+Epoch 30, Fold 0, Train Loss: 181.439213344029, Val Loss: 167.99072647094727
+Epoch 35, Fold 0, Train Loss: 173.88953726632255, Val Loss: 160.96528244018555
+Epoch 40, Fold 0, Train Loss: 164.46451459612166, Val Loss: 161.60101699829102
+Epoch 45, Fold 0, Train Loss: 166.8926522391183, Val Loss: 149.50177764892578
+Epoch 50, Fold 0, Train Loss: 158.88326481410436, Val Loss: 153.68133926391602
+Epoch 55, Fold 0, Train Loss: 148.52183096749442, Val Loss: 148.24551010131836
+Epoch 60, Fold 0, Train Loss: 156.89710780552454, Val Loss: 149.95854949951172
+Epoch 65, Fold 0, Train Loss: 146.34149496895927, Val Loss: 142.9432258605957
+Epoch 70, Fold 0, Train Loss: 143.463744027274, Val Loss: 143.62659072875977
+Epoch 75, Fold 0, Train Loss: 148.39947182791573, Val Loss: 130.60474014282227
+Epoch 80, Fold 0, Train Loss: 144.87494550432478, Val Loss: 127.90987777709961
+Epoch 85, Fold 0, Train Loss: 137.6103515625, Val Loss: 131.5478630065918
+Epoch 90, Fold 0, Train Loss: 141.2688217163086, Val Loss: 129.44878768920898
+Epoch 95, Fold 0, Train Loss: 130.50328717912947, Val Loss: 130.88506698608398
+Epoch 100, Fold 0, Train Loss: 134.92434910365515, Val Loss: 124.80003356933594
+Epoch 105, Fold 0, Train Loss: 127.12542833600726, Val Loss: 130.72075653076172
+The model output: [1306   20 1265 1266 1267 1268 1269 1270 1271 1249]
+Sigma: 0.01
+F1 score: 0.524517087667162
+AUCROC: 0.5475061052493426
+13_fraud
+subsampling for dataset 13_fraud...
+{'Samples': 200000, 'Features': 29, 'Anomalies': np.int64(340), 'Anomalies Ratio(%)': np.float64(0.17)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 3472787180.086608, Val Loss: 3407300997.74359
+Epoch 5, Fold 0, Train Loss: 3464946249.4947877, Val Loss: 3408865288.205128
+Epoch 10, Fold 0, Train Loss: 3469546109.8444266, Val Loss: 3406489734.5641026
+Epoch 15, Fold 0, Train Loss: 3472469182.1010423, Val Loss: 3396567455.179487
+Epoch 20, Fold 0, Train Loss: 3475605664.3336005, Val Loss: 3395939623.3846154
+Epoch 25, Fold 0, Train Loss: 3468078769.988773, Val Loss: 3403769757.5384617
+Epoch 30, Fold 0, Train Loss: 3468960144.115477, Val Loss: 3397846411.4871793
+Epoch 35, Fold 0, Train Loss: 3472170593.514034, Val Loss: 3396991796.5128207
+Epoch 40, Fold 0, Train Loss: 3476613404.7409782, Val Loss: 3403456833.6410255
+Epoch 45, Fold 0, Train Loss: 3467277982.691259, Val Loss: 3404325744.4102564
+Epoch 50, Fold 0, Train Loss: 3466501248.1026464, Val Loss: 3398293214.3589745
+Epoch 55, Fold 0, Train Loss: 3474098581.042502, Val Loss: 3397717577.8461537
+Epoch 60, Fold 0, Train Loss: 3467321374.999198, Val Loss: 3394131811.282051
+Epoch 65, Fold 0, Train Loss: 3471648122.5597434, Val Loss: 3405026925.1282053
+Epoch 70, Fold 0, Train Loss: 3467062408.3143544, Val Loss: 3406916614.5641026
+Epoch 75, Fold 0, Train Loss: 3473943869.998396, Val Loss: 3392383730.8717947
+Epoch 80, Fold 0, Train Loss: 3474620778.1363273, Val Loss: 3394948989.5384617
+Epoch 85, Fold 0, Train Loss: 3472155712.461909, Val Loss: 3399945120.0
+Epoch 90, Fold 0, Train Loss: 3470325553.0649557, Val Loss: 3393122267.8974357
+Epoch 95, Fold 0, Train Loss: 3473134763.624699, Val Loss: 3405449659.8974357
+Epoch 100, Fold 0, Train Loss: 3469744828.4587007, Val Loss: 3415464279.794872
+Epoch 105, Fold 0, Train Loss: 3466588498.117081, Val Loss: 3394945474.4615383
+The model output: [100153 100160  73174  79289 100114  99841  29135  60639  46532  20363]
+Sigma: 0.01
+F1 score: 0.26176470588235295
+AUCROC: 0.877640238405289
+14_glass
+generating duplicate samples for dataset 14_glass...
+{'Samples': 1000, 'Features': 7, 'Anomalies': np.int32(50), 'Anomalies Ratio(%)': np.float64(5.0)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 193117699.2, Val Loss: 175527736.0
+Epoch 5, Fold 0, Train Loss: 168983763.2, Val Loss: 173027736.0
+Epoch 10, Fold 0, Train Loss: 164352001.6, Val Loss: 171404832.0
+Epoch 15, Fold 0, Train Loss: 170110790.4, Val Loss: 158153456.0
+Epoch 20, Fold 0, Train Loss: 156152115.2, Val Loss: 214307704.0
+Epoch 25, Fold 0, Train Loss: 169905065.6, Val Loss: 143772680.0
+Epoch 30, Fold 0, Train Loss: 164218233.6, Val Loss: 205784072.0
+Epoch 35, Fold 0, Train Loss: 164759638.4, Val Loss: 250868416.0
+Epoch 40, Fold 0, Train Loss: 169730736.0, Val Loss: 161192696.0
+Epoch 45, Fold 0, Train Loss: 176150299.2, Val Loss: 205638784.0
+Epoch 50, Fold 0, Train Loss: 167125844.8, Val Loss: 189843416.0
+Epoch 55, Fold 0, Train Loss: 150659939.2, Val Loss: 203521128.0
+Epoch 60, Fold 0, Train Loss: 157272456.0, Val Loss: 210868984.0
+Epoch 65, Fold 0, Train Loss: 159752572.8, Val Loss: 201739808.0
+Epoch 70, Fold 0, Train Loss: 176254288.0, Val Loss: 226488056.0
+Epoch 75, Fold 0, Train Loss: 176506067.2, Val Loss: 202060704.0
+Epoch 80, Fold 0, Train Loss: 181951648.0, Val Loss: 188450624.0
+Epoch 85, Fold 0, Train Loss: 175627000.0, Val Loss: 192710448.0
+Epoch 90, Fold 0, Train Loss: 172104371.2, Val Loss: 179922264.0
+Epoch 95, Fold 0, Train Loss: 176462246.4, Val Loss: 171543800.0
+Epoch 100, Fold 0, Train Loss: 166440952.0, Val Loss: 180122504.0
+Epoch 105, Fold 0, Train Loss: 190774518.4, Val Loss: 174998848.0
+The model output: [120 287 384  72 314 197 364 464  87 136]
+Sigma: 0.01
+F1 score: 0.16
+AUCROC: 0.7288842105263158
+15_Hepatitis
+generating duplicate samples for dataset 15_Hepatitis...
+{'Samples': 1000, 'Features': 19, 'Anomalies': np.int32(162), 'Anomalies Ratio(%)': np.float64(16.2)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 250948728.0, Val Loss: 258677472.0
+Epoch 5, Fold 0, Train Loss: 272849632.0, Val Loss: 291115900.0
+Epoch 10, Fold 0, Train Loss: 269169346.4, Val Loss: 315748248.0
+Epoch 15, Fold 0, Train Loss: 284861478.4, Val Loss: 238533384.0
+Epoch 20, Fold 0, Train Loss: 241775049.6, Val Loss: 262376192.0
+Epoch 25, Fold 0, Train Loss: 245162313.6, Val Loss: 225088116.0
+Epoch 30, Fold 0, Train Loss: 235031648.0, Val Loss: 209726816.0
+Epoch 35, Fold 0, Train Loss: 220243827.2, Val Loss: 207167032.0
+Epoch 40, Fold 0, Train Loss: 242828240.0, Val Loss: 219628584.0
+Epoch 45, Fold 0, Train Loss: 245358881.6, Val Loss: 253189416.0
+Epoch 50, Fold 0, Train Loss: 244774422.4, Val Loss: 274665944.0
+Epoch 55, Fold 0, Train Loss: 279090896.0, Val Loss: 216840232.0
+Epoch 60, Fold 0, Train Loss: 272807556.8, Val Loss: 316612760.0
+Epoch 65, Fold 0, Train Loss: 246623676.8, Val Loss: 249059488.0
+Epoch 70, Fold 0, Train Loss: 259819148.8, Val Loss: 158598926.0
+Epoch 75, Fold 0, Train Loss: 250613588.8, Val Loss: 292741040.0
+Epoch 80, Fold 0, Train Loss: 230994643.2, Val Loss: 253436776.0
+Epoch 85, Fold 0, Train Loss: 276824572.8, Val Loss: 216175648.0
+Epoch 90, Fold 0, Train Loss: 253625472.0, Val Loss: 174503812.0
+Epoch 95, Fold 0, Train Loss: 214818361.6, Val Loss: 249238264.0
+Epoch 100, Fold 0, Train Loss: 199854674.4, Val Loss: 214114184.0
+Epoch 105, Fold 0, Train Loss: 218460910.4, Val Loss: 241892648.0
+The model output: [577 576 575  24  27 574  31 573  39  44]
+Sigma: 0.01
+F1 score: 0.6481481481481481
+AUCROC: 0.8216358761307051
+16_http
+subsampling for dataset 16_http...
+{'Samples': 200000, 'Features': 3, 'Anomalies': np.int64(802), 'Anomalies Ratio(%)': np.float64(0.4)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 2503892.0692323153, Val Loss: 2577629.4841746795
+Epoch 5, Fold 0, Train Loss: 2456228.7347769295, Val Loss: 2484940.272636218
+Epoch 10, Fold 0, Train Loss: 2530026.9258942925, Val Loss: 2545739.365584936

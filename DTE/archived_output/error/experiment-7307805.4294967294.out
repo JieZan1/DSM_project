@@ -1,0 +1,10 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+Traceback (most recent call last):
+  File "/home/mila/z/zanj/today/DTE/run_test.py", line 11, in <module>
+    from baselines.SM_DATA_TEST import ScoreMatchings
+ImportError: cannot import name 'ScoreMatchings' from 'baselines.SM_DATA_TEST' (/home/mila/z/zanj/today/DTE/baselines/SM_DATA_TEST.py)
+srun: error: cn-l053: task 0: Exited with exit code 1
+srun: Terminating StepId=7307805.0

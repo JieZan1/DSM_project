@@ -1,0 +1,118 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+subsampling for dataset 10_cover...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(464), 'Anomalies Ratio(%)': np.float64(0.93)}
+SM_dsm
+Epoch 0, Fold 0, Train Loss: 13619.644974380442, Val Loss: 500119.13141025644, current_sigma: 2.000000
+Sigma: 2.0
+F1 score: 0.1314655172413793
+AUCROC: 0.8502803864691928
+Epoch 5, Fold 0, Train Loss: 12301.070212191804, Val Loss: 2040485.9807692308, current_sigma: 1.824022
+Epoch 10, Fold 0, Train Loss: 11517.789418299442, Val Loss: 3933138.3397435895, current_sigma: 1.663528
+Epoch 15, Fold 0, Train Loss: 11206.635419901135, Val Loss: 6302115.070512821, current_sigma: 1.517155
+Epoch 20, Fold 0, Train Loss: 11023.687379857318, Val Loss: 8458758.717948718, current_sigma: 1.383662
+Epoch 25, Fold 0, Train Loss: 10961.002175725724, Val Loss: 8475761.522435898, current_sigma: 1.261915
+Epoch 30, Fold 0, Train Loss: 10876.82543502469, Val Loss: 10895600.75, current_sigma: 1.150880
+Epoch 35, Fold 0, Train Loss: 10768.704027215585, Val Loss: 12641730.967948718, current_sigma: 1.049615
+Epoch 40, Fold 0, Train Loss: 10708.728585149312, Val Loss: 11748134.378205128, current_sigma: 0.957260
+Epoch 45, Fold 0, Train Loss: 10606.367418932023, Val Loss: 10016616.602564102, current_sigma: 0.873032
+Epoch 50, Fold 0, Train Loss: 10515.305155113456, Val Loss: 12039061.23076923, current_sigma: 0.796214
+Sigma: 2.0
+F1 score: 0.6961206896551724
+AUCROC: 0.9818345278668804
+Epoch 55, Fold 0, Train Loss: 10617.407529666034, Val Loss: 9718281.942307692, current_sigma: 0.726156
+Epoch 60, Fold 0, Train Loss: 10537.873604159415, Val Loss: 6587250.730769231, current_sigma: 0.662262
+Epoch 65, Fold 0, Train Loss: 10523.580461555865, Val Loss: 5334093.338141026, current_sigma: 0.603990
+Epoch 70, Fold 0, Train Loss: 10491.17161090849, Val Loss: 3037035.5056089745, current_sigma: 0.550846
+Epoch 75, Fold 0, Train Loss: 10545.155855028926, Val Loss: 3306179.7395833335, current_sigma: 0.502377
+Epoch 80, Fold 0, Train Loss: 10572.705072774195, Val Loss: 2487084.108974359, current_sigma: 0.458174
+Epoch 85, Fold 0, Train Loss: 10443.8440818478, Val Loss: 2081672.2211538462, current_sigma: 0.417859
+Epoch 90, Fold 0, Train Loss: 10417.466212495301, Val Loss: 1591106.9407051282, current_sigma: 0.381092
+Epoch 95, Fold 0, Train Loss: 10420.79024573779, Val Loss: 1242749.3365384615, current_sigma: 0.347560
+Epoch 100, Fold 0, Train Loss: 10437.972520578696, Val Loss: 403737.5044070513, current_sigma: 0.316979
+Sigma: 2.0
+F1 score: 0.7758620689655172
+AUCROC: 0.9912677578967299
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Jul 24 11:43:30 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1508243
+            GPU Utilization               : 16 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 542 MiB
+            Time                          : 0 ms
+            Is Running                    : 1
+
+Thu Jul 24 11:43:30 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   38C    P0            112W /  325W |       0MiB /  46068MiB |     17%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Jul 24 11:43:30 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1508243
+            GPU Utilization               : 16 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 542 MiB
+            Time                          : 542743 ms
+            Is Running                    : 0
+
+Thu Jul 24 11:43:30 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   38C    P0            112W /  325W |       0MiB /  46068MiB |     11%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

@@ -1,0 +1,218 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+subsampling for dataset 10_cover...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(464), 'Anomalies Ratio(%)': np.float64(0.93)}
+SM_dsm
+Epoch 5, Fold 0, Train Loss: 489.36419332066015, Val Loss: 484.00996555426184, current_sigma: 2.000000
+Epoch 10, Fold 0, Train Loss: 471.33304534220775, Val Loss: 473.2390383206881, current_sigma: 3.000000
+Epoch 15, Fold 0, Train Loss: 461.18560949035447, Val Loss: 463.74127471141327, current_sigma: 3.000000
+Epoch 20, Fold 0, Train Loss: 450.81906384711897, Val Loss: 449.21691542405347, current_sigma: 4.000000
+Epoch 25, Fold 0, Train Loss: 422.54213805954817, Val Loss: 419.3814219939403, current_sigma: 8.000000
+Epoch 30, Fold 0, Train Loss: 392.931012101158, Val Loss: 390.77483896108777, current_sigma: 12.000000
+Epoch 35, Fold 0, Train Loss: 379.68853552364607, Val Loss: 376.8471374511719, current_sigma: 13.000000
+Epoch 40, Fold 0, Train Loss: 362.8302795015107, Val Loss: 359.17618267352765, current_sigma: 16.000000
+Epoch 45, Fold 0, Train Loss: 352.1036420408576, Val Loss: 345.7904084034455, current_sigma: 19.000000
+Epoch 50, Fold 0, Train Loss: 332.80952428922683, Val Loss: 327.8793053260216, current_sigma: 22.000000
+Sigma: 2.0
+F1 score: 0.03879310344827586
+AUCROC: 0.4926485022387062
+Epoch 55, Fold 0, Train Loss: 312.73873466812677, Val Loss: 312.1019744873047, current_sigma: 25.000000
+Epoch 60, Fold 0, Train Loss: 298.9145447567443, Val Loss: 297.40770154121594, current_sigma: 28.000000
+Epoch 65, Fold 0, Train Loss: 295.0865308644316, Val Loss: 288.54825102977264, current_sigma: 30.000000
+Epoch 70, Fold 0, Train Loss: 279.38126000463, Val Loss: 278.5956019866161, current_sigma: 32.000000
+Epoch 75, Fold 0, Train Loss: 271.03394255900463, Val Loss: 274.4739802433894, current_sigma: 34.000000
+Epoch 80, Fold 0, Train Loss: 260.05505682195275, Val Loss: 254.32115799341446, current_sigma: 38.000000
+Epoch 85, Fold 0, Train Loss: 243.59095951808695, Val Loss: 238.0364763308794, current_sigma: 42.000000
+Epoch 90, Fold 0, Train Loss: 223.03829965930927, Val Loss: 216.62532649896085, current_sigma: 47.000000
+Epoch 95, Fold 0, Train Loss: 204.29218684816823, Val Loss: 197.3165997236203, current_sigma: 52.000000
+Epoch 100, Fold 0, Train Loss: 191.06091234521958, Val Loss: 184.27746269030447, current_sigma: 56.000000
+Sigma: 2.0
+F1 score: 0.06896551724137931
+AUCROC: 0.5934702487358549
+Epoch 105, Fold 0, Train Loss: 175.50136084695464, Val Loss: 174.60355768448267, current_sigma: 59.000000
+Epoch 110, Fold 0, Train Loss: 170.888060634576, Val Loss: 163.82971934783154, current_sigma: 61.000000
+Epoch 115, Fold 0, Train Loss: 155.1822649020593, Val Loss: 147.05098763490335, current_sigma: 66.000000
+Epoch 120, Fold 0, Train Loss: 143.37688934918745, Val Loss: 135.81568869566306, current_sigma: 70.000000
+Epoch 125, Fold 0, Train Loss: 129.58527584137653, Val Loss: 122.56040651370317, current_sigma: 75.000000
+Epoch 130, Fold 0, Train Loss: 116.87398682134437, Val Loss: 112.05428412021735, current_sigma: 79.000000
+Epoch 135, Fold 0, Train Loss: 112.07051286419619, Val Loss: 106.37866915189304, current_sigma: 82.000000
+Epoch 140, Fold 0, Train Loss: 103.82719564592182, Val Loss: 98.91267218956581, current_sigma: 85.000000
+Epoch 145, Fold 0, Train Loss: 98.33862734303891, Val Loss: 95.49907547388321, current_sigma: 88.000000
+Epoch 150, Fold 0, Train Loss: 96.75387183130752, Val Loss: 90.03101720565405, current_sigma: 90.000000
+Sigma: 2.0
+F1 score: 0.015086206896551725
+AUCROC: 0.5931910195580505
+Epoch 155, Fold 0, Train Loss: 90.2101733507076, Val Loss: 85.90185145842723, current_sigma: 94.000000
+Epoch 160, Fold 0, Train Loss: 85.52855647806211, Val Loss: 80.2595966045673, current_sigma: 97.000000
+Epoch 165, Fold 0, Train Loss: 81.19197894840178, Val Loss: 75.94511736356296, current_sigma: 100.000000
+Epoch 170, Fold 0, Train Loss: 78.05893823321198, Val Loss: 75.00139671716934, current_sigma: 101.000000
+Epoch 175, Fold 0, Train Loss: 73.94188106252923, Val Loss: 71.78222088936047, current_sigma: 104.000000
+Epoch 180, Fold 0, Train Loss: 72.83030858703415, Val Loss: 68.16521463638696, current_sigma: 106.000000
+Epoch 185, Fold 0, Train Loss: 70.1354101853849, Val Loss: 66.88659188686273, current_sigma: 108.000000
+Epoch 190, Fold 0, Train Loss: 65.13591928080834, Val Loss: 62.70949725615672, current_sigma: 111.000000
+Epoch 195, Fold 0, Train Loss: 61.78256404592767, Val Loss: 59.65791262113131, current_sigma: 114.000000
+Epoch 200, Fold 0, Train Loss: 61.24063585645558, Val Loss: 57.298505245110924, current_sigma: 116.000000
+Sigma: 2.0
+F1 score: 0.7327586206896551
+AUCROC: 0.9842145454646707
+Epoch 205, Fold 0, Train Loss: 57.88946892451314, Val Loss: 54.169751485188804, current_sigma: 119.000000
+Epoch 210, Fold 0, Train Loss: 54.35683688068081, Val Loss: 52.38500101138384, current_sigma: 121.000000
+Epoch 215, Fold 0, Train Loss: 53.65180235927545, Val Loss: 50.01560905652168, current_sigma: 123.000000
+Epoch 220, Fold 0, Train Loss: 51.680740319409416, Val Loss: 49.34769659775954, current_sigma: 124.000000
+Epoch 225, Fold 0, Train Loss: 50.09430322986591, Val Loss: 46.91506263537285, current_sigma: 127.000000
+Epoch 230, Fold 0, Train Loss: 46.16792991169062, Val Loss: 43.09272839472844, current_sigma: 132.000000
+Epoch 235, Fold 0, Train Loss: 45.10717117902145, Val Loss: 42.37019749176808, current_sigma: 133.000000
+Epoch 240, Fold 0, Train Loss: 42.13520400655308, Val Loss: 40.536561623597755, current_sigma: 136.000000
+Epoch 245, Fold 0, Train Loss: 40.20549992681707, Val Loss: 37.41078599294027, current_sigma: 140.000000
+Epoch 250, Fold 0, Train Loss: 37.67912317171066, Val Loss: 35.9191961532984, current_sigma: 142.000000
+Sigma: 2.0
+F1 score: 0.8146551724137931
+AUCROC: 0.9937093816827052
+Epoch 255, Fold 0, Train Loss: 35.91462589004665, Val Loss: 34.3347655076247, current_sigma: 145.000000
+Epoch 260, Fold 0, Train Loss: 35.30610851176734, Val Loss: 32.74634258563702, current_sigma: 147.000000
+Epoch 265, Fold 0, Train Loss: 32.997154581508205, Val Loss: 30.553580015133587, current_sigma: 151.000000
+Epoch 270, Fold 0, Train Loss: 30.7790790792422, Val Loss: 28.36699776771741, current_sigma: 155.000000
+Epoch 275, Fold 0, Train Loss: 28.946969955098666, Val Loss: 27.977918184720554, current_sigma: 157.000000
+Epoch 280, Fold 0, Train Loss: 28.010745026918677, Val Loss: 25.847708995525654, current_sigma: 160.000000
+Epoch 285, Fold 0, Train Loss: 26.081201794078048, Val Loss: 24.753639343457344, current_sigma: 163.000000
+Epoch 290, Fold 0, Train Loss: 25.950171979885656, Val Loss: 24.34516043540759, current_sigma: 163.000000
+Epoch 295, Fold 0, Train Loss: 25.946864341069194, Val Loss: 24.125847938733223, current_sigma: 164.000000
+Epoch 299, Fold 0, Train Loss: 24.22999749908941, Val Loss: 22.670986444522175, current_sigma: 167.000000
+Epoch 300, Fold 0, Train Loss: 24.21000186833749, Val Loss: 22.296929555061535, current_sigma: 168.000000
+Sigma: 2.0
+F1 score: 0.8426724137931034
+AUCROC: 0.9923916357591552
+Epoch 305, Fold 0, Train Loss: 22.763505756662116, Val Loss: 21.116367071102825, current_sigma: 170.000000
+Epoch 310, Fold 0, Train Loss: 22.017453178232927, Val Loss: 20.206720009828224, current_sigma: 173.000000
+Epoch 315, Fold 0, Train Loss: 20.406200063267185, Val Loss: 19.135820021996132, current_sigma: 176.000000
+Epoch 320, Fold 0, Train Loss: 20.197319314703588, Val Loss: 18.3032409961407, current_sigma: 178.000000
+Epoch 325, Fold 0, Train Loss: 19.4480459157703, Val Loss: 17.70868982412876, current_sigma: 180.000000
+Epoch 330, Fold 0, Train Loss: 17.66212667693598, Val Loss: 16.183234410408215, current_sigma: 184.000000
+Epoch 335, Fold 0, Train Loss: 17.18145163082382, Val Loss: 15.726547204531157, current_sigma: 187.000000
+Epoch 340, Fold 0, Train Loss: 16.326887025802268, Val Loss: 14.746234404735077, current_sigma: 190.000000
+Epoch 345, Fold 0, Train Loss: 15.609955244465553, Val Loss: 14.253545981187086, current_sigma: 191.000000
+Epoch 350, Fold 0, Train Loss: 14.886510015691368, Val Loss: 13.584623349018585, current_sigma: 194.000000
+Sigma: 2.0
+F1 score: 0.8297413793103449
+AUCROC: 0.9869171689137263
+Epoch 355, Fold 0, Train Loss: 14.300115381629722, Val Loss: 12.91458231363541, current_sigma: 196.000000
+Epoch 360, Fold 0, Train Loss: 13.522904359021233, Val Loss: 12.228665926517584, current_sigma: 199.000000
+Epoch 365, Fold 0, Train Loss: 13.30289886993112, Val Loss: 11.74026925747211, current_sigma: 201.000000
+Epoch 370, Fold 0, Train Loss: 12.267537962657348, Val Loss: 10.849879582722982, current_sigma: 206.000000
+Epoch 375, Fold 0, Train Loss: 11.566143554391212, Val Loss: 10.065323377266909, current_sigma: 210.000000
+Epoch 380, Fold 0, Train Loss: 10.706930055587423, Val Loss: 9.296740519694794, current_sigma: 214.000000
+Epoch 385, Fold 0, Train Loss: 10.03631517416451, Val Loss: 8.912969087943052, current_sigma: 217.000000
+Epoch 390, Fold 0, Train Loss: 9.685946810206936, Val Loss: 8.384711999159594, current_sigma: 220.000000
+Epoch 395, Fold 0, Train Loss: 9.229663393644067, Val Loss: 8.204779465993246, current_sigma: 221.000000
+Epoch 400, Fold 0, Train Loss: 8.953465508025827, Val Loss: 7.996445099512736, current_sigma: 223.000000
+Sigma: 2.0
+F1 score: 0.7672413793103449
+AUCROC: 0.9868542140024948
+Epoch 405, Fold 0, Train Loss: 8.509802039001366, Val Loss: 7.268256621483045, current_sigma: 227.000000
+Epoch 410, Fold 0, Train Loss: 7.920051591681816, Val Loss: 6.661430921310034, current_sigma: 232.000000
+Epoch 415, Fold 0, Train Loss: 7.36491517033006, Val Loss: 6.203168526673928, current_sigma: 237.000000
+Epoch 420, Fold 0, Train Loss: 6.912017700355801, Val Loss: 5.877072340402847, current_sigma: 241.000000
+Epoch 425, Fold 0, Train Loss: 6.547478226782049, Val Loss: 5.580533541165865, current_sigma: 244.000000
+Epoch 430, Fold 0, Train Loss: 6.213683646859475, Val Loss: 5.528760531009772, current_sigma: 244.000000
+Epoch 435, Fold 0, Train Loss: 5.99145959959061, Val Loss: 5.099487243554531, current_sigma: 248.000000
+Epoch 440, Fold 0, Train Loss: 5.549675842704897, Val Loss: 4.6116813482382355, current_sigma: 252.000000
+Epoch 445, Fold 0, Train Loss: 5.216268999291084, Val Loss: 4.346444811576452, current_sigma: 257.000000
+Epoch 450, Fold 0, Train Loss: 4.861326145894319, Val Loss: 4.229655764041802, current_sigma: 261.000000
+Sigma: 2.0
+F1 score: 0.38362068965517243
+AUCROC: 0.9594600826706318
+Epoch 455, Fold 0, Train Loss: 4.588080639978057, Val Loss: 3.9825307650443835, current_sigma: 264.000000
+Epoch 460, Fold 0, Train Loss: 4.295217428392577, Val Loss: 3.6936203149648814, current_sigma: 269.000000
+Epoch 465, Fold 0, Train Loss: 4.008548990422468, Val Loss: 3.433446025237059, current_sigma: 273.000000
+Epoch 470, Fold 0, Train Loss: 3.7725318450372196, Val Loss: 3.293714556938563, current_sigma: 277.000000
+Epoch 475, Fold 0, Train Loss: 3.5918140943767956, Val Loss: 3.1719422065294705, current_sigma: 280.000000
+Epoch 480, Fold 0, Train Loss: 3.414840770770817, Val Loss: 2.90389577853374, current_sigma: 284.000000
+Epoch 485, Fold 0, Train Loss: 3.356643464572993, Val Loss: 2.988179426926833, current_sigma: 289.000000
+Epoch 490, Fold 0, Train Loss: 3.3002140915509566, Val Loss: 2.7029067553006687, current_sigma: 293.000000
+Epoch 495, Fold 0, Train Loss: 3.197270178100438, Val Loss: 2.936044631860195, current_sigma: 298.000000
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mDSM_annealed_s_to_l_--dataset:10_cover sigma: 2.0->0.02[0m at: [34mhttps://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kub0f0zx[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20250728_104041-kub0f0zx/logs[0m
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Mon Jul 28 10:53:16 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1043350
+            GPU Utilization               : 16 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 542 MiB
+            Time                          : 781180 ms
+            Is Running                    : 0
+
+Mon Jul 28 10:53:16 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   35C    P0            102W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Mon Jul 28 10:53:16 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:61:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 1043350
+            GPU Utilization               : 16 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 542 MiB
+            Time                          : 781180 ms
+            Is Running                    : 0
+
+Mon Jul 28 10:53:16 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   35C    P0            102W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

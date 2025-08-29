@@ -1,0 +1,1921 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-04 09:10:46.499392: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-08-04 09:10:47.060701: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1754313047.261885 1117458 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1754313047.326796 1117458 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1754313047.745594 1117458 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754313047.745630 1117458 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754313047.745633 1117458 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754313047.745635 1117458 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-04 09:10:47.818864: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/DTE/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_091057-x0pw1e4c
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:10_cover 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/x0pw1e4c
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▄▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▇▆▅▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▃▁▁▁▂▂▂▂▂▁▃▃▂▂▂▃▃████████████████▇▇▇▇▆▆▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▆█
+wandb:                   direction_change/angular_dispersion █▆▆▆▄▃▃▃▂▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change █▇▄▇▃▃▃▂▄▁▂▃▃▃▃▃▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▄
+wandb:       direction_change/mean_angle_from_mean_direction ▄▆▇▇▇▇▆▇██▇▇█████████████████▇▇▇▇▆▄▅▄▃▃▁
+wandb: direction_change/second_derivative_angular_dispersion ▅▆██▁▅▆▅▄▆▅▅▄▅▅▅▅▅▅▄▅▄▅▅▅▅▅▅▅▅▄▅▅▄▄▅▅▅▃▅
+wandb:               direction_change/std_angular_dispersion ▂▂█▇▃▂▂▃▂▃▂▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂
+wandb:                                                 epoch ▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                              f1_score ▁▂▁▁▁▁▁▁▂▁▇██████▇▇▇▇▆▆▆▅▅▄▄▂▃▃▂▂▂▃▂▃▂▂▂
+wandb:                                         learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 85.99533
+wandb:                                              Val Loss 12.43108
+wandb:                                               auc_roc 0.84987
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 8.49431
+wandb:        direction_change/avg_angular_dispersion_change -0.49096
+wandb:       direction_change/mean_angle_from_mean_direction 34.92053
+wandb: direction_change/second_derivative_angular_dispersion -0.07405
+wandb:               direction_change/std_angular_dispersion 3.08355
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.15302
+wandb:                                         learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:10_cover  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/x0pw1e4c
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_091057-x0pw1e4c/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_092824-tjm8pqgr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:11_donors 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/tjm8pqgr
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▅▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▆▅▅▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▄▄▃▄▄▅▆▅▅▅▅▄▅▅▇▆▅▆▇▃▇▆▄▇▇█▇█▇███████▇▇▄
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▅▆▆▆▇▇▇███
+wandb:                   direction_change/angular_dispersion ▆▆▆▅██▆▆▆▅▅▆▇▅▃▂▃▂▂▂▃▂▂▃▂▃▂▃▂▃▃▂▂▂▂▂▂▂▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▅▅█▇▇▇▁▆▆█▆▇▅▇▇▆▅▆▆▆▇▆▆▆▆▆▆▅█▅▆▆▇▆▆▆▆▇▆▇
+wandb:       direction_change/mean_angle_from_mean_direction ▇▆▇▆█▇▇▇▇▅▆▄▄▄▅▅▅▆▆▆▆▆▆▆▆▅▅▆▇▇▆▆▆▆▅▆▆▃▁▁
+wandb: direction_change/second_derivative_angular_dispersion ▁▄▆▆█▇▇▇▅▆▇▆▇▇▆▆▆▆▆▆▆▆▆▆▆▇▆▇▆▆▆▆▆▇▆▆▇▇▆▆
+wandb:               direction_change/std_angular_dispersion ▃▃▅█▄▄▃▃▃▃▄▂▃▂▂▁▁▂▁▂▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▂▂
+wandb:                                                 epoch ▁▁▁▁▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇█████
+wandb:                                              f1_score ▃▄▅▅▄▄▅▄▄▄▄▄▅▅▃▅▅▇▃▅▅▆▇▇▇█▇▇▇▇█▄▃▃▃▂▃▁▁▂
+wandb:                                         learning_rate ██████████████████████████▃▃▃▃▃▃▃▃▃▃▃▃▃▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 126.58099
+wandb:                                              Val Loss 12.60794
+wandb:                                               auc_roc 0.87923
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 12.62952
+wandb:        direction_change/avg_angular_dispersion_change 0.07773
+wandb:       direction_change/mean_angle_from_mean_direction 56.38164
+wandb: direction_change/second_derivative_angular_dispersion 0.08689
+wandb:               direction_change/std_angular_dispersion 4.66386
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.16644
+wandb:                                         learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:11_donors  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/tjm8pqgr
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_092824-tjm8pqgr/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_094501-9zysh3ob
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:12_fault 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/9zysh3ob
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▆▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▅▄▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▄▃▂▂▁▇█▆▆▇▇▅▅▅▆▆▄▄▅▅▅▅▆▅▅▅▅▆▆▆███▇▇▅▅▅▄▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▆▆▆▆█
+wandb:                   direction_change/angular_dispersion ▂▁▁▂█▇▇▇▇▇█▇█▇▇▇▇▇▆▆▆▆▅▅▆▅▄▄▃▄▃▃▃▃▃▃▃▃▃▃
+wandb:        direction_change/avg_angular_dispersion_change ▃▃▂▄▄▂▆▆▆▄▂▇▄▃█▅▂▇█▇▁▇▆▂▃▆█▄▆▃▂▄▃▃▂▆█▆▆▅
+wandb:       direction_change/mean_angle_from_mean_direction ▃▄▄▅▆▇▇▆▆▆▅▅▅▄▄▄▅▅▅▅▄▅▃▃▃▄▄▃▁▁▃▄▄▄▅▇███▆
+wandb: direction_change/second_derivative_angular_dispersion ▃▃▄▄▄▁▄▃▃▄▄▄▃▆▄▄▅▅█▄▅▄▂▂▃▅▅▅▃▅▃▄▄▄▂▅▃▂▃▄
+wandb:               direction_change/std_angular_dispersion ▁▁▂▃▂▄█▄▄▄▃▄▃▃▃▄▄▄▄▃▇▄▄▃▃▃▃▃▁▂▂▂▃▃▂▃▂▂▂▁
+wandb:                                                 epoch ▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:                                              f1_score ▃▁▆▆▇▇▇▆▆▆▆▅▇▆▇▅▄▆▆▅▅▅▅▅▇▇▅▇▇▇▇█▇▅▆▄▄▅▅▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 12.39317
+wandb:                                              Val Loss 5.09603
+wandb:                                               auc_roc 0.56915
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 9.99688
+wandb:        direction_change/avg_angular_dispersion_change -0.06728
+wandb:       direction_change/mean_angle_from_mean_direction 67.81968
+wandb: direction_change/second_derivative_angular_dispersion -0.01405
+wandb:               direction_change/std_angular_dispersion 0.98311
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.54532
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:12_fault  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/9zysh3ob
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_094501-9zysh3ob/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_094544-n2k5bhos
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:13_fraud 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/n2k5bhos
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▅▅▄▄▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▆▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▇██▇▇▇▇▇▇▇████████████▇▇▇▇▇▇▇▇█▇██▇██▆▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▅▅▅▅▆▇▇▇█
+wandb:                   direction_change/angular_dispersion ██▇▇▇▇▇▆▆▆▅▅▅▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▃▂▂▂▂▂▂▂▂▂▁
+wandb:        direction_change/avg_angular_dispersion_change █▁▁▇▅▄▃▃▃▅▃▄▄▄▃▃▃▃▃▃▃▄▃▃▄▄▅▃▂▃▄▃▄▃▃▄▃▃▄▄
+wandb:       direction_change/mean_angle_from_mean_direction ▆▆▆▆▆▆▆▆▇▇█▇▇█████████████████████▇▅▅▄▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▃▁▃▅█▃▄█▂▅▄▆▄▇▇▆▇▇▆▆▆▆▆▆▇▇▇▆▇▅▇▆▆▆▇▇▆▇▅▆
+wandb:               direction_change/std_angular_dispersion ██▇▆▆▇▆▅▄▄▅▆▆▄▂▂▁▁▁▁▁▁▁▂▂▁▁▁▂▂▂▂▂▁▂▂▁▁▁▁
+wandb:                                                 epoch ▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇████
+wandb:                                              f1_score ██████▃▆█▃▄▃▂▂▄▄▅▆▆▇▆▅▅▅▄▃▄▃▃▂▃▃▅▂▁▄▃▄▅▂
+wandb:                                         learning_rate █████████████████████████████████████▃▃▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 636.52306
+wandb:                                              Val Loss 40.20427
+wandb:                                               auc_roc 0.80309
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 3.8345
+wandb:        direction_change/avg_angular_dispersion_change 0.00647
+wandb:       direction_change/mean_angle_from_mean_direction 15.84325
+wandb: direction_change/second_derivative_angular_dispersion 0.0056
+wandb:               direction_change/std_angular_dispersion 0.69024
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.34783
+wandb:                                         learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:13_fraud  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/n2k5bhos
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_094544-n2k5bhos/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_100321-gic248fm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:14_glass 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/gic248fm
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ███▅▅▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▅▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▅▅▁▃██▇█▇▇▇▇▇█▇▇▇▇▆▇▆▆▆▅▆▆▆▆▆▆▆▅▅▅▅▆▆▅▆▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▆▆▆█
+wandb:                   direction_change/angular_dispersion ▁▁▂▁▅▆▆▇▇█████▇█▇██▇▆▃▂▃▂▂▂▁▂▂▂▂▃▃▂▂▃▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▆▆▅▅▃█▄▃▄▅▅▅▄▂▂▄▆▅▅▄▇▁▄▃▂▅▂▃▂▃▃▄▅▄▃▅▅▄▅▄
+wandb:       direction_change/mean_angle_from_mean_direction ▃▆▇▆▅███▇▇▅▅▅▄▄▂▂▂▁▁▃▂▂▅▇▆▆▆▆▆▆▆▅▅▄▆▅▄▅▃
+wandb: direction_change/second_derivative_angular_dispersion ▇▅▄▇▆▄▅▅▆▂▄▅▅▅▄▃▇▆▃▄▅▄▃▇█▆▄▃▅▅▅▇▄▄▆▅▅▄▄▁
+wandb:               direction_change/std_angular_dispersion ▃▃▇▆▅▂▅▃▂▃▁▂▂▂▂▃▄▃▆▆▅█▇▃▃▃▃▄▂▄▂▁▃▃▃▃▃▅▄▁
+wandb:                                                 epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▅▅▅▅▅▅▅▅▅▅▆▆▆▇▇▇▇▇█████
+wandb:                                              f1_score ▁▃▁▁▁▆█▆▆▅▇▇▄▅▆▂▅▄▄▃▃▃▃▃▄▄▄▄▄▄▂▁▂▂▁▁▁▁▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 2.08813
+wandb:                                              Val Loss 0.50703
+wandb:                                               auc_roc 0.73389
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 19.69842
+wandb:        direction_change/avg_angular_dispersion_change 0.15017
+wandb:       direction_change/mean_angle_from_mean_direction 48.73796
+wandb: direction_change/second_derivative_angular_dispersion 0.02922
+wandb:               direction_change/std_angular_dispersion 2.01825
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.16
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:14_glass  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/gic248fm
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_100321-gic248fm/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_100353-rv8e2loy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:15_Hepatitis 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/rv8e2loy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▅▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▇▆▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▂▁▁▂▃▂▃▇▇███████████████████████████▇▇▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▆█
+wandb:                   direction_change/angular_dispersion ▁▃▃▄▄▄▄▃▁▂▁▂▄▄▄▇▇██▇▇▆▇▆▆▆▇▆▆▆▄▄▂▂▂▁▂▁▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▃▃▄▄▄▃▃▃▂▂▃▂█▁▆▅▅▃▂▂▃▄▆▃▂▁▃▂▃▄▃▄▃▃▃▂▃▃▄▄
+wandb:       direction_change/mean_angle_from_mean_direction ▁▃▃▃▃▄▅▆▇▇█████▇▇▅▅▂▂▂▂▃▃▃▃▂▁▂▃▂▂▃▃▃▃▂▃▃
+wandb: direction_change/second_derivative_angular_dispersion ▅▅▆▅▄▄▅▅▅▅▄▄▂▁▇▅▅▆▆▇▅▅█▅▃▇▅▅▅▅▅▄▃▅▅▆▆▅▃▄
+wandb:               direction_change/std_angular_dispersion ▁▁▁▁▂▂▂▁▃▆▃▅▅▅█▅▃▅▆▅▃▃▄▄▄▂▂▂▂▂▂▂▂▁▁▂▁▁▂▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▆▇█████
+wandb:                                              f1_score ▁▁▁▁▂▃▂▂▃▃▂▃▅▅▅▇▇▇▇▇██████████████▇▆▆▆▆▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 7.53614
+wandb:                                              Val Loss 3.51668
+wandb:                                               auc_roc 0.93628
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 13.25253
+wandb:        direction_change/avg_angular_dispersion_change -0.02626
+wandb:       direction_change/mean_angle_from_mean_direction 65.65182
+wandb: direction_change/second_derivative_angular_dispersion 0.01427
+wandb:               direction_change/std_angular_dispersion 0.47827
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.7716
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:15_Hepatitis  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/rv8e2loy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_100353-rv8e2loy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_100423-ub11zc0t
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:16_http 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ub11zc0t
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▆▆▅▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▅▅▄▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ██████████▇██▇▇█▇▇███████▄▃▃▃▃▃▂▃▂▅▃▁▅▁█
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▆▆▇██
+wandb:                   direction_change/angular_dispersion ▅▅▄▄▄▃▂▃▃▂▃▃▃▃▄▅▇▇▇▇███▇█▇▇▆▅▇▆▇▆▄▃▃▃▂▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▄▆▆█▁▆▇▇▆▇▆▄▆▆▇▂▃▅█▆▆▁▆▅▆█▆▄▆▆▅▅▆▇▆▆▆▅▇
+wandb:       direction_change/mean_angle_from_mean_direction ▂▂▅▅▅▇▇▇▇███▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▄▃▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▄▄▁▄▇▅▂▅▄▄▅▅▅▃▄▄▃▃▄▄▂▃▃█▅▂▇▄▂▆▄▄▄▄▄▄▄▄▄▄
+wandb:               direction_change/std_angular_dispersion ▂▂▃▃▄▃▅▄▇█▄▄▂▂▂▂▂▁▂▁▂▃▁▁▁▂▂▂▃▄▅▄▄▅▄▂▁▁▁▂
+wandb:                                                 epoch ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▇▇█████
+wandb:                                              f1_score █████▇█▇▇▇▇█▇▇▇▇▇████████████▃▂▃▂▁▁▆▇▃▅▁
+wandb:                                         learning_rate ███████████████████████████████████▃▃▃▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 23.75501
+wandb:                                              Val Loss 0.93316
+wandb:                                               auc_roc 0.9999
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 10.91576
+wandb:        direction_change/avg_angular_dispersion_change 0.65137
+wandb:       direction_change/mean_angle_from_mean_direction 15.13429
+wandb: direction_change/second_derivative_angular_dispersion 0.17664
+wandb:               direction_change/std_angular_dispersion 4.19166
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.96939
+wandb:                                         learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:16_http  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ub11zc0t
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_100423-ub11zc0t/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_102158-0oeehlkq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:17_InternetAds 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/0oeehlkq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▅▅▄▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▄▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▂▁▁▁▂▃▃▆▆▆▇██████████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▆▆▇▇█
+wandb:                   direction_change/angular_dispersion ▆▄▃▃▃▃▃▂▂▁▁▁▁▁▂▃▃▃▃▃▄▄▇▇██████▇▇▇▇█▇▇▇▇▇
+wandb:        direction_change/avg_angular_dispersion_change ▆▆▆▄▅▆▄▅▅▅▅▅▅▅▄▅▅▅▄▅▄▅▄▅▄▄█▇▁▃▅▅▆▅▅▅▅▅▅▆
+wandb:       direction_change/mean_angle_from_mean_direction ▆▆▆▆▆▅▅▅▅▅▅▅▅▅▅▅▅▅▆▆▆▆█████▇▇▆▆▅▄▄▃▃▃▃▃▁
+wandb: direction_change/second_derivative_angular_dispersion ▃▃▃▂▂▃▃▃▂▂▄▂▂▃▅▁▄▂▂▄▃▄▃▁▁█▄▁▃▁▂▃▂▂▃▃▂▂▂▃
+wandb:               direction_change/std_angular_dispersion ▂▂▃▂▁▂▂▁▁▂▂▂▂▂▃▃▃▃▂▄▅▅▅█▅▄▅▅▂▂▂▂▁▁▂▁▁▁▁▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▅▅▅▆▆▇▇▇▇▇█████
+wandb:                                              f1_score ▁▂▂▂▄▅▅▅▅▅▄▅▅▅▆▆▇▇▇▆▆▆▆▆▆▆▆▆▇▇█████▇▇▇▇▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 1676.51402
+wandb:                                              Val Loss 1631.05021
+wandb:                                               auc_roc 0.74921
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 7.11503
+wandb:        direction_change/avg_angular_dispersion_change -0.01946
+wandb:       direction_change/mean_angle_from_mean_direction 29.14147
+wandb: direction_change/second_derivative_angular_dispersion 0.00074
+wandb:               direction_change/std_angular_dispersion 0.10347
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.59783
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:17_InternetAds  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/0oeehlkq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_102158-0oeehlkq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_102252-b8w40t9f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:18_Ionosphere 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/b8w40t9f
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▆▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▅▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▁▃▅▆▇▇▇▆▅▄▅▅▆▆▇█▇██████████████▇▇▇█████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▅▆▆▇▇█
+wandb:                   direction_change/angular_dispersion ▂▂▁▁▁▃▇▆▆▇▆▇▇▇▇█▇█▇▇▅▅▅▄▄▄▄▄▄▅▄▃▃▃▃▂▃▂▃▃
+wandb:        direction_change/avg_angular_dispersion_change ▃▄▄▄▄▅▄▆▆█▄▂▄▅▄▃▁▁▆▁▄▆▆▃▅▄▅▃▄▃▄▃▄▄▃▄▄▄▄▄
+wandb:       direction_change/mean_angle_from_mean_direction ▃▃▄▅▅▅▄▆▇█▇▅▇▆▆▄▃▅▄▂▄▃▄▂▃▅▃▃▃▂▂▃▂▂▃▄▅▆▄▁
+wandb: direction_change/second_derivative_angular_dispersion ▆▅▆▅▄▅▄▅▄▅▄▆▄▄▁▅▄▂▃▂█▄▆▆▄▄▅▅▄▅▅▄▆▅▅▆▅▅▅▄
+wandb:               direction_change/std_angular_dispersion ▂▂▁▁▁▁▂▂▁▃▃▃▃▇█▇▇▄▅▅▄▄▁▄▃▂▂▃▁▂▃▁▁▂▂▁▂▂▂▁
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇▇███
+wandb:                                              f1_score ▁▂▁▅▇▅▆▅▅▅▆▆▆▆▇▆▆▇▇▇▇█▇███████▇▇▇▇▇▇▇▇▆█
+wandb:                                         learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 18.75066
+wandb:                                              Val Loss 13.38401
+wandb:                                               auc_roc 0.97726
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 13.66142
+wandb:        direction_change/avg_angular_dispersion_change 0.02856
+wandb:       direction_change/mean_angle_from_mean_direction 55.82807
+wandb: direction_change/second_derivative_angular_dispersion -0.00287
+wandb:               direction_change/std_angular_dispersion 0.25842
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.93805
+wandb:                                         learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:18_Ionosphere  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/b8w40t9f
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_102252-b8w40t9f/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_102317-ggqlcxcl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:19_landsat 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ggqlcxcl
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▅▅▄▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▇▅▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▇▅▇▅▇▇▆▆▆▆▇▆▆▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█▇▇▇▃▃▃▅▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▃▃▃▄▄▅▅▆▆▆▇▇█
+wandb:                   direction_change/angular_dispersion ▃▇▇███▇██▇███▇▇▇▇▇▆▆▆▆▅▄▃▂▁▁▁▁▂▂▂▂▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▆▇▃▄▁▄▅▇▅█▂▆▂▅▅▅▄▄▄▃▄▄▄▅▄▄▅▅▅▄▅▅▅▄▅▅▄▄▄▄
+wandb:       direction_change/mean_angle_from_mean_direction ▃▃▅▅▅▆▆▆▆▆▆▆▇▆▆▇▇▇▇▇▇▇▇▇█▇▇▇▇▆▆▆▅▄▃▃▂▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▄▄▃▁▁▃▇█▂▂▂▃▄▄▂▄▂▂▄▃▃▃▃▃▃▃▂▃▃▂▃▃▃▃▄▃▃▃▃▃
+wandb:               direction_change/std_angular_dispersion ▄▄▄▆▄█▆▆▃▅▅▅▇▃▃▃▂▂▂▁▂▁▁▂▂▂▂▂▂▁▂▁▁▂▂▁▁▂▂▁
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:                                              f1_score ▄█▆▇▆▆▇▅▅▆▆▆▆▆▅▅▅▅▆▅▆▆▇▆▆▆▇▇▇▆▆▆▅▅▄▁▄▂▂▄
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 20.93896
+wandb:                                              Val Loss 4.31039
+wandb:                                               auc_roc 0.40143
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 8.72054
+wandb:        direction_change/avg_angular_dispersion_change -0.03504
+wandb:       direction_change/mean_angle_from_mean_direction 47.22542
+wandb: direction_change/second_derivative_angular_dispersion 0.00465
+wandb:               direction_change/std_angular_dispersion 0.39416
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.27832
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:19_landsat  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ggqlcxcl
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_102317-ggqlcxcl/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_102509-di0vyfh7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:1_ALOI 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/di0vyfh7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▆▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▆▅▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▄▄▄▃▄▃▂▃▄▄▁▂▄▅▃▆▅▅▆▅▅▆▇▇▇▇▇▇█▇██████▇█▇▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▆▆▆▆█
+wandb:                   direction_change/angular_dispersion ▆▆▆▇██████▆▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change █▇█▃▄▆▄▁█▆▃▂▄▃▃▆▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▃▅▄▆▅
+wandb:       direction_change/mean_angle_from_mean_direction ▇▇▆▆▅▆▆▆▆▆▆▇▇▇▇█████▇▇▇▆▆▅▅▅▅▅▅▅▅▄▄▃▃▂▁▁
+wandb: direction_change/second_derivative_angular_dispersion █▆▁▆▇█▆▇▆▃▅▇▄▇▄▇▅▆▇▆▆▇▇▇▆▆▆▇▇▇▆▆▇▇▇▇▇▆▆▅
+wandb:               direction_change/std_angular_dispersion █▅█▃▂▂▃▃▃▃▃▅▄▃▃▃▃▃▂▂▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▅▆▆▆▆▇▇▇▇▇▇▇█████
+wandb:                                              f1_score ▃▃▂▃▂▂▂▂▂▂▁▂▁▂▂▂▂▂▃▃▃▃▄▄▄▅▅▅▅▆▇▇▇▇██████
+wandb:                                         learning_rate ████████████████████████████████████▃▃▃▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 943.33097
+wandb:                                              Val Loss 45.99383
+wandb:                                               auc_roc 0.53122
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 5.67623
+wandb:        direction_change/avg_angular_dispersion_change -0.01164
+wandb:       direction_change/mean_angle_from_mean_direction 11.45543
+wandb: direction_change/second_derivative_angular_dispersion -0.00703
+wandb:               direction_change/std_angular_dispersion 0.6687
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.10279
+wandb:                                         learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:1_ALOI  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/di0vyfh7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_102509-di0vyfh7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_104208-r2y4p0zh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:20_letter 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/r2y4p0zh
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▅▄▄▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▅▄▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▁▂▃▅▇▇▇██▇█▇█▆▆▆▄▄▄▃▃▃▃▃▃▂▂▂▂▁▂▁▂▂▁▁▁▁▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▅▅▅▆▆▆█
+wandb:                   direction_change/angular_dispersion ▂▂▁▂▂▂▃▅▅▅▅▅▆▇██▇▇▇▆▆▅▄▅▃▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▃▄▅▃▃▃▃▃▁▆▃█▇▅▃▃▄▂▄▅▄▅▃▂▃▃▃▃▃▃▃▃▃▃▄▂▅▃▄▃
+wandb:       direction_change/mean_angle_from_mean_direction ▁▂▆▇▇▇█▇▇▇██▇█▇▇██▇▇███▇▇▇▇▇▆▆▆▇▇▇▇▇▇▆▆▅
+wandb: direction_change/second_derivative_angular_dispersion ▃▄▄▄▄▄▄▄▄▅▄▄██▄▅▄▁▃▃▂▄▅▄▆▄▄▄▄▄▄▅▄▅▅▄▄▅▄▅
+wandb:               direction_change/std_angular_dispersion ▂▁▁▂▂▁▁▁▃▃▄▅▄▃▅▅▄█▆▆▄▄▄▃▂▂▂▁▁▁▂▁▂▂▂▂▂▂▂▂
+wandb:                                                 epoch ▁▁▂▂▃▃▃▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇█████
+wandb:                                              f1_score ▃▁▂▂▁▁▂▅▆▆█▆▆▅▆▄▄▃▃▃▃▃▃▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 14.62479
+wandb:                                              Val Loss 6.16107
+wandb:                                               auc_roc 0.33021
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 7.71941
+wandb:        direction_change/avg_angular_dispersion_change -0.00126
+wandb:       direction_change/mean_angle_from_mean_direction 68.5523
+wandb: direction_change/second_derivative_angular_dispersion 0.01306
+wandb:               direction_change/std_angular_dispersion 0.6111
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.01
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:20_letter  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/r2y4p0zh
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_104208-r2y4p0zh/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_104258-qoj78776
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:21_Lymphography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/qoj78776
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▆▅▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▆▅▄▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▅▃▅▄▄▅▁▄▄▇████████████████████████████▇█
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▅▆▆▇▇▇█
+wandb:                   direction_change/angular_dispersion ▁▁▂▂▂▁▁▁▁▂█▇█▇██▆▅▇▅▆▆▅▅▅▄▄▃▃▄▄▃▃▃▂▂▂▂▂▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▄▃▃▄▃█▂▄▃▄▁▄▄▅▂▄▃▅▄▅▁▅▃▄▃▅▄▄▄▄▂▃▄▂▃▂▂▂▅
+wandb:       direction_change/mean_angle_from_mean_direction ▅▅▅▅▅▆▆▆▆▆▃▃▂▁▁▃▃▄▃▅▅▅▆▄▅▄▄▅▅▆▇▇▇▇█████▇
+wandb: direction_change/second_derivative_angular_dispersion ▅▄▅▆▅▅▅▅▄▅▃▄▅▇▆█▆▃▇▆█▃▁▅▅▄▃▃▅▅▄▄▆▄▄▄▄▃▆▅
+wandb:               direction_change/std_angular_dispersion ▁▃▇▇▇▅▇▄▆▆█▅▆▆▄▇█▆▅▃▂▅▃▃▂▂▂▂▁▁▃▂▁▂▂▃▄▃▃▂
+wandb:                                                 epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▁▄▄▃▃▃▃▄▄▄▄▄████████████████████████▆█▄▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 6.72318
+wandb:                                              Val Loss 3.17193
+wandb:                                               auc_roc 0.99803
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 11.64603
+wandb:        direction_change/avg_angular_dispersion_change -0.02114
+wandb:       direction_change/mean_angle_from_mean_direction 77.59215
+wandb: direction_change/second_derivative_angular_dispersion -0.00812
+wandb:               direction_change/std_angular_dispersion 0.68421
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.86486
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:21_Lymphography  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/qoj78776
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_104258-qoj78776/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_104332-601b5ey2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:22_magic.gamma 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/601b5ey2
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▅▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▅▅▅▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▃▃▂▁▂▂▂▃▃▄▆▇▇▇██████▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▆▆▆▆▆
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▄▅▅▅▅▆▆▆▆▆▇█
+wandb:                   direction_change/angular_dispersion ▅▇▇█▇▇▇▇▇███▇▇▇▆▅▅▄▄▃▃▂▂▃▂▂▂▂▃▂▂▂▂▂▂▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▆▅▅▄▂▃▅▆▇█▆▂▁▃▃▄▄▄▄▅▄▅▅▅▆▅▅▄▅▅▄▄▅▄▅▄▄▃▃▄
+wandb:       direction_change/mean_angle_from_mean_direction ▇▇▇███████████████▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▅▄▄▄▁
+wandb: direction_change/second_derivative_angular_dispersion ▂▆▃▇▆▁▇▄▇▄▄▆▅▇▅▅▅▅▅▅▆▅▆▅▆▆▇▆▇▆▅▅▇▅▆▄█▄▆▅
+wandb:               direction_change/std_angular_dispersion ▅▃▆▆▃▅▅█▆▆▆▅▆▂▂▁▂▁▁▁▁▁▁▁▁▁▁▂▁▂▂▁▂▁▂▂▂▂▃▃
+wandb:                                                 epoch ▁▁▁▁▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score ▂▁▃▂▂▂▃▄▄▄▄▄▅▆▆▆▇▇█▇█▇█▇▇▇▆▇▆▆▇▇▇▇▇▇▆▆▅▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 16.82187
+wandb:                                              Val Loss 2.31365
+wandb:                                               auc_roc 0.71901
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 10.20767
+wandb:        direction_change/avg_angular_dispersion_change 0.12821
+wandb:       direction_change/mean_angle_from_mean_direction 37.19388
+wandb: direction_change/second_derivative_angular_dispersion 0.03626
+wandb:               direction_change/std_angular_dispersion 1.48143
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.67344
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:22_magic.gamma  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/601b5ey2
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_104332-601b5ey2/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_104801-kg45l29h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:23_mammography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/kg45l29h
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▆▆▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▃▃▅▅▅▅▅▆▆▆▆▆▆▇██████████████████████▇█▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▅▅▅▅▅▅▆▇▇▇█
+wandb:                   direction_change/angular_dispersion ▇▅▅█▇▆▇▆▆█▆▆▆▄▄▄▃▅▅▅▅▄▅▅▄▄▁▂▃▃▃▄▄▄▃▂▂▃▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▇▄▁▇▂▄▄▄▃▃▅█▆▄▄▆▅▅▆▅▅▅▅▅▅▄▅▆▅▆▅▅▅▅▅▄▄▅▅▆
+wandb:       direction_change/mean_angle_from_mean_direction ▅▆█▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇███████▇▇▇▆▅▅▄▄▃▂▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▁▄▅▃▃▄▃▅▅█▄▇▄▄▃▆▆▄▅▄▄▄▅▄▄▅▇▅▆▆▄▃▅▅▆▄▄▄▅▅
+wandb:               direction_change/std_angular_dispersion ▂▃▅▅▆▅▆█▅▆▃▄▄▂▂▁▁▁▂▁▂▁▂▂▂▂▂▃▄▄▂▁▁▁▁▁▁▂▂▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▅▅▅▅▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▁▂▂▁▂▂▃▃▃▃▃▄▅▆▆▆▆▇▇▇████▇▇▆▇▆▆▅▅▅▅▅▅▆▆▄▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 12.24232
+wandb:                                              Val Loss 0.94198
+wandb:                                               auc_roc 0.89382
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 17.80443
+wandb:        direction_change/avg_angular_dispersion_change -0.16276
+wandb:       direction_change/mean_angle_from_mean_direction 26.72546
+wandb: direction_change/second_derivative_angular_dispersion -0.00023
+wandb:               direction_change/std_angular_dispersion 2.44196
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.41154
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:23_mammography  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/kg45l29h
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_104801-kg45l29h/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105156-v6gdf8i9
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:24_mnist 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/v6gdf8i9
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▆▅▅▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▅▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▆▆▆▆▆▅▆▆▅▆▇▆▆▂▅▃▂▅▃▁▁▄▆▃▆▇▇▅▆▆▇▇▇▇██████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▅▅▅▆▆▆▆█
+wandb:                   direction_change/angular_dispersion ▁▃▇▆▆▆▆▆▆▆▆▇▇█▆▅▄▄▅▄▄▄▄▄▃▃▃▃▃▄▃▂▂▂▂▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▄█▃▆▁▅▃▅▃▃▁▄▂▂▁▂▂▂▃▄▂▄▃▄▃▄▄▃▄▄▃▄▄▄▃▃▄▄▃
+wandb:       direction_change/mean_angle_from_mean_direction ▅▅▅▆▆▅▂▂▂▂▂▂▃▄▄▁▁▁▁▂▃▃▃▃▄▅▅▅▆▆██▇▇▇▇▆▅▆▅
+wandb: direction_change/second_derivative_angular_dispersion ▄▃▅▃▄▃▄▄▃▅▂▄▁█▃▃▅▃▃▄▄▄▃▄▄▃▃▃▃▃▃▄▃▄▃▃▃▄▃▃
+wandb:               direction_change/std_angular_dispersion ▁▁▁▄▄▅▄▄▄▆█▆▅▃▃▄▄▂▂▂▁▁▁▁▁▂▂▃▃▂▁▂▂▂▂▁▂▂▁▁
+wandb:                                                 epoch ▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇█████
+wandb:                                              f1_score ▄▃▂▅▄▃▄▅▄▅▃▃▂▄▂▃▃▁▃▁▄▃▆▅▇▅▅▅▅▆▇▇▇▇▇████▇
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 77.00564
+wandb:                                              Val Loss 28.60097
+wandb:                                               auc_roc 0.92724
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 5.24754
+wandb:        direction_change/avg_angular_dispersion_change 0.00024
+wandb:       direction_change/mean_angle_from_mean_direction 50.25806
+wandb: direction_change/second_derivative_angular_dispersion 0.00644
+wandb:               direction_change/std_angular_dispersion 0.2975
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.70714
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:24_mnist  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/v6gdf8i9
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105156-v6gdf8i9/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105428-wcugz68u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:25_musk 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/wcugz68u
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▅▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▅▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ████████████▆▆▃▂▁▂▁▁▄▆▆▇████████████████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▃▄▄▅▅▆▇█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▁▁▁▁▁▂▄▅▇▇▇██▇▇▇▇▇▆▆▆▅▅▄▃▂▂▂▂▂▂▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▃▄▄▄▄▄▃▄▃▄▃▆▂█▆▁▃▄▅▄▃▃▃▄▄▄▃▂▄▃▃▃▄▄▃▃▃▄▃▄
+wandb:       direction_change/mean_angle_from_mean_direction ▃▃▂▂▂▂▂▂▁▁▁▂▂▂▂▄▅▆▆▇█▇▆▇█▇████▇▆▆▆▅▅▃▃▃▁
+wandb: direction_change/second_derivative_angular_dispersion ▆▆▅▆▅▆▆▅▅▆▇▆▆▇▆▃█▁▆▁▃▇▃▆▆▅▆▄▆▆▆▅▆▆▆▅▆▆▅▅
+wandb:               direction_change/std_angular_dispersion ▁▁▁▁▂▁▁▃▃▃▄▇▆▆▆▆▆██▆▆▅▆▃▄▃▃▃▃▃▂▁▁▁▁▁▁▁▁▁
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇██
+wandb:                                              f1_score █▇█████▇▇▇▅▃▃▁▁▁▁▂▁▂▃▃▄▆▇▇▇▇▇▇██████████
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 178.81196
+wandb:                                              Val Loss 138.05436
+wandb:                                               auc_roc 1
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 4.92925
+wandb:        direction_change/avg_angular_dispersion_change 0.10841
+wandb:       direction_change/mean_angle_from_mean_direction 50.00241
+wandb: direction_change/second_derivative_angular_dispersion 0.01115
+wandb:               direction_change/std_angular_dispersion 0.57847
+wandb:                                                 epoch 700
+wandb:                                              f1_score 1
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:25_musk  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/wcugz68u
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105428-wcugz68u/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105555-2edj8b15
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:26_optdigits 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/2edj8b15
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▅▅▄▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▆▅▅▇█▇▄▆▅▅▅▅▃▅▄▃▄▁▂▄▄▄▄▅▅▆▆▇▇██████████▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▅▅▆▆█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▁▃▇▆▆▆██████▆▆▇▇▅▄▄▄▄▃▃▃▃▃▂▂▂▂▂▁▂▁▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▃▄▄▅▄▃▄█▂▂▁▃▂▄▃▂▄▃▂▂▃▃▃▃▃▃▃▃▄▃▂▃▄▄▄▃▃▃▃▃
+wandb:       direction_change/mean_angle_from_mean_direction ▅▅▅▄▃▂▃▂▂▁▃▄▂▃▃▃▃▃▃▃▄▅▅▇▇██████████▇▇▇▆▆
+wandb: direction_change/second_derivative_angular_dispersion ▆▆▅▇▃█▄▅▇▇▆▇▄▆▁▆█▁▆▂██▆▅▇▇▆▆▆▆▆▆▆▆▆▆▆▇▆▆
+wandb:               direction_change/std_angular_dispersion ▁▁▆▅▆▄▄▃▂▃▂▂▂▂▃▅█▇▅▅▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁
+wandb:                                                 epoch ▁▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇█████
+wandb:                                              f1_score ▁▂▃▄▆▁▁▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▁▁▄▅▅▆▇████▇▇▅▃▄▅▃
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 45.07208
+wandb:                                              Val Loss 16.6746
+wandb:                                               auc_roc 0.88197
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 5.59685
+wandb:        direction_change/avg_angular_dispersion_change -0.02902
+wandb:       direction_change/mean_angle_from_mean_direction 60.63942
+wandb: direction_change/second_derivative_angular_dispersion 0.01527
+wandb:               direction_change/std_angular_dispersion 0.29534
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.18667
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:26_optdigits  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/2edj8b15
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105555-2edj8b15/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105746-jukyhxkw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:27_PageBlocks 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/jukyhxkw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▆▅▄▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▇▆▆▅▅▄▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▆▄▄▂▂▃▃▄▁▄▄▃▄▃▄▄▅▄▅▅▆▅▅▆▇███▇▇▇▇▇▇▆▆▆▅▂
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▅▅▅▆▆▇▇█
+wandb:                   direction_change/angular_dispersion ▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▃▃▃▆█▇▇▄▅▅▅▆▆▆▆▆▅▄▃▂▂▂▂▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▃▆▄▃▃▂▁▆▃▇▃▅▃▅▄▂▅▆▄▄▅█▂▃▄▄▄▄▄▂▄▄▃▃▂▅▄▄▄▄
+wandb:       direction_change/mean_angle_from_mean_direction █████▇▇▆▆▆▆▅▄▅▅▅▅▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▆▅▆▅▄▅▄▁
+wandb: direction_change/second_derivative_angular_dispersion ▆▂▄▄▆▇▃▆▄▇▃▅▄▆▅▆▆▁▃▅▄▃▁▆▄▅▅▄▅▄▅▄▄▅▄▄█▄▄▅
+wandb:               direction_change/std_angular_dispersion ▄▃▃▂▅▅▅▆█▇▅▆▅▆▇▆▄▃▆▃▃▃▁▁▂▁▂▂▂▃▅▅▆▆▄▁▂▃▂▂
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score ▆▅▄▃▃▃▁▃▂▃▃▄▂▂▃▂▃▃▆▇█████▇▇▆▆▆▄▄▂▂▂▂▂▁▂▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 8.18883
+wandb:                                              Val Loss 1.19773
+wandb:                                               auc_roc 0.81231
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 14.09183
+wandb:        direction_change/avg_angular_dispersion_change -0.12832
+wandb:       direction_change/mean_angle_from_mean_direction 37.02393
+wandb: direction_change/second_derivative_angular_dispersion 0.00276
+wandb:               direction_change/std_angular_dispersion 1.49084
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.45882
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:27_PageBlocks  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/jukyhxkw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105746-jukyhxkw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_105935-pv20ftal
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:28_pendigits 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/pv20ftal
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▆▅▅▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▆▃▂▁▃▅▅▅▅▅▅▅▅▆▅▅▅▅▅▅▅▇▆▇███████████▇▇▇▇█
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▅▅▅▆▆▆▆█
+wandb:                   direction_change/angular_dispersion ▁▅▅▄▅▆██▇▆▆▇▆▆▆▅▄▄▄▄▄▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▄▂▆▆▁▅▇▅▅▅█▃▄▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▄▅▅▅▅▄▄▅▅▄
+wandb:       direction_change/mean_angle_from_mean_direction ▄▅▆▆▆▇▇▇▆▇█████▇▇▇▇▇██▇▇▇▇▇▇▆▅▅▅▄▄▄▃▂▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▅▅▂▇█▅▁█▄▄▆▄▇▄▅▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:               direction_change/std_angular_dispersion ▄▅▆▅██▇▇▆█▆▆▆▆▅▄▃▂▂▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▆▆▆▇▇▇▇▇▇▇████
+wandb:                                              f1_score ▁▁▁▁▂▃▃▃▂▃▂▂▂▃▂▂▂▂▃▃▅▅▇███▇▆▆▆▆▅▃▂▄▅▅▆▅▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 8.77689
+wandb:                                              Val Loss 4.06733
+wandb:                                               auc_roc 0.96731
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 9.57489
+wandb:        direction_change/avg_angular_dispersion_change -0.72007
+wandb:       direction_change/mean_angle_from_mean_direction 65.97443
+wandb: direction_change/second_derivative_angular_dispersion -0.08513
+wandb:               direction_change/std_angular_dispersion 1.68977
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.54487
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:28_pendigits  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/pv20ftal
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_105935-pv20ftal/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_110200-97en6yqs
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:29_Pima 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/97en6yqs
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▅▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▆▆▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▅▅▅▅▁▂▁▂▁▃▃▄▄▄▄▅▆▇▆▇▇▆▆▇█▇▇▇█████▇▇▇▇▇▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▄▄▅▅▅▅▇▇▇█
+wandb:                   direction_change/angular_dispersion ▁▄▄▄▅▆▆▆████▇█▇▇▇▆▅▅▇▆▆▆▆▇▆▆▆▆▆▆▆▆▆▅█▆▇▅
+wandb:        direction_change/avg_angular_dispersion_change ▅▃▆▂▃▃▃▇▆▃▄▄▃▂▂▆█▂▃▄▃▄▄▃▅▃▃▄▅▅▄▄▆▅▁▂▃▅▃▅
+wandb:       direction_change/mean_angle_from_mean_direction ▁▇▇▇████████████████████▇█▇▇▇▇▇▇▇▇▇▇▇▇█▆
+wandb: direction_change/second_derivative_angular_dispersion ▆▄▄▂▅▄▅▅▅▄▄▇▄▂▃▃█▄▂█▄▇▂▄▃▁▇▄▅▄▄▄▄▄▆▇▇▇▁▅
+wandb:               direction_change/std_angular_dispersion ▃▃▁▁▁▁▂▃▂▃▁▁▂▃▃▃▃▅▆▅▄▃▂▂▂▃▂▂▂▁▁▁▁▂▂▅█▄█▃
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇▇███
+wandb:                                              f1_score ██▇▆▅▆▅▅▅▄▃▃▁▁▁▆▆▆▆▇▆▆▆▆▆▇▇▇▇█▇▇▇▇▇▇▇▇▆▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 2.04849
+wandb:                                              Val Loss 0.53612
+wandb:                                               auc_roc 0.67239
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 20.64313
+wandb:        direction_change/avg_angular_dispersion_change 0.01864
+wandb:       direction_change/mean_angle_from_mean_direction 68.14745
+wandb: direction_change/second_derivative_angular_dispersion -0.01639
+wandb:               direction_change/std_angular_dispersion 1.17191
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.65323
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:29_Pima  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/97en6yqs
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_110200-97en6yqs/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_110222-eamzmpy9
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:2_annthyroid 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/eamzmpy9
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▅▅▅▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc █▆▇▆▇▇██████████▇▇▅▅▄▄▄▄▄▄▃▃▃▃▂▂▃▃▃▃▃▃▁▂
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▆▆▆▇█
+wandb:                   direction_change/angular_dispersion ▄▆▆▆▅▄▅▆█▆▄▄▄▅▅▅▄▅▄▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▁
+wandb:        direction_change/avg_angular_dispersion_change ▅▆▅▅▆▄▅▄▅▆█▂▄▂▂▆▁▇▅▆▅▆▅▄▆▃▅▇▅▆▆▅▆▇▅▆▃▄▄▅
+wandb:       direction_change/mean_angle_from_mean_direction ▃▃▃██▇▇▇▇▇██████████████▇██▇▇▇▇▇▅▄▄▃▃▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▃▅█▃▁▄▃▂▄▃▃▃▅▃▄▄▃▁▆▅▂▄▂▁▂▄▃▂▆▄▅▄▃▃▇▄▄▃▃▃
+wandb:               direction_change/std_angular_dispersion ▂▂▁▂▂▄▆█▅▁▁▂▂▃▃▂▅▅▃▃▁▁▂▂▃▂▂▃▄▂▂▄▃▂▂▂▂▃▃▂
+wandb:                                                 epoch ▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇██
+wandb:                                              f1_score ▇▄▄▅▅▅▆▇▇▇▇████▄▄▃▃▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▂▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 9.11325
+wandb:                                              Val Loss 0.52354
+wandb:                                               auc_roc 0.62119
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 12.0654
+wandb:        direction_change/avg_angular_dispersion_change 0.52977
+wandb:       direction_change/mean_angle_from_mean_direction 32.37706
+wandb: direction_change/second_derivative_angular_dispersion 0.22059
+wandb:               direction_change/std_angular_dispersion 2.31075
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.30712
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:2_annthyroid  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/eamzmpy9
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_110222-eamzmpy9/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_110446-djlwubfq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:30_satellite 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/djlwubfq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▆▅▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▇▆▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▅▅▇▇▇▅▂▁▁▂▂▃▄▅▄▄▄▄▅▅▆▇▇▇▇████████▇█▇▆▆▆▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▆▆▆█
+wandb:                   direction_change/angular_dispersion ▂▄▄▅▇▇██▇█▇▇▇▇▇▅▅▄▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▅▅▆▆▆▄▆█▃▁▁█▁▅▄▆▄▄▆▆▅▃▃▅▅▄▅▅▅▅▄▅▅▅▅▅▅▅▅▅
+wandb:       direction_change/mean_angle_from_mean_direction ▃▃▆▆▆▆▆▆▆▆▆▆▇▇▆▇▇▇▇▇▇██████▇▇▇▆▆▆▆▆▅▅▅▄▁
+wandb: direction_change/second_derivative_angular_dispersion ▅▆▆▆▇▆██▄▁▅▅▁▇▅▅█▇▇▇▆█▆▅▆▆▅▆▆▆▅▆▆▆▇▆▆▆▆▆
+wandb:               direction_change/std_angular_dispersion ▂▄▇▅▆▆▆▆█▆█▇▅▇▇▄▄▄▂▂▁▁▁▁▁▂▁▁▂▁▂▂▂▁▁▁▁▁▁▂
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▅▇▆▃▁▄▄▄▃▄▃▄▄▄▄▄▄▄▄▄▅▅▆▆▆▇███████████▇▆▄
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 23.38592
+wandb:                                              Val Loss 5.30608
+wandb:                                               auc_roc 0.69325
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 9.10593
+wandb:        direction_change/avg_angular_dispersion_change -0.02899
+wandb:       direction_change/mean_angle_from_mean_direction 42.46281
+wandb: direction_change/second_derivative_angular_dispersion -0.00067
+wandb:               direction_change/std_angular_dispersion 0.41224
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.62574
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:30_satellite  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/djlwubfq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_110446-djlwubfq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_110630-t9wgiwmq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:31_satimage-2 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/t9wgiwmq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▆▅▅▄▄▃▃▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc █▂▂▁▄▄▅▄▆▄▅▆▆▅▅▅▅▅▆▅████████████████████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▄▄▄▄▅▆▆▆▇█
+wandb:                   direction_change/angular_dispersion ▁▂▇█▆▇▇█▇▇▆▇▇▆▆▇▇▇▆▆▆▅▄▄▄▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▅█▇▅▃▅▄▁▃▅▂▅▄▅▇▃▄▄▄▄▅▅▅▅▅▄▅▅▅▄▅▅▅▅▅▅▄▅▅
+wandb:       direction_change/mean_angle_from_mean_direction ▄▄▆▆▆▇▇▇▇▇▇▇████████████▇▇▇▇▇▇▅▅▅▄▄▃▃▂▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▄▄▆▅▃▁▅▅█▄▅▄▃▁▇▁▄▃▄▄▄▄▅▅▄▄▄▄▅▄▄▄▄▄▄▄▄▅▄▄
+wandb:               direction_change/std_angular_dispersion █▇▆▆█▆▆▆█▅▂▃▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score █▄▁▁▁▂▂▂▃▃▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▇███▇▇█████████
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 26.82165
+wandb:                                              Val Loss 4.32857
+wandb:                                               auc_roc 0.99468
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 8.04858
+wandb:        direction_change/avg_angular_dispersion_change -0.00139
+wandb:       direction_change/mean_angle_from_mean_direction 41.77055
+wandb: direction_change/second_derivative_angular_dispersion 0.01781
+wandb:               direction_change/std_angular_dispersion 0.26342
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.91549
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:31_satimage-2  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/t9wgiwmq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_110630-t9wgiwmq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_110834-7m3xywtq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:32_shuttle 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/7m3xywtq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▄▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▆▅▅▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▇▇▇▇███▇▇▇▇▇▆▆▆▅▅▅▅▅▅▆▅▅▅▅▄▄▄▄▅▄▅▄▄▁▃▃▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅█
+wandb:                   direction_change/angular_dispersion ▄▃▃▃▃▂▂▂▂▃▃██▆▅▅▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▁▅▃█▆▅▄▃▆▅▄▆▃▅█▁▄▃▄▃▃▂▃▄▅▄▅▄▄▄▅▄▃▅▅▄▅▄▄▄
+wandb:       direction_change/mean_angle_from_mean_direction ▇▇▆▅▅▅▅▅▅▆██▇▇▇▇▇████████████▇▅▄▄▂▂▁▁▁▁▁
+wandb: direction_change/second_derivative_angular_dispersion ▅▂▂▅▅▄▅▆▁█▄▆▄▂▇▄▃▂▃▆▁▂▃▁▅▆▄▃▃▅▅▃▃▂▅▄▄▃▆▅
+wandb:               direction_change/std_angular_dispersion ▅█▃▂▃▄▇██▆▅▅▅▆▄▄▄▄▃▇▅▆▆▄▆▅▇▆▅▄▂▂▂▁▃▄▂▂▂▃
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇██
+wandb:                                              f1_score ▆▆▆▅▁▆▅▅▆▇██▇▆▆▅▆▅▆▅▆▆▆▅▃▃▂▁▁▁▁▁▁▁▁▁▁▁▂▂
+wandb:                                         learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 196.40137
+wandb:                                              Val Loss 8.02699
+wandb:                                               auc_roc 0.98899
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 6.75068
+wandb:        direction_change/avg_angular_dispersion_change 0.10206
+wandb:       direction_change/mean_angle_from_mean_direction 14.3378
+wandb: direction_change/second_derivative_angular_dispersion 0.02006
+wandb:               direction_change/std_angular_dispersion 2.09656
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.955
+wandb:                                         learning_rate 3e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:32_shuttle  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/7m3xywtq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_110834-7m3xywtq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_112442-swp6d93v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:33_skin 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/swp6d93v
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▅▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▅▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▂▃▅▆▅▄▃▄▃▄▆▅▆▄▅▅▆▆▇▇▇████████▇▇▇▇▇▇▇▆▄▅▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▆▆▆▇█
+wandb:                   direction_change/angular_dispersion ▃▂▃▂█▆▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▅▅▅▅▅▅▄▅▅▅▄▅▃▄▃▁▁▁▂
+wandb:        direction_change/avg_angular_dispersion_change ▆▅▄▆▁▆▅█▁▂▃▅▅▄▆▅▄▅▅▄▃▅▅▅▅▅▆▆▅▇▅▅▅▅▆▇▆▆▅▅
+wandb:       direction_change/mean_angle_from_mean_direction ▅▆███████▆▅▅▅▆▆▆▅▆▇▇█▇▇▇█▇▇▆▆▅▅▄▄▃▄▅▅▃▃▁
+wandb: direction_change/second_derivative_angular_dispersion ▄▃█▃▅▄▄▅▅▄▅▅▄▅▄▆▆▄▄▅▄▅▅▅▄▅▄▆▅▅▄▄▅▅▆▇▁▅▅▅
+wandb:               direction_change/std_angular_dispersion ▃██▄▅▅▅▆▆▆▃▁▁▁▁▁▂▁▂▂▁▂▂▂▂▂▄▃▄▄▄▆▅▁▂▂▂▄▄▃
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇████
+wandb:                                              f1_score ▁▁▁▃▃▆▄▄▅▃▄▃▅▆▆▅▅▆▆▅▆▆▅▆▆██████▇▇▇▇▆▇▆▅▂
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 11.92929
+wandb:                                              Val Loss 0.9729
+wandb:                                               auc_roc 0.22882
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 17.29171
+wandb:        direction_change/avg_angular_dispersion_change -0.00042
+wandb:       direction_change/mean_angle_from_mean_direction 39.15984
+wandb: direction_change/second_derivative_angular_dispersion -7e-05
+wandb:               direction_change/std_angular_dispersion 6.71723
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.17473
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:33_skin  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/swp6d93v
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_112442-swp6d93v/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_113835-tf3wzr1e
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:34_smtp 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/tf3wzr1e
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▅▄▄▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▄▅▂▇██▇▄▆▆▅▅▅▅▄▅▄▅▅▅▅▅▅▅▅▄▅▅▅▃▄▄▄▄▅▄▁▁▆
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▅▅▅▅▆▇▇▇██
+wandb:                   direction_change/angular_dispersion ▇▆▇▆▇▆▆▅████▆▆▆▄▄▄▄▄▅▅▅▅▅▅▄▅▆▆▇▇▆▅▄▄▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▂▁▄█▄▅▄▃▃▂▃▃▃▄▄▃▃▃▃▃▃▄▃▄▃▃▃▄▃▅▃▃▄▅▄▄▁▃
+wandb:       direction_change/mean_angle_from_mean_direction ▅█▇█▇█▇███▇▇▇▇▆▆▆▆▆▆▆▆▅▅▆▅▅▅▅▅▄▄▅▄▄▄▄▃▃▁
+wandb: direction_change/second_derivative_angular_dispersion ▅▄▆▃█▆█▄▆▆▇▅▄▅▅▅▆▆▅▆▅▅▆▅▅▅▅▅▅▅▅▅▇▅▅▄▁▅▃▅
+wandb:               direction_change/std_angular_dispersion ▇█▇▅▃▃▃▂▂▃▂▂▂▁▁▁▁▁▂▂▂▂▂▁▁▁▁▂▂▂▄▃▄▄▅▅▅▅▆▅
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▇▇████
+wandb:                                              f1_score ██▇▅▁▁▁▁▅▅▅████▇▅▅▅▅▅▅███████▅█▅▅▅▅▅▅▅▅▅
+wandb:                                         learning_rate ██████████████████████████████████████▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 14.42307
+wandb:                                              Val Loss 0.77643
+wandb:                                               auc_roc 0.86697
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 14.00182
+wandb:        direction_change/avg_angular_dispersion_change -0.45171
+wandb:       direction_change/mean_angle_from_mean_direction 23.97589
+wandb: direction_change/second_derivative_angular_dispersion -0.13282
+wandb:               direction_change/std_angular_dispersion 5.73325
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.33333
+wandb:                                         learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:34_smtp  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/tf3wzr1e
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_113835-tf3wzr1e/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115603-w6wzlom7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:35_SpamBase 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/w6wzlom7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▅▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▆▅▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▄▅▁▂▄▅▆▆▆▆▇▇▇▇▇▇▇█▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▅▅▆▄
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▄▄▅▅▆▇▇█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▅▆▆▇████▇▇▇▆▆▅▅▅▄▄▃▃▃▃▃▂▂▂▂▃▃▃▃▃▃▃▃▄
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▃▁▅▅▄▄█▂▁▂▄▂▁▂▃▅▃▂▂▃▃▂▃▃▃▂▃▃▄▄▂▃▃▃▃▃▅▃
+wandb:       direction_change/mean_angle_from_mean_direction ▅▅▅▇████▇▇▇▆▄▄▄▄▄▃▃▃▃▃▂▂▂▂▂▂▂▄▅▅▅▅▅▅▄▃▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▇█▆▄▄▆▅▃▄▆▂▁▁▆▂▆▄▅▅▅▃▄▄▃▃▄▄▃▄▅▄▄▄▄▃▄▄▃▄▃
+wandb:               direction_change/std_angular_dispersion ▂▁▁▁▂▃▃▃▆▇█▆▇▇▆▃▅▃▄▃▄▃▃▃▂▂▁▁▁▁▁▁▁▂▂▁▁▁▁▃
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▂▃▆▆▄▁▁▃▅▅▄▅▄▅▅▆▇▇██▇█▇▇▇▆▆▆▆▆▆▅▄▄▄▄▃▄▃▃
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 44.1707
+wandb:                                              Val Loss 14.55963
+wandb:                                               auc_roc 0.69742
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 14.2076
+wandb:        direction_change/avg_angular_dispersion_change -0.01992
+wandb:       direction_change/mean_angle_from_mean_direction 31.50305
+wandb: direction_change/second_derivative_angular_dispersion 0.02388
+wandb:               direction_change/std_angular_dispersion 0.79676
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.69625
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:35_SpamBase  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/w6wzlom7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115603-w6wzlom7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115724-vnhqco64
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:36_speech 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/vnhqco64
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▅▅▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▇▆▅▄▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▅▅▄▆▄▄▆▆▇▅█▄▅▆▆▆▆▆▅▄▃▂▃▄▃▂▁▂▂▁▁▁▂▂▃▄▄▅▄▄
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▁▁▁▁▁▂▂▂▂▃▇▇▇█▇▇▇▇▇▇▇███▇▇▅▅▅▄▃▃▃▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▆▆▆▆▆▆▆▆▆▆▆▆██▄█▇▁▃▅▁█▆▆▆▅▆▇▄▆▅▅▆▆▆▆▆▆▆▅
+wandb:       direction_change/mean_angle_from_mean_direction ▁▁▁▁▁▁▁▁▂▂▃▃▂▃▃▄▄▅▇▇▇██▇▇▇▇▇▇▇▇▆▆▆▆▆▆▅▅▃
+wandb: direction_change/second_derivative_angular_dispersion █▇▆▅▅▅▅▅▄▅▄▅▇▇▅▂▆▁▆▆▆▂▆▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb:               direction_change/std_angular_dispersion ▃▁▁▁▁▁▁▂▂▂▃▃▃▄█▅▄▆▆▇▅▆▆▅▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▆▆▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score ██▅██▅▅▅▅▅█▅▅▅▅▅▅▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 410.41447
+wandb:                                              Val Loss 387.54197
+wandb:                                               auc_roc 0.37953
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 3.93584
+wandb:        direction_change/avg_angular_dispersion_change -0.00645
+wandb:       direction_change/mean_angle_from_mean_direction 54.20099
+wandb: direction_change/second_derivative_angular_dispersion -0.00284
+wandb:               direction_change/std_angular_dispersion 0.04293
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:36_speech  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/vnhqco64
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115724-vnhqco64/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115857-wmudtqb9
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:37_Stamps 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/wmudtqb9
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▅▅▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▆▆▅▄▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇▅▅▅▃▁▂▃▃▁▅▆▆▇▆▇█▇▆▅▆▅▆▆▇▇▇▆▇▆▆▆▇████▇▇▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▅▅▆▆▇█
+wandb:                   direction_change/angular_dispersion ▂▂▁▅▁▄▅▅▄▅▅▆▆▅▅▆▇▆▆▆█▇▇▆▇▅▅▁▁▂▁▃▅▄▇▆▂▃▃▃
+wandb:        direction_change/avg_angular_dispersion_change ▆▃▃▄▄▃▅▅▅█▄▃▅▅▄▃▆▅▅▅▃▆▃▂▃▃▃▄▃▃▃▅▄▃▄▅▄▁▂▄
+wandb:       direction_change/mean_angle_from_mean_direction ▇▆▅▅▅▆▆▆▇▇▆▇▆▆▆▆▆▆▇▆▆▅▆▅▅▅▄▄▃▁▄▄▅▆█████▆
+wandb: direction_change/second_derivative_angular_dispersion ▃▅▆▆▅▂▁▇▃▅▆▅▅▅▅▄▅▄▄▄█▅▄▅▄▅▄▅▆▄▅▅▅▄█▂▄▄▁▅
+wandb:               direction_change/std_angular_dispersion ▁▁▄▁█▃▃▂▁▄▃▃▃▁▂▄▅▆▄▃▂▂▃▂▂▂▂▂▂▁▂▃▄▆▄▅▂▂▄▂
+wandb:                                                 epoch ▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▅▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇█
+wandb:                                              f1_score ▇▄▁▁▂▆▅▄▆▄██▇▇█▇▇█▇▆▆▇▅██▇▆▇▄▅▆▇█▇█▇▆▅▆▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 3.30765
+wandb:                                              Val Loss 0.70829
+wandb:                                               auc_roc 0.88421
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 16.28188
+wandb:        direction_change/avg_angular_dispersion_change 0.21791
+wandb:       direction_change/mean_angle_from_mean_direction 66.41672
+wandb: direction_change/second_derivative_angular_dispersion 0.02598
+wandb:               direction_change/std_angular_dispersion 2.18386
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.35443
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:37_Stamps  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/wmudtqb9
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115857-wmudtqb9/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_115928-gb85gh04
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:38_thyroid 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/gb85gh04
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▅▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc █▄▂▁▄▃▂▂▁▂▃▁▁▃▃▃▆▇▇▇▇██████████▇▇▇▇▇███▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▄▄▄▄▅▅▅▆▆▇▇▇▇█
+wandb:                   direction_change/angular_dispersion ▃▅▆▆▇▇▆▇▇▇▇▇▆▆███▇▇▇▃▄▃▄▃▃▂▂▂▂▁▂▂▂▁▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▆█▃▅▅▅▅▅▆▃▃▃▃▄▂▃▅▄▃▇▁▅▄▁▃▅▄▃▁▂▇▅▂▂▃▄▃▅▂▄
+wandb:       direction_change/mean_angle_from_mean_direction ▅▅▄▃▃▃▃▃▄▅▆▆▆▆▆▇▇█▇█▇▇▇████████▇▇▇▆▄▄▃▂▁
+wandb: direction_change/second_derivative_angular_dispersion ▂▂▄▄▅▂▃▃▂▁▃█▄▃▃▄▂▃▂▃▂▃▄▃▄▃▄▃▄▃▄▂▂▃▄▃▂▃▃▂
+wandb:               direction_change/std_angular_dispersion ▄▃▄▁▁▂▃▃▃▃▅▅▂▃█▁▂▄▃▃▄▄▃▄▄▅▅▅▅▅▄▆▅▄▃▄▃▂▄▂
+wandb:                                                 epoch ▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇▇▇▇▇▇▇██
+wandb:                                              f1_score █▅▄▄▄▄▄▅▃▂▃▂▂▁▂▂▁▁▁▁▁▃▃▇▇▆█▇█████▇▇█▆▇██
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 4.21057
+wandb:                                              Val Loss 1.47757
+wandb:                                               auc_roc 0.9664
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 17.62256
+wandb:        direction_change/avg_angular_dispersion_change -0.0595
+wandb:       direction_change/mean_angle_from_mean_direction 36.85701
+wandb: direction_change/second_derivative_angular_dispersion 0.05223
+wandb:               direction_change/std_angular_dispersion 3.35237
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.72043
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:38_thyroid  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/gb85gh04
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_115928-gb85gh04/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_120102-sfc5vi2s
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:39_vertebral 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/sfc5vi2s
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▇▆▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▄▅▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▅▇████▇█████▇█▇▆▆▇▇▇▇▆▆▇▆▆▅▆▆▅▅▄▄▃▂▂▂▁▂
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▅▅▅▅▆█
+wandb:                   direction_change/angular_dispersion ▁▆▇▇▄▄▆▆▇▇████▆▇▅▄▆▅▄▃▃▃▂▄▃▃▃▄▂▃▄▄▅▄▅▄▂▃
+wandb:        direction_change/avg_angular_dispersion_change ▅▇▄▅▆▄▅▅▆▆▅▅▅▅▅▆▅▆▆▅█▆▆▅▆▄▄▂▁▄▆▃▄▅▄▆▁▄▃▇
+wandb:       direction_change/mean_angle_from_mean_direction ▇▇▆▅▄▃▂▂▂▁▁▁▁▁▁▁▁▁▃▃▃▃▅▆▇▇▇▇▇▇██▇███▇▇▇▆
+wandb: direction_change/second_derivative_angular_dispersion ▅▇▅▄▅▅▄▅▅▅▅▅▅▆▆▅▅▅▅▅▅▆▅▅▅▅█▄▄▆▅▇▆▁▅▆▃▇▇▇
+wandb:               direction_change/std_angular_dispersion ▂▂▅▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▁▂▅▃▆▆▄▅▄▂▄▄▃▅▇▄▃█
+wandb:                                                 epoch ▁▁▁▂▂▂▂▂▂▂▂▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▂▃▃▅▇███████▇█▇▇▇▄▄▄▃▃▅▂▃▁▁▂▂▂▂▂▂▂▁▂▂▂▁▂
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 1.65134
+wandb:                                              Val Loss 0.36229
+wandb:                                               auc_roc 0.42184
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 17.15227
+wandb:        direction_change/avg_angular_dispersion_change -0.42386
+wandb:       direction_change/mean_angle_from_mean_direction 68.39054
+wandb: direction_change/second_derivative_angular_dispersion 0.01385
+wandb:               direction_change/std_angular_dispersion 2.15191
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.14851
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:39_vertebral  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/sfc5vi2s
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_120102-sfc5vi2s/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_120133-4fehp2w0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:3_backdoor 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/4fehp2w0
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▆▅▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▅▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇█▇█▇▆▇▇▇▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▅▆▆▄▄▄▄▄▄▄▄▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▆▆▇█
+wandb:                   direction_change/angular_dispersion █▆▂▂▄▄▄▃▃▃▃▃▂▁▁▂▃▃▄▄▄▄▄▄▄▇▇▆▆▇▆▆▆▆▇▄▅▅▅▄
+wandb:        direction_change/avg_angular_dispersion_change █▅▄▃▅▅▃▄▄▃▄▃▄▄▄▄▄▄▄▄▄▄▄▄▄▂▂▄▄▅▇▅▄▁▆▁▃▄▅▅
+wandb:       direction_change/mean_angle_from_mean_direction █▅▂▁▁▃▃▃▃▄▃▃▂▁▁▂▃▃▆▇▇▇██▇▆▆▇▇█▆▆▆▆▅▄▃▃▂▂
+wandb: direction_change/second_derivative_angular_dispersion ▂▂▇█▅▅▃▅▅▄▅▅▅▅▅▅▄▄▅▅▅▅▆▅▄▆▄▃▆▄▆▇▁▄▇▆▆▄▃▇
+wandb:               direction_change/std_angular_dispersion ▆▅▄█▇▃▂▂▂▂▂▂▂▂▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▂▂▃▄▃▄▄▄▄▅
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇██
+wandb:                                              f1_score ███████████████████████████████████▁▁▁▁▁
+wandb:                                         learning_rate ███████████████████████████████████████▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 1307.28958
+wandb:                                              Val Loss 187.01807
+wandb:                                               auc_roc 0.6953
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 14.90208
+wandb:        direction_change/avg_angular_dispersion_change -0.36805
+wandb:       direction_change/mean_angle_from_mean_direction 20.2326
+wandb: direction_change/second_derivative_angular_dispersion -0.08167
+wandb:               direction_change/std_angular_dispersion 2.27548
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0
+wandb:                                         learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:3_backdoor  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/4fehp2w0
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_120133-4fehp2w0/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_121845-j65ifnha
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:40_vowels 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/j65ifnha
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▆▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▅▅▅▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▁▂▄█▇▇▇▆▆▅▅▄▄▄▄▄▄▅▅▅▇▇█████████▇▇▆▅▅▅▅▅
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▅▆▆▆▇▇█
+wandb:                   direction_change/angular_dispersion ▁▁▂▁▁▃▃▆▇▆▇▆▆▇▇▇███▆██▇▅▅▃▃▂▂▃▃▃▃▂▂▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▅▁█▃▄▃▃▃▁▁▅▄▃▂▁▇▁▂▇▃▃▄▂▃▃▄▄▄▂▃▄▄▄▄▂▄▄▃▃
+wandb:       direction_change/mean_angle_from_mean_direction ▁▂▅▆▇▆▆▆▆▆▆▆▅▅▅▆▇▇▇▆▆▆▇▇▇▇██▇▇▆▇▇▇▇▇▇▆▆▃
+wandb: direction_change/second_derivative_angular_dispersion ▆▅▅▆▅▅▇▆▅▆▅▆▅▇▇▅▅▆█▁▃▄▄▆▅▆▅▅▅▆▅▆▆▆▅▆▅▆▆▅
+wandb:               direction_change/std_angular_dispersion ▁▂▁▁▁▆▃▃▃▄▃▃▂▂▂▇█▄▅▆▆▆▃▃▂▁▁▁▁▁▁▂▂▂▂▃▁▂▂▂
+wandb:                                                 epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:                                              f1_score ▁▁▂▇▄▄▃▄▃▄▃▃▄▄▄▃▄▃▄▃▄▄█▇█▇█▇▇█▆▅▆▅▅▄▄▄▃▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 5.27546
+wandb:                                              Val Loss 2.21139
+wandb:                                               auc_roc 0.69687
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 13.19807
+wandb:        direction_change/avg_angular_dispersion_change -0.84979
+wandb:       direction_change/mean_angle_from_mean_direction 64.32971
+wandb: direction_change/second_derivative_angular_dispersion -0.14743
+wandb:               direction_change/std_angular_dispersion 2.59365
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.28
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:40_vowels  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/j65ifnha
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_121845-j65ifnha/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_121931-az0e0gaq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:41_Waveform 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/az0e0gaq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▅▄▃▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▆▅▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▃▃▃▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▂▁▁▁▃▃█▇▇█▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▅▅▅█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▁▂▂▁▂▃▄▃▃▃▃▅▅▅▅██▇▇██▅▄▃▃▄▄▄▄▂▃▃▂▂▃▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▄▄▃▄▃▄▅▆▄▂▃▄▄▄▄▃█▅▄▄▃▃▃▄▃▅▃▂▄▄▃▃▃▄▃▄▄▁
+wandb:       direction_change/mean_angle_from_mean_direction ▂▃▃▃▃▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▆▆▇███████▇▆▆▆▆▄▄▃▁▁
+wandb: direction_change/second_derivative_angular_dispersion █▇▅▆▆▅▆▅▆▄▆▅▅▅▃▇▃▇▁▅▇▆▆▅▆▅▆▆▆▅▆▆▇▅▅▅▆▄█▆
+wandb:               direction_change/std_angular_dispersion ▁▂▃▂▂▃▃▅▇█▅▅▅█▆▆▅▇█▇▇▇█▇▇▂▂▂▂▂▂▃▆▃▃▂▃▃▃▄
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▂▂▂▃▄▄▄▅▅▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇█████
+wandb:                                              f1_score ▅▃▅▂▂▃▃▄▄▄▄▃▄▃▃▃▄▃▄▄▃▃▄▃▃▄▄▄▃▅▅▆▅▆▅▅▂▃▁█
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 8.39785
+wandb:                                              Val Loss 1.78672
+wandb:                                               auc_roc 0.75141
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 10.54291
+wandb:        direction_change/avg_angular_dispersion_change -0.19783
+wandb:       direction_change/mean_angle_from_mean_direction 63.42413
+wandb: direction_change/second_derivative_angular_dispersion -0.01436
+wandb:               direction_change/std_angular_dispersion 0.69123
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.15
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:41_Waveform  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/az0e0gaq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_121931-az0e0gaq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122100-sagvb23h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:42_WBC 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/sagvb23h
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▇▆▅▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▇▆▅▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ███▇▇▁▁▂▃▆▆▅▅▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇████████████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▆▆▇█
+wandb:                   direction_change/angular_dispersion ▁▁▂▃▃▃▃▃▄▄▅▆▆▆▆▇▇▆▅▆▇▇▆█▇▇▇▆▆▄▅▆▄▃▃▃▄▂▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▃▆▄▄▄▄▅▄▃▄▇▄▃█▇▆▄▆▇▄▅▇▆▅▂▅▅▆▁▅▅▄▅▄▄▅▄▅▆▅
+wandb:       direction_change/mean_angle_from_mean_direction ▄▇▇███▅▄▁▁▁▁▂▃▂▂▅▄▄▄▄▄▄▄▅▄▄▇▇▇▆▆▆▆▇▆▆▆▅▅
+wandb: direction_change/second_derivative_angular_dispersion ▇▇▆▅▄▆▅▆▅█▆▇▂▁▆▅▆▆▆▄▄▄▄▅▅▅▇▆▆▆▅▆▇▄▆▆▇▄▇▇
+wandb:               direction_change/std_angular_dispersion ▁▁▁▂▁▂▅█▆▄▇▆▂▃▃▄▃▃▂▃▂▃▂▃▂▃▂▁▂▂▄▄▃▄▁▂▄▂▂▃
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇█
+wandb:                                              f1_score ███▇▇▆▄▂▁▁▁▂▃▄▃▃▃▃▄▅▅▅▆▅▄▅▅▆▆▆▅▆▅▇██████
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 3.3218
+wandb:                                              Val Loss 0.67115
+wandb:                                               auc_roc 0.99298
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 15.14972
+wandb:        direction_change/avg_angular_dispersion_change 0.68716
+wandb:       direction_change/mean_angle_from_mean_direction 65.54741
+wandb: direction_change/second_derivative_angular_dispersion 0.09648
+wandb:               direction_change/std_angular_dispersion 1.87029
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.84783
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:42_WBC  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/sagvb23h
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122100-sagvb23h/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122131-9sadn6ue
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:43_WDBC 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/9sadn6ue
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▆▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▄▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇█▆▅▅▃▅▄▁▁▄▁▂▃▅▆▅▅▅▅▇▆▇▇▇█████▇▇▇▇▆▇████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▅▅▅▆▆▆▆█
+wandb:                   direction_change/angular_dispersion ▂▁▁▁▁▃▂▄▄▄▅▅▅▅▆▆▆▇▇█▇▇▇▇▇▄▃▃▃▃▃▃▃▃▁▂▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▃▃▃▅▄▄▅▅▃▆▁▃▅▅█▆▃▂▄▁▄▂▃▅▂▄▃▄▃▃▄▂▃▃▅▅▂▄
+wandb:       direction_change/mean_angle_from_mean_direction ▁▂▂▂▃▅▅▆▇▇▇█████▇▆▇▇▄▅▅▅▄▄▄▄▄▅▆▆▆▇▇▇▇▇▆▅
+wandb: direction_change/second_derivative_angular_dispersion ▄▄▄▃▄▄▅▂▄▃▃▄▄▄▂▅▁▃▅▃▄▄▆█▃▃▃▅▃▄▄▃▄▄▃▃▄▄▄▄
+wandb:               direction_change/std_angular_dispersion ▃▂▁▂▂▄▇▇▅▆▃██▇▆▇▄▄▆▆▄▃▂▃▃▂▂▃▃▃▃▃▄▂▂▂▃▂▂▂
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score ▃▁▁▃▄▁▁▁▅▂▆▆▄▄▄▁▄▆▄▄▄▄▄▆▆▆▆▆▆███▆▆▆▁▆▇▇▇
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 12.75153
+wandb:                                              Val Loss 4.41868
+wandb:                                               auc_roc 0.99555
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 8.52078
+wandb:        direction_change/avg_angular_dispersion_change 0.0784
+wandb:       direction_change/mean_angle_from_mean_direction 64.92116
+wandb: direction_change/second_derivative_angular_dispersion 0.01707
+wandb:               direction_change/std_angular_dispersion 0.71712
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.82609
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:43_WDBC  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/9sadn6ue
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122131-9sadn6ue/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122205-dcz9dap1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:44_Wilt 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/dcz9dap1
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▅▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▅▅▅▄▃▃▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ██████████████████▅▄▄▃▂▂▂▂▂▂▂▃▂▂▃▂▂▃▁▁▃▃
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▅▅█
+wandb:                   direction_change/angular_dispersion ▅▅▅▅▅▅▅▄▅▄▃▃▆▆█▅▄▄▄▃▃▃▃▃▃▃▃▃▂▃▂▂▃▃▃▃▂▂▂▁
+wandb:        direction_change/avg_angular_dispersion_change █▂▄▄▄▅▄▄▄▄▄▄▄▄▅▅▃▅▄▅▄▄▄▄▄▄▄▄▄▄▄▄▅▃▄▅▄▁█▃
+wandb:       direction_change/mean_angle_from_mean_direction ▃▂▂▂▂▁▂▃▃▄▅▆▆▇█▇▇▇▇▇▇▇▇▇▇████████▇▇▆▇▅▅▁
+wandb: direction_change/second_derivative_angular_dispersion █▄▄▃▃▃▄▃▄▄▃▃▃▃▂▃▃▃▃▃▃▄▃▃▃▃▃▃▃▄▃▃▄▃▄▄▄▁▃▄
+wandb:               direction_change/std_angular_dispersion ▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▁▂▂██▃▂▁▂▂▂▁▂▂▂▂▁▂▂▂▂▃▅▅▄
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▇▇███████
+wandb:                                              f1_score ▅███▇▇▇▇▆▇▇▆▇▇▇▅▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 2.78967
+wandb:                                              Val Loss 0.47971
+wandb:                                               auc_roc 0.18007
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 15.01512
+wandb:        direction_change/avg_angular_dispersion_change -0.26859
+wandb:       direction_change/mean_angle_from_mean_direction 42.48264
+wandb: direction_change/second_derivative_angular_dispersion 0.21977
+wandb:               direction_change/std_angular_dispersion 2.93748
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.00778
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:44_Wilt  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/dcz9dap1
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122205-dcz9dap1/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122348-xd532p3f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:45_wine 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/xd532p3f
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▆▄▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▆▆▄▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▂▄▄▇▇▇██▇▇▇▇█████████████████████▇▇▇▇▇▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▃▃▃▄▄▄▅▅▆▆█
+wandb:                   direction_change/angular_dispersion ▁▁▁▂▂▂▂▂▂▂▂▂▃▄▃▃▄▄▅▅█▇▇▆▆▅▄▄▄▄▅▅▅▅▅▃▃▃▄▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▃▃▃▃▃▄▄▃▂▅▅▃▃▃▆▅▄▄▂▁█▅▁▆▂▄▅▂▃▂▄▃▃▂▃▄▂▂
+wandb:       direction_change/mean_angle_from_mean_direction ▁▃▅▅▇▇▇▇▇▇████████▇▇██▇▇██▇▇▇▇▇▇▇▇█▇███▇
+wandb: direction_change/second_derivative_angular_dispersion ▅▅▅▅▅▄▅▄▁▃▃▇▂▃▃▆▄▆▃█▆▇▃▄▅▆▅▅▅▅▅▄▅▄▅▄▆▆▆▅
+wandb:               direction_change/std_angular_dispersion ▁▁▁▁▁▃█▆▆█▇▄█▇▇▅▅▄▄▄▅▅▄▃▂▅▂▂▁▁▂▂▂▃▃▃▃▃▄▂
+wandb:                                                 epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇████
+wandb:                                              f1_score ▅▁▁▂▃▇▆▇▆▄▇▇▇█▇██████████████▇▇▇▇▆▅▅▅▅▆▅
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 4.53269
+wandb:                                              Val Loss 1.30402
+wandb:                                               auc_roc 0.9671
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 11.28695
+wandb:        direction_change/avg_angular_dispersion_change 0.20799
+wandb:       direction_change/mean_angle_from_mean_direction 73.65322
+wandb: direction_change/second_derivative_angular_dispersion 0.05853
+wandb:               direction_change/std_angular_dispersion 1.03264
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.78082
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:45_wine  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/xd532p3f
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122348-xd532p3f/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122419-dq7kpzjz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:46_WPBC 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/dq7kpzjz
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▆▅▅▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▅▅▄▃▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▁▁▁▁▁▁▁▂▂▃▄▇▇▇▇███████▇██▇█▇▇▆▆▅▅▅▅▄▃▂▂▂
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▄▄▄▄▄▅▇▇▇█
+wandb:                   direction_change/angular_dispersion ▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▅▅▆▇▆▇█▇▇▇▆██▇▇▆▄▄▂▂▂▂▃▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▅▄▄▅▅▄▅▄▄▅▄▂▅█▁▄▃▄█▃▆▅▃▃▄▇▅▅▃▄▅▄▄▄▄▅▅▄▄▆
+wandb:       direction_change/mean_angle_from_mean_direction ▁▁▁▁▁▂▄▆▆▆▇█▇▇█████▇▇██▇▇▅▆▄▃▃▅▆▇▇█▇▆▇▇▆
+wandb: direction_change/second_derivative_angular_dispersion ▅▄▅▅▅▅▅▄▄▄▅▅▇▅▄▃█▅▆█▁▇▄▅▄▄▆▄▄▅▅▅▄▆▅▆▆▆▅▄
+wandb:               direction_change/std_angular_dispersion ▃▁▁▁▁▂▁▁▁▂▁▁▁█▇▄▇▇▃▄▅▅▄▆▅▃▃▂▂▃▂▂▃▃▂▅▃▃▃▃
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:                                              f1_score ▂▃▂▂▂▄▄▅▅▅▇▇▇█▇▇▇▇▇▇▇▆▇▆▆▆▅▅▄▄▄▄▄▄▄▂▁▁▁▂
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 16.99704
+wandb:                                              Val Loss 10.63147
+wandb:                                               auc_roc 0.53155
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 9.15068
+wandb:        direction_change/avg_angular_dispersion_change -0.01305
+wandb:       direction_change/mean_angle_from_mean_direction 67.27114
+wandb: direction_change/second_derivative_angular_dispersion -0.01693
+wandb:               direction_change/std_angular_dispersion 0.83747
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.38983
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:46_WPBC  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/dq7kpzjz
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122419-dq7kpzjz/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122445-u65i5wf5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:47_yeast 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/u65i5wf5
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▆▆▆▅▄▄▄▃▃▃▃▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▆▅▄▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▃▄▆▇▇▆█▆▇▆▇▆█▇▇█▇▆▇▅▆▅▅▆▅▅▅▄▄▄▂▃▂▂▂▂▁▁▁▁
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▅▅▅█
+wandb:                   direction_change/angular_dispersion ▅▄▄▆▃▃▄▅▅▅▄▃▃▃▃▆▅▆▆▅▅█▆▇▆▅▃▃▃▄▄▄▂▂▃▁▁▁▃▂
+wandb:        direction_change/avg_angular_dispersion_change ▅▅▄▄▇▅▃▅▄▅▅▄▄▅▅▆█▆▃▅▅▄▅▆▆▇▆█▇▃▁▇▄▅▆▅▆▅▆▅
+wandb:       direction_change/mean_angle_from_mean_direction ▆▆▆▇▅▅▅▂▂▁▁▁▁▁▁▁▂▃▃▃▆▇▇▇██████████████▇▆
+wandb: direction_change/second_derivative_angular_dispersion ▁▂▄▄▅▆▇▄▅▄▄▅▄▄▄▄▄▄▆█▄▅▄▃▅▄▆▂▄▃▅▄▄▃▇▆▄▄▄▄
+wandb:               direction_change/std_angular_dispersion ▁▂▄▄▄▃▃▂▂▂▁▂▂▂▁▄▃▄▄▅▄▅▄▆▄▅▄▅▅▅▇▇█▆▆▄▂▂▂▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▇▇▇▇▇▇▇███
+wandb:                                              f1_score ▃▅▅▅▅▃▃▅▅▄▅▅█▇▄▃▄▃▄▄▃▄▄▄▃▃▄▄▃▂▂▂▁▂▁▁▁▁▁▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 2.39617
+wandb:                                              Val Loss 0.49998
+wandb:                                               auc_roc 0.37792
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 17.70254
+wandb:        direction_change/avg_angular_dispersion_change 0.05451
+wandb:       direction_change/mean_angle_from_mean_direction 58.46461
+wandb: direction_change/second_derivative_angular_dispersion 0.05258
+wandb:               direction_change/std_angular_dispersion 1.7614
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.41617
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:47_yeast  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/u65i5wf5
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122445-u65i5wf5/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122519-mqmsxun1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:4_breastw 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/mqmsxun1
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▅▄▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▆▅▆▄▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc █████▁▁▁▄▄▆▇▇▇▇█████████████████████████
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▄▄▅▅▆██
+wandb:                   direction_change/angular_dispersion ▂▁▁▁▂▇▇▆▆▆▅▅▅▇▇▄▅▅▆▆▅▅▄▃▂▄▄▄▄▄██▇▅▆▄▄▄▄▃
+wandb:        direction_change/avg_angular_dispersion_change ▅▃▄▅▅█▅▆▄▅▃▄▄▅▂▃▂▁▆▁▄▄▄▅▃▃▃▅▅▄▄▅▄▅▄▇▂▅▄▃
+wandb:       direction_change/mean_angle_from_mean_direction ▃▇███▄▄▃▂▁▂▂▁▂▂▂▂▂▂▂▃▃▃▂▂▃▂▄▄▄▅▅▅▅▆▆▇▇▇▇
+wandb: direction_change/second_derivative_angular_dispersion ▄▃▄▁▆▄▄▅▁▅▃█▃▅▃▂▅▅▃▅▄▅▇▄▄▄▄▃▄▄▅▄▄▄▂▂▆▇▆▅
+wandb:               direction_change/std_angular_dispersion ▂▂▁▁▁▅▃▆▃▂█▄▇▅▄▄▂▄▅▃▃▃▃▆▃▅▄▆▄▄▅▃▃▂▁▃▄▅▃▃
+wandb:                                                 epoch ▁▁▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇█████
+wandb:                                              f1_score █████▇▇▆▆▅▁▁▁▃▄▃▅▆▇▇▇▇▇▇▇███████████████
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 2.74625
+wandb:                                              Val Loss 0.64449
+wandb:                                               auc_roc 0.98673
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 14.01328
+wandb:        direction_change/avg_angular_dispersion_change 0.06364
+wandb:       direction_change/mean_angle_from_mean_direction 65.24306
+wandb: direction_change/second_derivative_angular_dispersion 0.00119
+wandb:               direction_change/std_angular_dispersion 1.59208
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.95783
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:4_breastw  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/mqmsxun1
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122519-mqmsxun1/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_122543-bvxkjwoy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:5_campaign 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/bvxkjwoy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▇▇▅▅▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▅▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▂▁▁▂▃▂▂▃▄▃▃▄▆▅▅▆▆██▇▇▆▅▄▄▄▄▄▄▄▅▅▅▅▅▅▄▄▅▄
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▅▆▇▇█
+wandb:                   direction_change/angular_dispersion ██▇▇▇▆▆▆▄▄▃▃▃▃▃▃▃▂▃▃▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change █▁▆▃█▃▃▄▅▄▄▄▅▅▅▄▅▆▅▅▆▅▅▄▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅▅
+wandb:       direction_change/mean_angle_from_mean_direction ▆▁▁▁▁▆▇█▇▆▆▆▇▇▇▆▆▆▇▇▇▇▆▇▇▇▇███████▇▇▇▆▆▅
+wandb: direction_change/second_derivative_angular_dispersion ▆▅▇█▁▄▂▅▅▆▆▅▅▆▆▆▅▅▆▅▅▅▅▅▅▅▅▅▆▅▅▆▅▅▆▅▆▆▅▆
+wandb:               direction_change/std_angular_dispersion ▂▂▂▅█▆▄▅▆▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                                 epoch ▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇███
+wandb:                                              f1_score ▃▁▃▂▃▂▄▅▅▄▅▆▆▅▇▆▇▇▇█▇▇▇▆▇▅▆▅▃▃▄▄▅▅▅▅▅▅▅▄
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 228.19181
+wandb:                                              Val Loss 20.86258
+wandb:                                               auc_roc 0.69789
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 2.75355
+wandb:        direction_change/avg_angular_dispersion_change -0.15048
+wandb:       direction_change/mean_angle_from_mean_direction 46.24964
+wandb: direction_change/second_derivative_angular_dispersion -0.0291
+wandb:               direction_change/std_angular_dispersion 0.39992
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.41767
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:5_campaign  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/bvxkjwoy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_122543-bvxkjwoy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_123834-le7zgbnd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:6_cardio 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/le7zgbnd
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▆▅▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▆▅▄▄▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc █▇▇▄▄▂▂▁▂▃▃▂▂▂▁▂▂▁▂▂▂▂▃▃▃▄▅▄▅▅▆▇▇████▇▇█
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▅▅▆▇▇▇█
+wandb:                   direction_change/angular_dispersion ▁▂▂▆▆▅▅▆▇▇▇▆▆▆▇▆▇▇▇████▆▆▆▅▄▄▄▄▄▃▃▂▂▂▂▂▂
+wandb:        direction_change/avg_angular_dispersion_change ▄▅▅▅▁▄▇▅▂▇▄▃▆▆▄▄█▃▅▃▇▆▇▄▃▃▅▅▄▂▃▄▄▆▆▅▄▃▅▄
+wandb:       direction_change/mean_angle_from_mean_direction ▁▂▄▅▆▆▆▆▆▆▆▅▅▅▅▄▅▄▄▄▄▄▄▅▅▅▆▆▇▇▇▇███▇▇▇▆▅
+wandb: direction_change/second_derivative_angular_dispersion ▅▆▆▅▅▆▆▆▅▆▇▅▁▅▆▄▄▆▆▄▄█▆▆▇▄▆▅▅▆▆▅▆▅▆▆▆▆▅▆
+wandb:               direction_change/std_angular_dispersion ▁▃▃█▅▇█▇▆▃▃▃▄▄▆▃▃▃▃▃▂▃▃▂▃▂▂▂▂▂▃▃▁▂▂▂▂▃▂▂
+wandb:                                                 epoch ▁▁▁▁▂▂▂▂▂▃▃▃▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇███
+wandb:                                              f1_score █▇▇▄▄▂▂▁▂▁▂▂▂▂▃▃▂▃▃▂▃▄▃▄▄▅▅▅▅▅▅▇▇▇▇▇▇▇▇▆
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 10.26883
+wandb:                                              Val Loss 2.7891
+wandb:                                               auc_roc 0.95538
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 10.46992
+wandb:        direction_change/avg_angular_dispersion_change 0.04355
+wandb:       direction_change/mean_angle_from_mean_direction 59.93858
+wandb: direction_change/second_derivative_angular_dispersion 0.02626
+wandb:               direction_change/std_angular_dispersion 1.33971
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.72727
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:6_cardio  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/le7zgbnd
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_123834-le7zgbnd/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_123928-ec3l4drw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:7_Cardiotocography 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ec3l4drw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▄▄▄▃▃▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▆▆▅▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▇████▇▇▆▅▁▃▃▂▂▂▁▂▁▁▂▂▁▂▂▂▂▂▁▂▂▃▃▃▅▅▇███▇
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▄▄▅▅▅▅▅▆▆▆▇█
+wandb:                   direction_change/angular_dispersion ▂▂▂▅▆▆▆▇▇▇▇▇▇███▇▇▅▄▃▃▃▃▂▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▃▃▇▆█▆▃▄▄▃▂▂▄▁▂▃▃▄▅▅▆▃▅▁▃▄▃▃▃▁▃▃▂▃▄▃▄▄▃▄
+wandb:       direction_change/mean_angle_from_mean_direction ▄▅▅▅▄▂▂▂▂▂▁▂▁▁▁▃▃▄▄▄▄▅▅▆▆▆▆▆▆▆▇▇█████▆▆▄
+wandb: direction_change/second_derivative_angular_dispersion ▄▅▄▃▄▂█▃▄▂▂▅▆▂▄▆▃▅▅▁▆▅▁▅█▁▅▃▂▃▄▄▆▃▅▃▂▅▂▅
+wandb:               direction_change/std_angular_dispersion ▂▂▁▂██▇▅▄▅▄▂▄▃▃▃▄▇▆▅▂▄▄▂▃▃▃▃▃▃▂▂▂▂▂▃▃▂▃▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅▆▆▆▇▇▇▇█
+wandb:                                              f1_score █▇█▇▅▃▄▃▂▂▂▂▂▂▂▁▂▂▂▁▁▁▁▁▁▁▁▁▁▂▂▂▄▅▆▇███▇
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 9.94079
+wandb:                                              Val Loss 2.96533
+wandb:                                               auc_roc 0.75799
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 11.98236
+wandb:        direction_change/avg_angular_dispersion_change -0.11526
+wandb:       direction_change/mean_angle_from_mean_direction 60.22102
+wandb: direction_change/second_derivative_angular_dispersion 0.00995
+wandb:               direction_change/std_angular_dispersion 0.89762
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.57511
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:7_Cardiotocography  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/ec3l4drw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_123928-ec3l4drw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_124023-5fytmehy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:8_celeba 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/5fytmehy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss ██▇▇▆▅▅▅▄▄▃▃▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss █▇▆▄▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▄▁▂▂▁▃▄▅▄▅█▇███▆▆▇▅▅▄▃▃▄▄▄▄▄▄▄▄▅▄▅▆▆▆▆▇▆
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▄▄▄▄▅▅▆▆██
+wandb:                   direction_change/angular_dispersion ▁▆▇▇████▆▅▄▄▄▄▄▃▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:        direction_change/avg_angular_dispersion_change ▄▃▁█▄▅▂▂▃▂▄▃▅▄▃▃▃▃▄▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+wandb:       direction_change/mean_angle_from_mean_direction ▄▂▁▁▂▁▃▃▃▃▃▃▄▅▅▇▆▇▇▇███████▇▇██████████▆
+wandb: direction_change/second_derivative_angular_dispersion ▅▇▅▅█▆▁▆▄▅▅▄▅▅▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▄▅
+wandb:               direction_change/std_angular_dispersion ▅▄▅▇██▄▄▄▅▅▃▃▂▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂
+wandb:                                                 epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇▇▇▇██
+wandb:                                              f1_score ▁▂▂▁▅▂▃▆▇▄▅▄▄▆▅▅▃▄▃▂▂▁▁▂▂▂▂▂▂▂▂▄▂▄▃▆▆▅▃█
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 55.95265
+wandb:                                              Val Loss 7.75348
+wandb:                                               auc_roc 0.67298
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 7.28165
+wandb:        direction_change/avg_angular_dispersion_change 0.09009
+wandb:       direction_change/mean_angle_from_mean_direction 61.13531
+wandb: direction_change/second_derivative_angular_dispersion 0.13343
+wandb:               direction_change/std_angular_dispersion 0.88691
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.16211
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:8_celeba  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/5fytmehy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_124023-5fytmehy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250804_125733-jvkwg3br
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealing--dataset:9_census 
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/jvkwg3br
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                            Train Loss █▅▅▄▄▃▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                              Val Loss ██▇▅▄▄▃▃▃▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:                                               auc_roc ▃▄▄█▅▂▅█▇▄▇▆▆▆▇▅▆▄▇▇▇▇▇▇▇▇▇▇▆▇▇▆▇▇▇▆▄▄▁▄
+wandb:                                         current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▃▃▄▄▅▅▅▅▆▇▇▇██
+wandb:                   direction_change/angular_dispersion ▁▅▆▅▅▅▆▆██▅▅▆▆▆▇▅▄▄▄▃▃▃▃▂▁▁▁▁▃▄▅▅▅▅▆▇▆▆▇
+wandb:        direction_change/avg_angular_dispersion_change ▄▄▇▅▃▅▆▃▅▅▅▅▅▅▅▄▄▄▄▅▄▄▆▃▄▅▅▄▅▄▅▅▆█▄▇▃▁▅▆
+wandb:       direction_change/mean_angle_from_mean_direction ▄▅▅▅▄▅▄▅▅▅▆▄▄▄▅▆▆█████▇▇▇▆▅▅▄▄▃▃▃▂▂▂▁▁▁▁
+wandb: direction_change/second_derivative_angular_dispersion ▃▂▃▃█▁▇▂▆▅▆▅▃▃▃▅▅▅▅▄▄▄▅▄▅▅▅▄▆▄▄▃█▄▆▅▆▆▂▂
+wandb:               direction_change/std_angular_dispersion █▆▅▄▄▃▃▂▃▂▂▁▁▁▁▁▁▁▁▁▂▂▁▁▁▂▂▂▄▃▂▃▄▃▄▄▆▄▄▄
+wandb:                                                 epoch ▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇▇█
+wandb:                                              f1_score ▅█▅▆█▅▅▆▆▆▇▆▇▆▅▅▅▅▅▅▅▅▅▆▆▆▆▅▆▆▆▆▆▆▆▆▆▆▅▁
+wandb:                                         learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                                            Train Loss 1484.55175
+wandb:                                              Val Loss 378.54746
+wandb:                                               auc_roc 0.62914
+wandb:                                         current_sigma 0.99344
+wandb:                   direction_change/angular_dispersion 22.95304
+wandb:        direction_change/avg_angular_dispersion_change -0.08405
+wandb:       direction_change/mean_angle_from_mean_direction 25.68788
+wandb: direction_change/second_derivative_angular_dispersion -0.07808
+wandb:               direction_change/std_angular_dispersion 2.11063
+wandb:                                                 epoch 700
+wandb:                                              f1_score 0.16769
+wandb:                                         learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealing--dataset:9_census  at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict/runs/jvkwg3br
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Anneal_sigma_try_result_dict
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250804_125733-jvkwg3br/logs
+Traceback (most recent call last):
+  File "/home/mila/z/zanj/today/DTE/run.py", line 259, in <module>
+    main(args)
+  File "/home/mila/z/zanj/today/DTE/run.py", line 135, in main
+    data = datagenerator.generator(scale=True,la=0.0, max_size=50000) # maximum of 50,000 data points are available
+  File "/home/mila/z/zanj/today/DTE/data_generator.py", line 102, in generator
+    X = data['X']
+  File "/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 265, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive")
+KeyError: 'X is not a file in the archive'
+Traceback (most recent call last):
+  File "/home/mila/z/zanj/today/DTE/run.py", line 259, in <module>
+    main(args)
+  File "/home/mila/z/zanj/today/DTE/run.py", line 135, in main
+    data = datagenerator.generator(scale=True,la=0.0, max_size=50000) # maximum of 50,000 data points are available
+  File "/home/mila/z/zanj/today/DTE/data_generator.py", line 102, in generator
+    X = data['X']
+  File "/home/mila/z/zanj/.DTEvenv/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 265, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive")
+KeyError: 'X is not a file in the archive'
+srun: error: cn-l030: task 0: Exited with exit code 1
+srun: Terminating StepId=7399240.0

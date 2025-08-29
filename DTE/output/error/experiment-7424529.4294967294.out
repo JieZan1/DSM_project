@@ -1,0 +1,108 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+2025-08-06 14:54:35.291916: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-08-06 14:54:35.307129: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1754506475.324226 2620342 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1754506475.329271 2620342 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1754506475.343224 2620342 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754506475.343244 2620342 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754506475.343246 2620342 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1754506475.343247 2620342 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-08-06 14:54:35.347746: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/DTE/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250806_145440-1wl7f20q
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealed_s_to_l_--dataset:16_http sigma: 1.0->0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1wl7f20q
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:    Train Loss █▇▇▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      Val Loss █▇▆▄▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:       auc_roc ▆██████████████████▆▆▆▆▆▇▅▆▁▆
+wandb: current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▆▆▇█
+wandb:         epoch ▁▁▁▁▂▂▂▂▃▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇▇██
+wandb:      f1_score ▂███▇█▇▇█▇████████▇▃▄▂▃▃▄▁▃▇▁
+wandb: learning_rate ███████████████████████████▁▁
+wandb: 
+wandb: Run summary:
+wandb:    Train Loss 20.00375
+wandb:      Val Loss 1.40006
+wandb:       auc_roc 0.99412
+wandb: current_sigma 0.98477
+wandb:         epoch 545
+wandb:      f1_score 0.2449
+wandb: learning_rate 5e-05
+wandb: 
+wandb: 🚀 View run DSM_annealed_s_to_l_--dataset:16_http sigma: 1.0->0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1wl7f20q
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250806_145440-1wl7f20q/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250806_150822-ltolxfq0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealed_s_to_l_--dataset:33_skin sigma: 1.0->0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ltolxfq0
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:    Train Loss █▇▆▆▅▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      Val Loss █▇▇▆▆▄▃▃▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:       auc_roc ▁▂▅▅▄▄▅▆▆▆▆▅▅▆▆▇████████▇▅▆▅▁
+wandb: current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▆▆▆▇█
+wandb:         epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇███
+wandb:      f1_score ▁▁▄▅▃▄▄▆▆▆▅▅▅▆▆▆▇▇███▇▇▇▇▃▄▃▁
+wandb: learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:    Train Loss 21.56849
+wandb:      Val Loss 1.14887
+wandb:       auc_roc 0.03452
+wandb: current_sigma 0.96977
+wandb:         epoch 555
+wandb:      f1_score 0
+wandb: learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealed_s_to_l_--dataset:33_skin sigma: 1.0->0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ltolxfq0
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250806_150822-ltolxfq0/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250806_151935-wu5sd4d6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM_annealed_s_to_l_--dataset:34_smtp sigma: 1.0->0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wu5sd4d6
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:    Train Loss █▇▆▅▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      Val Loss █▆▆▅▄▃▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:       auc_roc █▆▅▇▆▇▆▅▅▅▄▅▆▄▄▄▄▅▄▄▄▁▃▂▂▄▆▆
+wandb: current_sigma ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂▃▃▄▄▄▅▅▆▇▇▇█
+wandb:         epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▅▅▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇████
+wandb:      f1_score ▆▁▁▁▅▅█▅█████▅▇███▇█▇█▅▅▅▅▅▅
+wandb: learning_rate ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:    Train Loss 21.98068
+wandb:      Val Loss 2.45249
+wandb:       auc_roc 0.86695
+wandb: current_sigma 0.96977
+wandb:         epoch 525
+wandb:      f1_score 0.33333
+wandb: learning_rate 0.0001
+wandb: 
+wandb: 🚀 View run DSM_annealed_s_to_l_--dataset:34_smtp sigma: 1.0->0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wu5sd4d6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250806_151935-wu5sd4d6/logs

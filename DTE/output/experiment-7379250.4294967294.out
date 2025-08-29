@@ -1,0 +1,152 @@
+My SLURM_ARRAY_JOB_ID is .
+My SLURM_ARRAY_TASK_ID is 
+10_cover
+subsampling for dataset 10_cover...
+{'Samples': 50000, 'Features': 10, 'Anomalies': np.int64(464), 'Anomalies Ratio(%)': np.float64(0.93)}
+SM_dsm
+Epoch 5, Fold 0, Train Loss: 41544.048505764564, Val Loss: 41181.167317708336, current_sigma: 4.000000
+Sigma: 1.5
+F1 score: 0.04525862068965517
+AUCROC: 0.5996545354684576
+Epoch 10, Fold 0, Train Loss: 37263.41555420712, Val Loss: 37284.31625600962, current_sigma: 9.000000
+Sigma: 1.5
+F1 score: 0.036637931034482756
+AUCROC: 0.6049847759623096
+Epoch 15, Fold 0, Train Loss: 33834.889126972084, Val Loss: 34399.040214342946, current_sigma: 14.000000
+Sigma: 1.5
+F1 score: 0.032327586206896554
+AUCROC: 0.5510077919646039
+Epoch 20, Fold 0, Train Loss: 30654.026041666668, Val Loss: 30517.36438301282, current_sigma: 19.000000
+Sigma: 1.5
+F1 score: 0.09051724137931035
+AUCROC: 0.5974136538804241
+Epoch 25, Fold 0, Train Loss: 27545.319364381066, Val Loss: 27596.12780448718, current_sigma: 24.000000
+Sigma: 1.5
+F1 score: 0.040948275862068964
+AUCROC: 0.5348041897776887
+Epoch 30, Fold 0, Train Loss: 24908.62694680421, Val Loss: 24879.84838241186, current_sigma: 29.000000
+Sigma: 1.5
+F1 score: 0.034482758620689655
+AUCROC: 0.5645444030952063
+Epoch 35, Fold 0, Train Loss: 22291.30920686691, Val Loss: 22177.09154647436, current_sigma: 34.000000
+Sigma: 1.5
+F1 score: 0.015086206896551725
+AUCROC: 0.5394841717343848
+Epoch 40, Fold 0, Train Loss: 20021.669713288837, Val Loss: 20247.02849559295, current_sigma: 39.000000
+Sigma: 1.5
+F1 score: 0.015086206896551725
+AUCROC: 0.47649419370377794
+Epoch 45, Fold 0, Train Loss: 18086.44663354571, Val Loss: 17991.12635216346, current_sigma: 44.000000
+Sigma: 1.5
+F1 score: 0.03879310344827586
+AUCROC: 0.5607796384934954
+Epoch 50, Fold 0, Train Loss: 16146.977194579287, Val Loss: 16162.642565604969, current_sigma: 49.000000
+Sigma: 1.5
+F1 score: 0.03879310344827586
+AUCROC: 0.5488308224460928
+Epoch 55, Fold 0, Train Loss: 14423.959031780947, Val Loss: 14501.62890625, current_sigma: 54.000000
+Sigma: 1.5
+F1 score: 0.03017241379310345
+AUCROC: 0.496696759723336
+Epoch 60, Fold 0, Train Loss: 12973.36975374191, Val Loss: 12996.80389873798, current_sigma: 59.000000
+Sigma: 1.5
+F1 score: 0.04741379310344827
+AUCROC: 0.5768937028730062
+Epoch 65, Fold 0, Train Loss: 11537.999390043487, Val Loss: 11409.999899839744, current_sigma: 64.000000
+Sigma: 1.5
+F1 score: 0.021551724137931036
+AUCROC: 0.4544066784588568
+Epoch 70, Fold 0, Train Loss: 10267.052314042274, Val Loss: 10289.09375, current_sigma: 69.000000
+Sigma: 1.5
+F1 score: 0.05172413793103448
+AUCROC: 0.6365553804826027
+Epoch 75, Fold 0, Train Loss: 9221.402242617314, Val Loss: 9195.657026241986, current_sigma: 74.000000
+Sigma: 1.5
+F1 score: 0.01939655172413793
+AUCROC: 0.49165958369531315
+Epoch 80, Fold 0, Train Loss: 8188.401008482504, Val Loss: 8048.794239533253, current_sigma: 79.000000
+Sigma: 1.5
+F1 score: 0.023706896551724137
+AUCROC: 0.4671332726320948
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Fri Aug  1 16:37:21 2025
+Driver Version                            : 535.247.01
+CUDA Version                              : 12.2
+
+Attached GPUs                             : 1
+GPU 00000000:01:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 2275921
+            GPU Utilization               : 25 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 584 MiB
+            Time                          : 0 ms
+            Is Running                    : 1
+
+Fri Aug  1 16:37:21 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.247.01             Driver Version: 535.247.01   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  | 00000000:01:00.0 Off |                    0 |
+| N/A   28C    P0              75W / 500W |      0MiB / 81920MiB |     28%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Fri Aug  1 16:37:21 2025
+Driver Version                            : 535.247.01
+CUDA Version                              : 12.2
+
+Attached GPUs                             : 1
+GPU 00000000:01:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes
+        Process ID                        : 2275921
+            GPU Utilization               : 25 %
+            Memory Utilization            : 0 %
+            Max memory usage              : 584 MiB
+            Time                          : 448569 ms
+            Is Running                    : 0
+
+Fri Aug  1 16:37:21 2025       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.247.01             Driver Version: 535.247.01   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  | 00000000:01:00.0 Off |                    0 |
+| N/A   28C    P0              75W / 500W |      0MiB / 81920MiB |     11%      Default |
+|                                         |                      |             Disabled |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+

@@ -1,0 +1,2734 @@
+[=== Module python/3.10 loaded ===]
+[=== Module cudatoolkit/12.6.0 loaded ===]
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+wandb: Currently logged in as: zanjieid (zanjieid-mcgill-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+2025-07-28 12:00:31.982573: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-07-28 12:00:32.536275: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1753718432.746917 1308703 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1753718432.816464 1308703 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1753718433.260521 1308703 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753718433.260560 1308703 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753718433.260562 1308703 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1753718433.260564 1308703 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-07-28 12:00:33.335385: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+wandb: Appending key for api.wandb.ai to your netrc file: /home/mila/z/zanj/.netrc
+/home/mila/z/zanj/today/DTE/data_generator.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120041-su0ft1om
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/su0ft1om
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▆▁▃▅▅▄▄▄▁▄▄▅▃▂▃▅▄▁▄▄█
+wandb:   Val Loss ▄▅▄▄▃▅▃▆▅▁▄▅▇▄█▆▃▇▂▅▆▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 218782984.0
+wandb:   Val Loss 172635685.33333
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/su0ft1om
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120041-su0ft1om/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120046-fg3mksu7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/fg3mksu7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▁▄▇█▅▄▄▂▃▃▃▂█▃▅▇█▃▁▂
+wandb:   Val Loss ▆▄▇▃▅▄▅▁▃▃▃█▅▄█▆▆▄█▃▂█
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 18794.78262
+wandb:   Val Loss 21424.34049
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/fg3mksu7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120046-fg3mksu7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120050-nyqmska5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nyqmska5
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄▃▂▃█▅▅▄▁▄▅▆▂▃▅▆▄▁▅▄▂█
+wandb:   Val Loss ▂▇▁▄▄▂▂▂█▆▄▃▆▄▃▄▆▄▂▄▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 245.313
+wandb:   Val Loss 236.07743
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nyqmska5
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120050-nyqmska5/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120055-eob9wm52
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/eob9wm52
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▂▄▂▃▄▂▃▁▃▂▃▂▂▁▂▃▃▄▂▂
+wandb:   Val Loss █▄▂▅▃▂▄▄▃▂▂▄▃▂▄▄▄▄▂▂▁▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.40941
+wandb:   Val Loss 24.49889
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/eob9wm52
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120055-eob9wm52/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120059-5fiafzmm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5fiafzmm
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▃▅▂▃▂▂▃▃▄▁▃▂▃▄▃▃▆▂▂▂
+wandb:   Val Loss ▅▃▃▃▄▅▁█▂▃▄▄▅▄▃▃▅▂▅▇▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.3567
+wandb:   Val Loss 5.10886
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5fiafzmm
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120059-5fiafzmm/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120102-j13xp4kl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/j13xp4kl
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▃▂▁▂▂▂▁▁▂▃▂▂▂▂▂▂▂▁▁
+wandb:   Val Loss ▆█▂▇▁▄▅▅▅▃▂▅▃▄▆▅▅▃▃▆█▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.94161
+wandb:   Val Loss 0.98019
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/j13xp4kl
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120102-j13xp4kl/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120107-d8fopqti
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/d8fopqti
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▁▁▁▂▂▂▁▁▁▂▂▂▁▁▁▁▁
+wandb:   Val Loss █▅▃▄▂▃▂▂▃▄▄▃▁▅▄▃▃▄▄▂▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27096
+wandb:   Val Loss 0.24398
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/d8fopqti
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120107-d8fopqti/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120111-pfu0to7i
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:10_cover    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pfu0to7i
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁
+wandb:   Val Loss █▃▃▂▂▄▄▃▃▃▃▂▃▂▁▃▄▃▃▄▂▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06502
+wandb:   Val Loss 0.06587
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:10_cover    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pfu0to7i
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120111-pfu0to7i/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120115-0d9m5drj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0d9m5drj
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄▅▆▃▆▁▄▃█▆▂▂▃▃▃▅▅▁▁▂▂▄
+wandb:   Val Loss ▅▁▄▆▃▂▅▇▄▄▄█▄▇▅▅▃▃▂▁▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 199693499.2
+wandb:   Val Loss 196693312.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0d9m5drj
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120115-0d9m5drj/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120119-x5qz6jm6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x5qz6jm6
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▅▆▃▄▄▇▅▅▃▆▅▁▄█▄▇▇▃▂▃█
+wandb:   Val Loss ▆▁▄▃▂▇█▅▄▆▅▄▁▂▂▄▃▅▁▁▃▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 21716.98613
+wandb:   Val Loss 19756.81901
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x5qz6jm6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120119-x5qz6jm6/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120122-e2j6lh6a
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/e2j6lh6a
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ██▃▆▅▂▄▁▄▃▅▅▂▂▃▃▅▄▄▄▂▅
+wandb:   Val Loss ▆▂▂▃▃▅▄▂▁▃█▃▁▃▂▆▄▇▂▆▆▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 234.14213
+wandb:   Val Loss 232.7501
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/e2j6lh6a
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120122-e2j6lh6a/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120126-2608n3qx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/2608n3qx
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▃▃▂▃▁▃▂▂▃▂▁▃▃▂▁▂▂▁▂▁
+wandb:   Val Loss █▁▄▂▃▄▆▂▂█▂▃▃▂▅▆▄▂▂▄▄▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 24.73706
+wandb:   Val Loss 25.90771
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/2608n3qx
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120126-2608n3qx/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120130-i31aa2u5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/i31aa2u5
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▃▁▃▃▂▃▃▂▂▂▃▂▃▂▃▁▂▂▃
+wandb:   Val Loss █▇▇▅▂▄▃▅▃▃▄▂▆▃▅▁▂▄▄▃▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.90941
+wandb:   Val Loss 5.19479
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/i31aa2u5
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120130-i31aa2u5/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120134-yc3wjeqm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/yc3wjeqm
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▅▃▂▃▃▂▃▃▂▃▂▁▂▄▃▃▁▂▂▃▂
+wandb:   Val Loss █▆▄▆█▂▅▄▄▆▄▆▁▅▃▂▅▆▂▂▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.02612
+wandb:   Val Loss 0.83954
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/yc3wjeqm
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120134-yc3wjeqm/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120138-vng8ms5g
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/vng8ms5g
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▁▂▁▁▁▁▁▁▂▁▂▁▂▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▃▂▃▃▃▁▁▄▂▃▃▂▃▃▂▃▂▁▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27332
+wandb:   Val Loss 0.23858
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/vng8ms5g
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120138-vng8ms5g/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120142-cdqdr9uh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:11_donors    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/cdqdr9uh
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▁▂▁▂▂▂▂▂▂▁▁▂▂▂▂▂▂▂▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07148
+wandb:   Val Loss 0.05376
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:11_donors    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/cdqdr9uh
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120142-cdqdr9uh/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120146-v7vh6a0l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/v7vh6a0l
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄▂▃▁▅▃▂▅▆▃▁▄▆▄▃▂█▃▄▂▄▄
+wandb:   Val Loss ▂▅▃▅▃▄█▂▅▄▅▄▅▂▇▃▃▂▂▁▁▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 200699358.4
+wandb:   Val Loss 214330986.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/v7vh6a0l
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120146-v7vh6a0l/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120150-rkung8fv
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/rkung8fv
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▅▃▅▄▃▃▄▇▂▁▃▄▄█▆▄▃▅▄▄▄
+wandb:   Val Loss ▅▅▅▄▄▅▄▄▆▇▄▅▅▅▇▅▅▁▅▇▇█
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19825.5416
+wandb:   Val Loss 23796.77799
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/rkung8fv
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120150-rkung8fv/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120154-scthu71h
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/scthu71h
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▆▄▄▂▆▃▆▆▃▁▅▂█▄▅▅▃▂▅▄▃
+wandb:   Val Loss █▆▃▆▅▄▃▄▁▆▇▃▄▆▂▃▁█▁▇▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 218.27581
+wandb:   Val Loss 250.8065
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/scthu71h
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120154-scthu71h/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120158-si2l6t44
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/si2l6t44
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▂▄▃▃▅▃▂▂▂▂▁▃▃▃▄▃▂▃▂▄
+wandb:   Val Loss ▄▇▆▄▄▄▄▆▄▁▁▄▃▄▄▄▅▅█▁▃▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 26.60637
+wandb:   Val Loss 29.68055
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/si2l6t44
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120158-si2l6t44/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120202-bg9n567z
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/bg9n567z
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▁▃▂▁▂▂▃▂▂▂▃▁▂▂▁▂▂▂▂▁
+wandb:   Val Loss █▃▁▆▃▂▅▃▃▂▄▅▅▅▅▅▁▃▂▄▅▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.41655
+wandb:   Val Loss 6.8202
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/bg9n567z
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120202-bg9n567z/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120206-izxu4lnl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/izxu4lnl
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▂▂▂▂▂▂▂▂▂▁▃▂▂▂▂▁▂
+wandb:   Val Loss ▇▄▃▇▄▅▄▁▄▄▃▅▂▅▅▄▅█▁▃▂▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.00185
+wandb:   Val Loss 1.04386
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/izxu4lnl
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120206-izxu4lnl/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120210-81x40uoq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/81x40uoq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▂▁▂▂▂▂▁▂▂▂▂▂▂▁▂
+wandb:   Val Loss █▂▄▆▃▂▄▃▁▅▄▅▂▅▄▅▅▁▂▆▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.26804
+wandb:   Val Loss 0.26066
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/81x40uoq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120210-81x40uoq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120214-ck6y15ig
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:12_fault    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ck6y15ig
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▁▂▁▂▂▁▁▁▁▂▁▁▂▁▁▁▁▁▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06684
+wandb:   Val Loss 0.06496
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:12_fault    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ck6y15ig
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120214-ck6y15ig/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120218-a9cai5fw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/a9cai5fw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▄▇▅▆▆▄▆▅▆▄▁▆▅▇▆▇▃█▅▅▁
+wandb:   Val Loss ▃▅█▃▆▃▂▄▂▁▅▄▂▄▄▂▄▅▃▃▄▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 185288145.6
+wandb:   Val Loss 195156730.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/a9cai5fw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120218-a9cai5fw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120221-nukes0x7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nukes0x7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▇▂▄▄█▅▄▁▄▅▇▆▃▄▃▂▂▃▅▄▃▂
+wandb:   Val Loss ▇▂▇█▆▄▄▅▄▆▅▁▄█▅▆▅▅▇█▃█
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19150.02363
+wandb:   Val Loss 22064.90495
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nukes0x7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120221-nukes0x7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120225-mpl2yrjx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mpl2yrjx
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ██▄▅▆▄▃▃▆▆▁▂▂▄▆▅▄▃▄▄▄▄
+wandb:   Val Loss █▄▂▆▅▂▄▂▅▆▆██▄▃▄▁▆▃▇▅▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 224.06528
+wandb:   Val Loss 189.00432
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mpl2yrjx
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120225-mpl2yrjx/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120230-967vr5qn
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/967vr5qn
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▂▇▆▅▅▅▃▃▃▁▅▃▃▄▄▁▂▂▂▅
+wandb:   Val Loss █▄▅▁▆▄▁▇▆█▅▄▅▅▅▆▄▄▄▃▃▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 26.81655
+wandb:   Val Loss 23.82215
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/967vr5qn
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120230-967vr5qn/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120234-y1ucxomi
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/y1ucxomi
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▃▂▁▁▂▂▂▂▁▂▁▁▂▂▂▁
+wandb:   Val Loss █▂▆▆▄▄▄▁▁▄▂▄▄▂▆▁▅▂▂▂▄▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.41202
+wandb:   Val Loss 5.49765
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/y1ucxomi
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120234-y1ucxomi/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120238-y0nyqa46
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/y0nyqa46
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▁▂▂▂▂▂▂▂▁▂▂▂▂▁▂▁▂
+wandb:   Val Loss ▂▃▆▇█▄▆▄▄▃▃▅▅▄▄▃▅▄▁▄▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.0337
+wandb:   Val Loss 1.10499
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/y0nyqa46
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120238-y0nyqa46/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120242-ut34xzxh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ut34xzxh
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▂▂▂▂▂▁▁▂▁▁▂▁▁▁▁▂▁▁▁
+wandb:   Val Loss █▆▅▆▄▂▅▃▂▃▅▃▂▂▃▆▃▁▄▆▂▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.28044
+wandb:   Val Loss 0.25943
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ut34xzxh
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120242-ut34xzxh/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120246-xldyu3xg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:13_fraud    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xldyu3xg
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▁▂▃▁▂▂▄▄▂▂▃▂▂▁▂▂▁▃▂▆▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07045
+wandb:   Val Loss 0.06149
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:13_fraud    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xldyu3xg
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120246-xldyu3xg/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120250-dsoe16l7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dsoe16l7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▅▇█▅▄▄▅▆▅▆▆▅▅▇▄▆▇▁▆▇▂
+wandb:   Val Loss ▄▅▂▅▆▄▃▂▇▇█▁▄▄▅▆▄▄▁▅▂▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 178504854.4
+wandb:   Val Loss 197049024.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dsoe16l7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120250-dsoe16l7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120254-alwshs4a
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/alwshs4a
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▇▆▆▅▄▃▄▅▆▄▄▆▂▁▅▂▃█▅▆▅
+wandb:   Val Loss ▁▃▆▁▄▃▄█▁▇▂▃▄▃▃▂▅▃▂▁▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 20249.87109
+wandb:   Val Loss 21373.12305
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/alwshs4a
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120254-alwshs4a/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120258-lpfvh8t1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/lpfvh8t1
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▆▂▆▄▃▆▆▄▆▅▄▇▅▄▄▁▁▃▆▆▆
+wandb:   Val Loss ▄▄▁▄▄▄▅█▄▃▃▃▃▃▄▅▃▅▇▄▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 232.96544
+wandb:   Val Loss 255.5345
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/lpfvh8t1
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120258-lpfvh8t1/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120302-bm4ozuwv
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/bm4ozuwv
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▅▅▂▅▂▁▆▅▂▄▃▁▂▂▃▂▁▃▂
+wandb:   Val Loss ▇▁▅▅▃▆▅▄▅▄▃▃█▆▃▁▄▅▇▂▄▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 24.80143
+wandb:   Val Loss 26.98998
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/bm4ozuwv
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120302-bm4ozuwv/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120306-ljm6971f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ljm6971f
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▃▄▁▃▂▃▃▄▃▅▄▄▅▃▅▄▄▂▄▄
+wandb:   Val Loss █▇▄█▂█▅▁▃█▆▄▇▁▁▇▄▂▆▇▄▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.77448
+wandb:   Val Loss 5.29519
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ljm6971f
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120306-ljm6971f/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120310-am67mo17
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/am67mo17
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▂▂▃▂▂▁▂▂▂▂▂▂▁▁▁
+wandb:   Val Loss █▄▅▇▆▅▇▅▆▃▂▅▃▆▃▆▆▄▅█▅▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.0017
+wandb:   Val Loss 0.87161
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/am67mo17
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120310-am67mo17/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120314-j7u8e1pc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/j7u8e1pc
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▁▃▁▃▁▂▂▁▂▂▂▃▂▂▂▂▁▁▁▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27914
+wandb:   Val Loss 0.26337
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/j7u8e1pc
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120314-j7u8e1pc/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120318-dn6mw3do
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:14_glass    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dn6mw3do
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▁▂▁▁▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▁▄▂▂▂▂▂▁▃▂▁▂▃▂▁▃▂▃▃▃▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06717
+wandb:   Val Loss 0.05909
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:14_glass    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dn6mw3do
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120318-dn6mw3do/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120322-3p84lkqa
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/3p84lkqa
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▅▆▂▂▅▄█▆▂▁▄▆▅█▄▄▄▅▂▄▃
+wandb:   Val Loss ▅▆▅▇▄▁▁▅▅▄▄▆▄▆██▂█▂▃▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 191592833.6
+wandb:   Val Loss 172378245.33333
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/3p84lkqa
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120322-3p84lkqa/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120326-zs6qpuki
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/zs6qpuki
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▇▇▄▇▆▅▇██▅▃▅▃▆▆▇▇▁▄▇█
+wandb:   Val Loss ▇▆▂▁▂█▄▆▁▅▇▄▇▆▅▄▅▃▅▅▂▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 20904.36641
+wandb:   Val Loss 19483.96289
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/zs6qpuki
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120326-zs6qpuki/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120330-d1av3w9t
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/d1av3w9t
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄█▃▄▁▁▃▂▃▃▂▂▄▄▃▂▃▂▅▂▃▂
+wandb:   Val Loss ▅▂▆▆▅▅▇▅▄▂▅█▁█▅▁▃▂▁▃▄▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 223.68983
+wandb:   Val Loss 239.20955
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/d1av3w9t
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120330-d1av3w9t/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120334-xdupf4h3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xdupf4h3
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▄▄▂▄▁▄▂▃▄▃▄▄▁▃▄▄▂▃▄▂
+wandb:   Val Loss █▅▅▄▄▁▂▁▃▂▆▇▆▁▃▂▄▁▇▂▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 24.91831
+wandb:   Val Loss 24.00096
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xdupf4h3
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120334-xdupf4h3/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120338-gxwrmm2m
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/gxwrmm2m
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▂▁▁▂▂▃▂▃▂▂▂▂▂▂▂▃▁
+wandb:   Val Loss █▂▁▁▃▁▁▃▂▂▂▄▃▂▁▃▃▃▄▅▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.37633
+wandb:   Val Loss 5.56142
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/gxwrmm2m
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120338-gxwrmm2m/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120342-zgj5lbpo
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/zgj5lbpo
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▃▃▂▃▂▂▂▂▂▁▂▃▃▃▂▂▃▂▂
+wandb:   Val Loss ▇▆▆▄▅▇▅▄▃▅█▂█▅▃▄▁▃▂▄▅▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.04856
+wandb:   Val Loss 1.10509
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/zgj5lbpo
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120342-zgj5lbpo/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120345-b0n88a05
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/b0n88a05
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▃▂▂▂▂▁▂▂▂▂▁▂▂▁▁▁▂▂▂▁
+wandb:   Val Loss ▅▃▁▆▅▄▄▃▄▃▂▃▂▁▆▄▇▃█▆▆▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27592
+wandb:   Val Loss 0.24138
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/b0n88a05
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120345-b0n88a05/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120349-pdft4z11
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:15_Hepatitis    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pdft4z11
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▃▂▁▁▂▂▂▂▁▁▂▁▁▂▁▁▁▁▁▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07215
+wandb:   Val Loss 0.06859
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:15_Hepatitis    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pdft4z11
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120349-pdft4z11/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120353-kjhck2la
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kjhck2la
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▂▄▁▃▄▃▅▇▅▃▆▇▁▆▃▄▆▆▁▅▃█
+wandb:   Val Loss ▅▅▅▄█▅▅▆▅▃▆▃▂▃▁█▄▃▆▇▇▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 218409435.2
+wandb:   Val Loss 172151488.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kjhck2la
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120353-kjhck2la/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120357-mziq62u7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mziq62u7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▅▆▃▄▅▁▄▆▅▂▆▄▂█▅▃▄▅▅▃▃
+wandb:   Val Loss ▅▇▄▅▁█▅▃▇▄▆▄▂█▇▄▄▂▃▇▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19014.96738
+wandb:   Val Loss 17058.50586
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mziq62u7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120357-mziq62u7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120401-6366qwns
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/6366qwns
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▇▅█▇▅▃▄▆▄▅▂▄▆▅▁█▅▃▁▃▅▂
+wandb:   Val Loss ▇▆▇▁▅▂▄▄█▆▇▇▅▅▆▇▅▅▅▂▁▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 215.27443
+wandb:   Val Loss 240.85989
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/6366qwns
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120401-6366qwns/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120405-xvyrm08b
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xvyrm08b
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▃▁▂▃▃▂▂▄▄▂▄▅▅▂▃▃▅▃▄▃
+wandb:   Val Loss █▂▂▆▃▄▃▃▂▃▅▂▂▃▂▄▂▂▂▁▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.77453
+wandb:   Val Loss 28.56797
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/xvyrm08b
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120405-xvyrm08b/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120409-5mgx1bqb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5mgx1bqb
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▂▃▃▂▂▁▂▃▂▃▁▂▁▃▁▁▁▂▂▃
+wandb:   Val Loss █▃▁▅▇▄▂▂▄▂▇▅▆▃▃▇▄▇▆▂▄▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.74354
+wandb:   Val Loss 6.32356
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5mgx1bqb
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120409-5mgx1bqb/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120413-eksbfmv8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/eksbfmv8
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▃▂▂▃▂▂▁▁▂▁▂▂▁▂▁▂▂▁▁
+wandb:   Val Loss ▇▄▆▆▁▅▇▅▆▄▇▇▆▇▅▂▅▄▆█▃▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.00422
+wandb:   Val Loss 1.03057
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/eksbfmv8
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120413-eksbfmv8/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120417-0yp9rism
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0yp9rism
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▃▃▃▃▁▁▂▂▄▃▂▄▂▅▃▃▃▂▃▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27587
+wandb:   Val Loss 0.30001
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0yp9rism
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120417-0yp9rism/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120421-pp1o5qr4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:16_http    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pp1o5qr4
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▃▃▃▂▃▃▂▂▂▂▁▂▂▂▂▁▁▂▂▁
+wandb:   Val Loss █▄▂▁▁▃▂▂▅▃▁▂▂▂▃▁▃▁▄▁▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06101
+wandb:   Val Loss 0.06637
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:16_http    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/pp1o5qr4
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120421-pp1o5qr4/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120425-emet5qem
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/emet5qem
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▆▃▄▂▁▃▅▅▄▂▅▅▃▃▄▃▅▂▄▄▄
+wandb:   Val Loss ▇▁▅▅▄▅▃▄▄█▄▃▆▃▄▃▃▃▆▃█▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 197065217.6
+wandb:   Val Loss 217546032.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/emet5qem
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120425-emet5qem/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120429-c06yh0po
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/c06yh0po
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▂▁▄▂▇▅▄▃▃▅▂█▂▂▂▆▅▆▅▄▃▁
+wandb:   Val Loss ▃▁▇█▃▂▅▆▃▃▆▃▂▅▅▁▆▁▂▆▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 18429.41084
+wandb:   Val Loss 20687.76693
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/c06yh0po
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120429-c06yh0po/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120433-qv55w37q
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/qv55w37q
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▆▆▄▆▅▆▆▄▆▇█▄▁▃▃▂▇▂▂█▂
+wandb:   Val Loss ▅▃▂▅█▃▄▄▅▇▄▃▅▄▄▅▃▄▄▄█▁▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 217.42977
+wandb:   Val Loss 255.57277
+wandb:      epoch 110
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/qv55w37q
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120433-qv55w37q/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120437-ahf5rtsl
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ahf5rtsl
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▅▂▂▄▃▄▄▁▃▅▂▃▄▃▂▂▄▂▂▂▂
+wandb:   Val Loss ▇▃▃▃▅▃▄▅▁▂▆▃▃▅▂▄▅▄▃▃█▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 24.80823
+wandb:   Val Loss 29.76186
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ahf5rtsl
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120437-ahf5rtsl/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120441-it25wgze
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/it25wgze
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▆▁▂▁▃▄▂▁▂▃▂▁▂▃▂▄▄▂▄▃
+wandb:   Val Loss ▅▄▄▁▅▁▂▂▄▃█▆▃▂▂▃▂▄▇▁▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.68769
+wandb:   Val Loss 6.35602
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/it25wgze
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120441-it25wgze/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120445-egp108yy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/egp108yy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▂▂▂▁▂▂▁▂▂▁▁▂▁▁▂
+wandb:   Val Loss █▃▂▃▃▃▃▄▄▂▁▄▄▃▂▁▃▁▄▃▂▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.06753
+wandb:   Val Loss 1.06243
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/egp108yy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120445-egp108yy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120449-hwrw3jta
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/hwrw3jta
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▃▂▂▂▂▁▂▂▂▃▁▂▂▁▂▂▂▂▂▂▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.2712
+wandb:   Val Loss 0.24482
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/hwrw3jta
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120449-hwrw3jta/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120453-urzv9l9f
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:17_InternetAds    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/urzv9l9f
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁▂▁▁
+wandb:   Val Loss █▃▁▂▃▃▃▃▂▂▂▁▃▂▃▂▂▂▂▂▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06609
+wandb:   Val Loss 0.0639
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:17_InternetAds    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/urzv9l9f
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120453-urzv9l9f/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120457-nvl4bfvz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nvl4bfvz
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▃▅▁▆▆▄▃▆▅▆▇▆█▅▇▄▆▅▅▆▅▅
+wandb:   Val Loss ▄▅▁▃▄▃▃▅▁▄▂▅▁▄▂▄▇█▂▂▁▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 197991936.0
+wandb:   Val Loss 184628560.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/nvl4bfvz
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120457-nvl4bfvz/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120501-5yfnhf5u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5yfnhf5u
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▃▃▃▆▄▃█▃▆▃▁▄▄▂▃▄▇▆█▆▁▁
+wandb:   Val Loss ▅▂▆▆▁▅▅█▄▄▂▂▂▅▁▄▃▄▁▄▄▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 18795.70859
+wandb:   Val Loss 20257.30013
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/5yfnhf5u
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120501-5yfnhf5u/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120505-wc78t193
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wc78t193
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▄▂▅▁▃▂▁▃▃▃▃▃▄▃▃▅▄▃▂▂
+wandb:   Val Loss ▁▃▅▄▂█▃▄▂▄▅▃▂▁▂▄▄▂▃▃▄▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 222.07378
+wandb:   Val Loss 240.40689
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wc78t193
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120505-wc78t193/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120509-gzcrojee
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/gzcrojee
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▄▂▄▆▂▃▅▃▄▂▅▃▃▁▄▄▂▅▃▃
+wandb:   Val Loss ▇▄▄▂▇▂▄▆▃▇▁▄█▃▁▂▂▄▂▁▃▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.07214
+wandb:   Val Loss 24.29902
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/gzcrojee
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120509-gzcrojee/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120513-z4ttfv1n
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/z4ttfv1n
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▃▃▅▂▅▄▂▂▂▃▂▁▃▄▃▂▃▅▄▃
+wandb:   Val Loss █▆▇▃▂▅▆▄▄▄█▄▅▃▅▄▄▁▄▄▂▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.53683
+wandb:   Val Loss 5.63355
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/z4ttfv1n
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120513-z4ttfv1n/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120517-0676ikrg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0676ikrg
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▃▁▁▂▁▃▂▁▃▂▂▂▂▂▁▂▁▁▂▁
+wandb:   Val Loss ▆▁▅▃▅▃█▅▃▇▅▆▁▂█▄▄█▄▅▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.98857
+wandb:   Val Loss 0.97
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0676ikrg
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120517-0676ikrg/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120521-tm3u51fw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tm3u51fw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▁▁▁▂▂▁▁▂▁▂▁▁▂▁▁▂
+wandb:   Val Loss ▇▃▁▃▃▇▆▅█▇▃▇▆▃▁▄▃▅▇▃▇▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.28362
+wandb:   Val Loss 0.23797
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tm3u51fw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120521-tm3u51fw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120525-t6kfhimy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:18_Ionosphere    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/t6kfhimy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▁▁▁▁▁▁▂▁▁▁▁▂▁▁▁▁▁▁▁▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06886
+wandb:   Val Loss 0.06842
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:18_Ionosphere    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/t6kfhimy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120525-t6kfhimy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120529-40vtkhp5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/40vtkhp5
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▄▃█▄▄█▂▁▆▂▅▆▄▅▂▃▆▂▇▂
+wandb:   Val Loss ▂▄▇▂▄▂██▂▆▃▆▅▃▂▄▄▆▅▁▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 192168504.0
+wandb:   Val Loss 193675354.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/40vtkhp5
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120529-40vtkhp5/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120533-juvz4jr6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/juvz4jr6
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▆▅▅▄▆▃▆█▆▇▁▅▆█▃▇▄▇▅▆▄
+wandb:   Val Loss ▄█▆▆▆▅▆▄▆▁▄▅▄█▅▅▃▄▄▅▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19434.75859
+wandb:   Val Loss 20365.25846
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/juvz4jr6
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120533-juvz4jr6/logs
+wandb: creating run
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120537-90avyfuw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/90avyfuw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▆▆▃▅▄▃▆▂▆▄▆▆▃▇▅▅▃▂▁▄▇
+wandb:   Val Loss ▅█▅▄▆▄▂▅▄▅▄█▁▅▆▃▅▃▄▂▄▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 241.54899
+wandb:   Val Loss 210.07397
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/90avyfuw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120537-90avyfuw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120542-iyrc9z7v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/iyrc9z7v
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▇▅▁▅▁▅▅▆▃▃▃▂▃▄▄▆▄▄▅▅█▅
+wandb:   Val Loss ▄▆▁▄▄▆▄▃▄▁▂▅▆▆▃▂▃▃▄▅█▁
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 26.5405
+wandb:   Val Loss 22.11018
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/iyrc9z7v
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120542-iyrc9z7v/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120546-t77yhpji
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/t77yhpji
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▃▃▂▂▃▂▃▁▂▁▂▂▂▃▂▄▁▃▂▂
+wandb:   Val Loss █▄▆▄▅▃▁▄▁▂▅▃▅▅▃▄▄▂▅▅▆▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.76892
+wandb:   Val Loss 5.54082
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/t77yhpji
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120546-t77yhpji/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120550-tybgzbm1
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tybgzbm1
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▂▄▄▅▂▅▄▁▃▂▃▂▄▃▄▂▂▄▄▃
+wandb:   Val Loss ▇▆▅▂█▃▇▅▃▃▁▁▇█▂▆▁▁▅▃▄▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.03143
+wandb:   Val Loss 1.01698
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tybgzbm1
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120550-tybgzbm1/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120554-tvr4rl4u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tvr4rl4u
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▃▂▂▂▃▃▂▁▂▁▁▂▁▂▂▂▂▁▁▁
+wandb:   Val Loss ▃▃▅█▅▅▄▆▂▆▅▆▅▄▅█▂▁▂▅▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27059
+wandb:   Val Loss 0.28693
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/tvr4rl4u
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120554-tvr4rl4u/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120558-i5i852sq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:19_landsat    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/i5i852sq
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▃▃▃▂▂▂▃▃▂▂▃▁▂▂▂▂▃▁▂▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07166
+wandb:   Val Loss 0.06056
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:19_landsat    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/i5i852sq
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120558-i5i852sq/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120602-dm3ar58w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dm3ar58w
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▂▄▆▄▇▆▂▁▅█▆▁▂▂▅▄▄▄▅▄▄
+wandb:   Val Loss ▃▆▆▂█▄▃▃▁▅▄▄▂▁▇▂▆▂▄▅▅▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 199550860.8
+wandb:   Val Loss 196107850.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dm3ar58w
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120602-dm3ar58w/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120606-g0ccxz6l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/g0ccxz6l
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▇█▆▄▄▆▇▅▅▇▁█▇▆▇▅▅▂▁▄▇▃
+wandb:   Val Loss ▂▄▁▄▅▃▁█▃▅▅▂▇▃▄▃▆▆▃▄▆▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 18932.22461
+wandb:   Val Loss 22797.44922
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/g0ccxz6l
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120606-g0ccxz6l/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120610-p98ighxs
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/p98ighxs
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▅▆▇▅▅▇▃▁▁▄█▅▃▇▅▇▃▇▅▄▄
+wandb:   Val Loss ▅▁▅▆▆▅▆▅▅▅▄▂▃▇█▅▄▂▇▇▇▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 223.05849
+wandb:   Val Loss 250.83378
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/p98ighxs
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120610-p98ighxs/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120614-awzoa5eo
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/awzoa5eo
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▁▅▂▂▄▁▃▆▁▃▁▃▃▂▃▅▃▂▃▂
+wandb:   Val Loss █▅▁▅▄▃▅▄█▅▃▃▅▂▄▂▆▅▄▃▆▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 24.23901
+wandb:   Val Loss 25.67942
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/awzoa5eo
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120614-awzoa5eo/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120618-7nmgfvsk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/7nmgfvsk
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▂▂▂▂▂▂▂▂▃▁▁▃▁▁▂▃▁▂▃▁
+wandb:   Val Loss █▅▃▃▁▄▃▅▅▂▅▅▅▂▂▃▄▅▄▃▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.32132
+wandb:   Val Loss 6.30714
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/7nmgfvsk
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120618-7nmgfvsk/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120622-kcnoon8n
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kcnoon8n
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▂▂▃▃▃▂▂▂▂▂▃▂▂▂▂▂▂▂▁▁
+wandb:   Val Loss ▆▂█▄▃▄▄▄▄▅▆▅▆▅▂▁▄▄▂▄▄▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.94509
+wandb:   Val Loss 1.14151
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kcnoon8n
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120622-kcnoon8n/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120626-l24d1q5p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/l24d1q5p
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▁▂▂▂▁▂▂▁▂▁▁▁▁▂▁▁
+wandb:   Val Loss ▇▃▃█▂▇▄▃▃▁▂▆▂▇▅▄▁▂▂▇▅▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.26062
+wandb:   Val Loss 0.3
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/l24d1q5p
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120626-l24d1q5p/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120630-mv9ln1fk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:1_ALOI    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mv9ln1fk
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▃▃▂▃▃▁▁▁▁▃▁▂▂▁▃▂▂▂▁▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06601
+wandb:   Val Loss 0.069
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:1_ALOI    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mv9ln1fk
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120630-mv9ln1fk/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120634-971u3fgs
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/971u3fgs
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄▆▅▅▃▃█▅▁▄▅█▇▃▂▇▅▄▅▄▅▃
+wandb:   Val Loss ▄▆▁▄▄▄█▄▆▆▆▅▇▂▅▃▃▃▅▇▇▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 192010196.8
+wandb:   Val Loss 197031152.0
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/971u3fgs
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120634-971u3fgs/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120638-0iwtodlr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iwtodlr
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▄▁▃▆▂▆▄▅▃█▆▅▆▅▃▁▂▃▆▃▄▂
+wandb:   Val Loss ▅▃▆▆▄▄▁▅▃▄▃▄▆▁▇▆█▅▅▅▄▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19146.24102
+wandb:   Val Loss 20783.43099
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iwtodlr
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120638-0iwtodlr/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120642-0iyc64a7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iyc64a7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▃█▄▁▅▆▂▄▂▃▂▆▃▆▆▂▃▂▂▃
+wandb:   Val Loss ▄▇▅▄▆▅▆▅▁▄▅▄▄▅█▅▆▅▃▂▆▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 221.97355
+wandb:   Val Loss 235.19127
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iyc64a7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120642-0iyc64a7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120646-x0ief3zw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x0ief3zw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▅▂▅▄▄▆▃▅▁▄▄▄▅▇▆▂▃▅▄▃▄
+wandb:   Val Loss ▄▇▃▆▅▆▅▆█▇▄▄▄▆▁▅▃▆▅▁▂▇
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.72428
+wandb:   Val Loss 27.09665
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x0ief3zw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120646-x0ief3zw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120650-1d9mfmm7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1d9mfmm7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▂▂▂▂▃▂▁▂▂▃▁▃▂▁▂▁▂▁▃▃
+wandb:   Val Loss █▆▄▄▄▅▅▄▅▅▆▄▇▃▆▅█▂▁▃▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.91397
+wandb:   Val Loss 5.65932
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1d9mfmm7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120650-1d9mfmm7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120653-27gau5gt
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/27gau5gt
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▁▁▃▂▁▃▂▁▂▂▂▂▁▂▂▂▂▁
+wandb:   Val Loss █▅▃▄▄▁▅▄▂▂▁▃▃▃▃▃▃▄▅▃▆▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.00183
+wandb:   Val Loss 0.92768
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/27gau5gt
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120653-27gau5gt/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120657-39lzxxzj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/39lzxxzj
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▃▃▃▃▄▁▂▃▃▂▁▂▂▁▂▁▂▁▂▂
+wandb:   Val Loss █▅▇▃▁▃▂▇█▁▃▃▄█▃▃▂▆▆▆▂▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.28353
+wandb:   Val Loss 0.24612
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/39lzxxzj
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120657-39lzxxzj/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120701-wlf1fffu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:20_letter    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wlf1fffu
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▁▂▁▁▁▁▂▁▁▁▁▁▂▁▁
+wandb:   Val Loss █▅▃▃▂▂▃▄▃▃▄▂▁▃▂▂▃▁▂▃▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06544
+wandb:   Val Loss 0.06877
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:20_letter    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/wlf1fffu
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120701-wlf1fffu/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120705-x03c2xiz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x03c2xiz
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▂▁▃▇▆▄▁▃▂▇▆▇▅▁▄▂▃▅▅▆█▁
+wandb:   Val Loss ▅▇█▄▃█▅▁▄▅▅▃▃▇▄▃▄▂▃▂▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 189028960.0
+wandb:   Val Loss 196940741.33333
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/x03c2xiz
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120705-x03c2xiz/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120709-a9sfz4zh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/a9sfz4zh
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▃▇▅▇█▆▅▁▇▅▅▃▂▇▃▅▆█▅▃▅▅
+wandb:   Val Loss ▂▅▅▂▇▄█▇▄▇▆▃▅▄▅▆▂▅▁▅▃▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19971.35371
+wandb:   Val Loss 18104.91341
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/a9sfz4zh
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120709-a9sfz4zh/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120713-f69qupoj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/f69qupoj
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▅▆▄▄▁▄▁▇▅▃█▄▂▃▆▅▂▃▇▂▃
+wandb:   Val Loss ▃▄█▅▄▁▂▆▂▄▄▂▂▇▂▅▅▄▂▄▃▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 220.84078
+wandb:   Val Loss 207.17804
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/f69qupoj
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120713-f69qupoj/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120717-0x20ajpy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0x20ajpy
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▃▃▁▄▅▃▄▄▄▄▄▃▃▄▂▄▂▃▃▃
+wandb:   Val Loss █▃▃▃▄▂▃▃▂▂▅▁▃▁▃▃▃▃▅▃▂▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.17361
+wandb:   Val Loss 24.6302
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0x20ajpy
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120717-0x20ajpy/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120722-n2xomy7p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/n2xomy7p
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▁▂▁▁▂▂▂▁▁▂▂▂▂▂▂▃▁▂▁
+wandb:   Val Loss █▁▁▁▂▁▂▃▁▂▂▄▂▃▃▃▄▄▃▂▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.40807
+wandb:   Val Loss 5.65128
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/n2xomy7p
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120722-n2xomy7p/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120726-obz63t2w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/obz63t2w
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▁▂▁▂▂▁▂▂▂▁▁▂▁▂▁▁▁▂▂
+wandb:   Val Loss █▄▅▃▃▄▃▅▂▃▃▅▄▅▂▅▃▃▄▂▁▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.0616
+wandb:   Val Loss 1.00936
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/obz63t2w
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120726-obz63t2w/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120730-oqtd2j8a
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/oqtd2j8a
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▂▂▁▂▁▁▂▁▁▂▂▂▂▃▂▁▃▃▁▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.28717
+wandb:   Val Loss 0.26594
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/oqtd2j8a
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120730-oqtd2j8a/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120733-yj6vlz94
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:21_Lymphography    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/yj6vlz94
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▄▃▃▃▃▃▄▃▁▃▃▅▃▃▃▃▃▃▃▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.06959
+wandb:   Val Loss 0.06048
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:21_Lymphography    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/yj6vlz94
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120733-yj6vlz94/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120738-kd8kv2tf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kd8kv2tf
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▃▄▄▆▂▁▄▄▃▃▆▃▁▆▁▇█▅▆▁▃▆▄
+wandb:   Val Loss ▇▄█▃▅▆▅▄▅▆▅▆▃▆▅▇▃▆▆▅▆▁▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 197112072.0
+wandb:   Val Loss 179972794.66667
+wandb:      epoch 110
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/kd8kv2tf
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120738-kd8kv2tf/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120742-js7gmdma
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/js7gmdma
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▃▄▅▃▂▅▃▄▄▆▅█▅▄▆▂▄▁▃▄▂
+wandb:   Val Loss ▂▄█▃▁▂▄▂▅▅▅▅▃▁▄▄▂▅▂▄▆▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 18779.5041
+wandb:   Val Loss 22356.08691
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/js7gmdma
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120742-js7gmdma/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120746-o3cjd7qb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/o3cjd7qb
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▆▅▃▃▄▁▂▅▆▅▄▂▆▇▄▁▁▄▂▃▄
+wandb:   Val Loss ▆▆▅▄▆▆▅▅▂▅█▇▄▃▅▄▁▆▁▇▂▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 229.92476
+wandb:   Val Loss 228.24711
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/o3cjd7qb
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120746-o3cjd7qb/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120749-8h04cp4t
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/8h04cp4t
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▅▃▁▅▃▃▃▄▃▃▄▄▅▂▂▃▂▄▃▅
+wandb:   Val Loss ▆▃▆▅▅▅▃▆▂▅▁▅▇▄▄▂▇▃█▁▃▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 27.23198
+wandb:   Val Loss 25.57887
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/8h04cp4t
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120749-8h04cp4t/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120754-0xzw974l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0xzw974l
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▂▅▃▅▃▂▄▃▆▁▂▂▃▅▂▄▁▅▃▃
+wandb:   Val Loss ▇▃▄▅▆▇▅▁▄▃█▅█▅▃▇▄▇▆▄▄▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.6523
+wandb:   Val Loss 5.4485
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0xzw974l
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120754-0xzw974l/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120758-g7zp0wdg
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/g7zp0wdg
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▃▂▂▂▂▂▂▂▁▂▂▂▂▂▂
+wandb:   Val Loss ▅▃▄▆▁▅▄▅▂█▄▅▆▆▄▆▆▆▆▇▇▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.99772
+wandb:   Val Loss 0.86378
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/g7zp0wdg
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120758-g7zp0wdg/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120802-owurgmkz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/owurgmkz
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▃▂▂▂▂▁▁▁▁▂▁▁▂▂▁▂▂▂▁▁
+wandb:   Val Loss █▄▆▃▆▃▆▃▃▇▁▇▄▆▅▃▃▁▂▅▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27101
+wandb:   Val Loss 0.25086
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/owurgmkz
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120802-owurgmkz/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120806-0iup8rda
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:22_magic.gamma    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iup8rda
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▂▁▂▁▁▁▁▁▁▁▁▂▁▁▁▁
+wandb:   Val Loss █▂▃▂▁▂▃▄▂▂▁▃▃▂▃▃▁▃▃▂▃▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07199
+wandb:   Val Loss 0.05747
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:22_magic.gamma    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/0iup8rda
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120806-0iup8rda/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120810-ow4bxbt0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ow4bxbt0
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▇▅▅▅▇▅▂▂▄▃▆▄▃▄▁▄▄█▄▂▂▇
+wandb:   Val Loss ▁▆▃▅▃▁▂▂▁▇▁▆▁▁▄▁█▆▃▂▂▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 214510561.6
+wandb:   Val Loss 226023962.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/ow4bxbt0
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120810-ow4bxbt0/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120813-acmvsdoe
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/acmvsdoe
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▃▂▅▃▅▂▅▁▄▃▃▄▄▃▄█▃▂▂▄▅▂
+wandb:   Val Loss ▇▃▃▄▃▅▄▂▅▃▃▃▁▄▇▂▅▅█▃▂▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19292.65527
+wandb:   Val Loss 20538.99023
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/acmvsdoe
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120813-acmvsdoe/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120817-dr1wx8i8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dr1wx8i8
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▅▃▅▄▃▄▆▄▂▅▃▂▇▆█▁▅▅█▃▅▃
+wandb:   Val Loss ▄▅▁▃▆▃▄▄▃▄▃▃▄▃▅▇▃█▆▅▃▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 223.67521
+wandb:   Val Loss 218.05915
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/dr1wx8i8
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120817-dr1wx8i8/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120821-59yegygw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/59yegygw
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▄▆▆▅▅▂▃▅▇▄▂▃▃▄▃▄▅▅▃▁▄
+wandb:   Val Loss ▇▃▄▄▃▃▃▁▄▄▄▆█▂▅▃▆▂▇▂█▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 25.69735
+wandb:   Val Loss 26.48272
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 0.5 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/59yegygw
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120821-59yegygw/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120826-l1nts3m7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 0.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/l1nts3m7
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▃▂▂▂▁▁▂▂▁▂▁▃▁▁▁▂▁▂▂▁▁
+wandb:   Val Loss █▄▃▄▁▄▄▅▃▂▂▂▃▂▃▄▁▄▁▃▁▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 5.66766
+wandb:   Val Loss 5.81808
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 0.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/l1nts3m7
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120826-l1nts3m7/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120830-sd04vfds
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 1.0
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/sd04vfds
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▂▂▂▂▁▂▁▁▁▁▁▁▁▁▂▂▁▁▂▂
+wandb:   Val Loss █▆▅▅▇▅▄▅▂▁▁▄▂▅▅▅▂▃▅▄▅▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 1.08248
+wandb:   Val Loss 1.04192
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 1.0 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/sd04vfds
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120830-sd04vfds/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120834-mm5xhkhm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 1.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mm5xhkhm
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▂▂▂▂▂▁▁▁▁▁▂▁▁▂▁▁▁▁▁▁▁
+wandb:   Val Loss ▅▅▆▆▁▅▅▅▅▇▄▆▆█▂▄▄▂▅▇▆▄
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.27794
+wandb:   Val Loss 0.26977
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 1.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/mm5xhkhm
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120834-mm5xhkhm/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120838-inn6vfcv
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:23_mammography    sigma: 1.7
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/inn6vfcv
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   Val Loss █▂▂▂▂▂▂▂▂▂▂▁▂▂▃▁▂▂▂▂▂▂
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 0.07267
+wandb:   Val Loss 0.06484
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:23_mammography    sigma: 1.7 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/inn6vfcv
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120838-inn6vfcv/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120842-9l21ndvh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:24_mnist    sigma: 0.01
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/9l21ndvh
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▁▃▃▅▇▃▃▃▄▃▄▂▃▄▅▂▅█▄▆▁▃
+wandb:   Val Loss ▁▅▅▇▂▄▄▇▂▃▄▅▆▇█▆▂▁▂▆▅▆
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 198018480.0
+wandb:   Val Loss 214971194.66667
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:24_mnist    sigma: 0.01 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/9l21ndvh
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120842-9l21ndvh/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120846-1pi18vhx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:24_mnist    sigma: 0.1
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1pi18vhx
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▁▃▄▂▅▃▆▄▄▃▁█▃▃▇▆▄▁▂▄▄▃
+wandb:   Val Loss ▅█▇▃▄▄█▆▇▅▆▆▁█▇▆▄█▅▆█▃
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 19713.52266
+wandb:   Val Loss 17629.35612
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:24_mnist    sigma: 0.1 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/1pi18vhx
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120846-1pi18vhx/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120850-odzzx4yd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:24_mnist    sigma: 0.3
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/odzzx4yd
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb: Train Loss ▆▅▅▂▂█▂▅▄▄▁▆▆▃▂▆▄▅▆▃▅▁
+wandb:   Val Loss █▄▄▄▂▅▁▃▃▄▆▅▄▄▅▄▇▃▃▄▄▅
+wandb:      epoch ▁▁▂▂▂▃▃▃▄▄▄▅▅▅▆▆▆▇▇▇██
+wandb: 
+wandb: Run summary:
+wandb: Train Loss 213.60492
+wandb:   Val Loss 230.06538
+wandb:      epoch 105
+wandb: 
+wandb: 🚀 View run DSM--dataset:24_mnist    sigma: 0.3 at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/odzzx4yd
+wandb: ⭐️ View project at: https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20250728_120850-odzzx4yd/logs
+wandb: Tracking run with wandb version 0.21.0
+wandb: Run data is saved locally in /home/mila/z/zanj/today/DTE/wandb/run-20250728_120854-92rcebf7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run DSM--dataset:24_mnist    sigma: 0.5
+wandb: ⭐️ View project at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM
+wandb: 🚀 View run at https://wandb.ai/zanjieid-mcgill-university/Single_sigma_SSM_vs_DSM/runs/92rcebf7
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** JOB 7308959 ON cn-l011 CANCELLED AT 2025-07-28T12:08:57 ***
+slurmstepd: error: *** STEP 7308959.0 ON cn-l011 CANCELLED AT 2025-07-28T12:08:57 ***
